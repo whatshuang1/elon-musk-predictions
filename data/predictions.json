@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-27",
+ "retrieved": "2026-11-28",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 358,
- "statements": 481,
- "count": 481,
+ "claims": 359,
+ "statements": 482,
+ "count": 482,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 106,
@@ -3444,7 +3444,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1998872465087541752",
    "source_type": "tweet",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 207,
@@ -3465,7 +3465,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1969988976259092692",
    "source_type": "tweet",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 208,
@@ -3507,7 +3507,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1929950051415273504",
    "source_type": "tweet",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 210,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 216,
@@ -3889,7 +3889,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=IgifEgm1-e0",
    "source_type": "video",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 228,
@@ -3910,7 +3910,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=yG5Quo6xA74",
    "source_type": "video",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 229,
@@ -4589,7 +4589,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2097686835338375265",
    "source_type": "tweet",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 262,
@@ -4886,7 +4886,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2106085868209590570",
    "source_type": "tweet",
-   "last_checked": "2026-11-12"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 276,
@@ -9854,7 +9854,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116587474021691629",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 519,
@@ -10106,7 +10106,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 531,
@@ -10169,7 +10169,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-11-28"
   },
   {
    "id": 534,
@@ -10191,6 +10191,27 @@
    "primary_source": "https://x.com/elonmusk/status/2124673053246312848",
    "source_type": "tweet",
    "last_checked": "2026-11-22"
+  },
+  {
+   "id": 535,
+   "slug": "fsd-v15-point-to-go-reality-view-december-2026",
+   "claim_id": "c535",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026",
+   "title": "Tap a spot on the screen and FSD drives there, in 1-2 weeks (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "category": "FSD",
+   "quote": "The ability to point at a spot on the screen in reality view and have the car go there is coming out in a point release in a week or two",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-11-27",
+   "deadline": "2026-12-11",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
+   "source_type": "tweet",
+   "last_checked": "2026-11-27"
   }
  ]
 }

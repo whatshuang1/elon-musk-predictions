@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-27",
+ "retrieved": "2026-11-28",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 358,
- "statements": 481,
- "count": 429,
+ "claims": 359,
+ "statements": 482,
+ "count": 430,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
   {
@@ -31,6 +31,14 @@
    "claim_id": "c224",
    "change": "Verdict: Missed → Delivered late. The Starship upper-stage tower catch he hoped for by the end of 2024 happened on Nov 14 2026, when the Starbase tower caught Ship 42 after Flight 15.",
    "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-ship-catch-end-of-2024"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "prediction",
+   "slug": "fsd-v15-point-to-go-reality-view-december-2026",
+   "claim_id": "c535",
+   "change": "New prediction: On Nov 27 2026 Musk said Tesla owners will be able to point at a spot on the Reality View screen and have the car drive there, in an FSD V15 point release coming in a week or two (https://x.com/elonmusk/status/2126513022080631259).",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026"
   },
   {
    "date": "2026-11-26",

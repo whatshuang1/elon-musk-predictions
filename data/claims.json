@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-27",
+ "retrieved": "2026-11-28",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -3560,8 +3560,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31, 2026. Musk said FSD V15 goes to wide release in December 2026. Fetched Nov 27 2026: Tesla started an early-access/first-wave customer rollout of FSD (Supervised) v15.0.1 on Nov 21; December wide/holiday-update release has not happened. Status stays pending.",
-    "url": "https://evxl.co/2026/11/21/tesla-fsd-v15-wide-release-december-musk-hw3/"
+    "summary": "Pending until Dec 31, 2026. Musk said FSD V15 goes to wide release in December 2026. Fetched Nov 28 2026: Tesla started an early-access/first-wave customer rollout of FSD (Supervised) v15.0.1 on Nov 21; FrunkLab (updated Nov 28) still has the December wide/holiday-update release as upcoming. Status stays pending.",
+    "url": "https://www.frunklab.com/news/tesla-fsd-v15-rollout-reality-view"
    }
   },
   {
@@ -5353,7 +5353,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 12 2026: Supercharged Daily / McDowell counts still show 26 Starlink V3 satellites in orbit (Flight 14, Sep 28). NASASpaceflight posted Nov 11 that the Starlink Speed Loader left Starfactory to load Ship 42 with 26 more V3s for Flight 15 (NET Nov 13). 26 on orbit, with a second batch not yet launched, is not V3 launched at scale. Deadline Q4/Dec 31 2026. Status stays pending.",
+    "summary": "Fetched Nov 28 2026: Wikipedia Starship Flight 15 confirms a second batch of 26 Starlink V3 satellites deployed Nov 13 (after Flight 14's 26 on Sep 28). About 52 V3s on orbit is still two Starship loads, not V3 launched at scale. Deadline Q4/Dec 31 2026. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/Starship_flight_15"
    }
   },
@@ -5384,8 +5384,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 12 2026: SpaceX Q3 2026 results still show 476 tonnes to orbit in the quarter, about three-quarters internal Starlink. Year-to-date mass share remains well below a clean >95% of Earth's payload; the 2026 calendar year is not over. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://www.spacecapex.com/en/analysis/spacex-q3-2026-results-ai-overtakes-starlink"
+    "summary": "Fetched Nov 28 2026: Elon Times / McDowell GCAT mass-to-orbit through Nov 27 puts SpaceX at 1,924 t of 2,401 t, about 80.1% of Earth's payload YTD — well below a clean >95%. The 2026 calendar year is not over. Deadline Dec 31 2026. Status stays pending.",
+    "url": "https://elontimes.com/mass-to-orbit"
    }
   },
   {
@@ -5446,7 +5446,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 12 2026: NASA FY2026 enacted appropriations remain $24.4 billion (Wikipedia Budget of NASA). SpaceX Q3 space+connectivity was $7.015B (Starlink $5.248B + rockets $1.767B); Super Intelligence $7.56B is not space-commercial revenue. Calendar 2026 is not over. Status stays pending.",
+    "summary": "Fetched Nov 28 2026: NASA FY2026 enacted appropriations remain $24.4 billion (Wikipedia Budget of NASA). SpaceX Q3 space+connectivity was $7.015B (Starlink $5.248B + rockets $1.767B); Super Intelligence $7.56B is not space-commercial revenue. Calendar 2026 is not over. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/Budget_of_NASA"
    }
   },
@@ -5601,7 +5601,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Nov 27 2026: GitHub xai-org/x-algorithm README is still “X For You Feed Algorithm” (78 commits; Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Nov 28 2026: GitHub xai-org/x-algorithm README is still “X For You Feed Algorithm” (78 commits; Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -5948,8 +5948,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 12 2026: Electrek / Q3 call still has first Optimus deliveries to outside companies around end of 2027 for industrial work; no household-buyer date, public Tesla sales route, MSRP or consumer orders. Deadline Dec 31 2027. Status stays pending.",
-    "url": "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/"
+    "summary": "Fetched Nov 28 2026: TIKR (Nov 24) still has first Optimus deliveries to outside companies around end of 2027; Tesla has sold zero robots and has no public MSRP, consumer orders or household-buyer date. Deadline Dec 31 2027. Status stays pending.",
+    "url": "https://www.tikr.com/blog/musk-optimus-best-product-of-all-time-tesla"
    }
   },
   {
@@ -5979,8 +5979,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 12 2026: no SpaceX orbital AI-compute constellation is flying at gigawatt scale. SpaceX's Starmind page still dates first Gigasat production and deployment to late 2027. Deadline Dec 31 2027. Status stays pending.",
-    "url": "https://www.spacex.com/spacexsi/starmind"
+    "summary": "Fetched Nov 28 2026: no SpaceX orbital AI-compute constellation is flying at gigawatt scale. The FCC authorized Starmind on Nov 25 (up to 1 million satellites; first satellite due by 2033). First Starmind launches remain Q3 2027. Deadline Dec 31 2027. Status stays pending.",
+    "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
    }
   },
   {
@@ -6804,7 +6804,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 12 2026: IMF October 2026 WEO still projects global growth of about 3% a year, not a doubling of the world economy. Deadline 2036-09-08. No Musk restatement of a new date. Status stays pending.",
+    "summary": "Fetched Nov 28 2026: IMF October 2026 WEO still projects global growth of 3.1% in 2026 and 3.4% in 2027, not a doubling of the world economy. Deadline 2036-09-08. No Musk restatement of a new date. Status stays pending.",
     "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
    }
   },
@@ -12284,8 +12284,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Nov 30, 2026. Fetched Nov 27 2026: Compute Atlas still lists xAI's Gun Range data center (Tulane Road, Southaven) as under construction. Minihard is operational; Gun Range is not. No independent receipt that Gun Range is running AI workloads. Three days left on the deadline.",
-    "url": "https://www.compute-atlas.com/operators/xai"
+    "summary": "Pending until Nov 30, 2026. Fetched Nov 28 2026: Compute Atlas still lists xAI's Gun Range data center (Tulane Road, Southaven) as under construction (last updated Nov 17). Minihard is operational; Gun Range is not. No independent receipt that Gun Range is running AI workloads. Two days left on the deadline.",
+    "url": "https://www.compute-atlas.com/facilities/xai-tulane-road-southaven-ms"
    }
   },
   {
@@ -12514,7 +12514,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 1, 2026. Fetched Nov 27 2026: docs.x.ai still lists Grok 4.7 as the most capable model and has no grok-4.8. x.ai/news newest model post is still Introducing Grok 4.7 (Sep 21). General release has not happened; four days left.",
+    "summary": "Pending until Dec 1, 2026. Fetched Nov 28 2026: docs.x.ai still lists Grok 4.7 as the most capable model and has no grok-4.8. x.ai/news newest model post is still Introducing Grok 4.7 (Sep 21). General release has not happened; three days left.",
     "url": "https://docs.x.ai/docs/models"
    }
   },
@@ -12610,8 +12610,39 @@
     "summary": "Pending until Dec 31, 2027. On Nov 22 2026 Musk said built-in Starlink for all Tesla models should hopefully arrive toward the end of 2027, except in China. Sawyer Merritt reported the same day that Cybercabs in Dallas already carry Starlink, though riders can't connect to it yet; no Tesla sold to customers offers it.",
     "url": "https://x.com/elonmusk/status/2124673053246312848"
    }
+  },
+  {
+   "claim_id": "c535",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026",
+   "title": "Tap a spot on the screen and FSD drives there, in 1-2 weeks (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "status": "pending",
+   "first_said": "2026-11-27",
+   "first_deadline": "2026-12-11",
+   "current_deadline": "2026-12-11",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 535,
+     "date_made": "2026-11-27",
+     "deadline": "2026-12-11",
+     "change": "first",
+     "status": "pending",
+     "quote": "The ability to point at a spot on the screen in reality view and have the car go there is coming out in a point release in a week or two",
+     "source": "https://x.com/elonmusk/status/2126513022080631259",
+     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 11, 2026. On Nov 27 2026 Musk said a V15 point release letting owners point at a spot on the Reality View screen and have the car go there is coming in a week or two. As of Nov 27 owners on V15 have Reality View, but not this feature.",
+    "url": "https://x.com/elonmusk/status/2126513022080631259"
+   }
   }
  ],
- "statements": 481,
- "count": 358
+ "statements": 482,
+ "count": 359
 }
