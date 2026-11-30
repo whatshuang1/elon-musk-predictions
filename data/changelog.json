@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-28",
+ "retrieved": "2026-11-30",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 359,
- "statements": 482,
- "count": 430,
+ "claims": 360,
+ "statements": 483,
+ "count": 431,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-11-29",
+   "kind": "prediction",
+   "slug": "optimus-play-video-games-real-time-2027",
+   "claim_id": "c536",
+   "change": "New prediction: On Nov 29 2026 Musk said that next year Optimus will be able to play video games in real time, using Grok for character builds and strategy (https://x.com/elonmusk/status/2127098052616016315).",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-play-video-games-real-time-2027"
+  },
   {
    "date": "2026-11-27",
    "kind": "prediction",
