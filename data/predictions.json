@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-30",
+ "retrieved": "2026-12-01",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 360,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 106,
@@ -1632,7 +1632,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1953515379688714697",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 108,
@@ -2095,8 +2095,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/",
-   "source_type": null,
+   "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-22"
   },
   {
@@ -2108,7 +2108,7 @@
    "company": "Tesla",
    "topic": "Self-Driving",
    "category": "FSD",
-   "quote": "Version 15, hopefully by the end of this year, but certainly by early next year. That will be a complete overhaul of the software architecture, and will run on AI5.",
+   "quote": "Version 15, hopefully by the end of this year, but certainly by early next year. That will be a complete overhaul of the software architecture, and will run on AI4.",
    "quote_is_paraphrase": false,
    "date_made": "2026-04-22",
    "deadline": "2026-12-31",
@@ -2116,8 +2116,8 @@
    "status": "partial",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/",
-   "source_type": null,
+   "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-25"
   },
   {
@@ -2137,8 +2137,8 @@
    "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/",
-   "source_type": null,
+   "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-10-23"
   },
   {
@@ -3126,7 +3126,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2067207305503101025",
    "source_type": "tweet",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 191,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 216,
@@ -3868,7 +3868,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2071385784154759468",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 227,
@@ -3952,7 +3952,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=5uFXlSRTlfU",
    "source_type": "video",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 231,
@@ -3973,7 +3973,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=Rni7Fz7208c",
    "source_type": "video",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 232,
@@ -3994,7 +3994,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=Rni7Fz7208c",
    "source_type": "video",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 233,
@@ -4015,7 +4015,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=BYXbuik3dgA",
    "source_type": "video",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 234,
@@ -4036,7 +4036,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=BYXbuik3dgA",
    "source_type": "video",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 235,
@@ -4568,7 +4568,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2095604997668892983",
    "source_type": "tweet",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 261,
@@ -4781,7 +4781,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2102451875140501761",
    "source_type": "tweet",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 271,
@@ -4823,7 +4823,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103329761690865846",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 273,
@@ -5239,7 +5239,7 @@
    "company": "Tesla",
    "topic": "Cars & Energy",
    "category": "Production",
-   "quote": "What people should absolutely have zero concern about, and I mean 0, is that Tesla will achieve a 10,000 unit production week by the end of next year.",
+   "quote": "What people should absolutely have zero concern about, I mean zero, is that Tesla will achieve a 10,000 unit production week by the end of next year.",
    "quote_is_paraphrase": false,
    "date_made": "2017-08-02",
    "deadline": "2019-12-31",
@@ -5250,7 +5250,7 @@
     "end of 2018",
     "end of 2019 (Q4 2018 call)"
    ],
-   "primary_source": "https://electrek.co/2017/08/03/tesla-model-3-elon-musk-production-reservations/",
+   "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/23968-q2-2017/",
    "source_type": "transcript",
    "last_checked": "2026-10-11"
   },
@@ -5263,7 +5263,7 @@
    "company": "Tesla",
    "topic": "Self-Driving",
    "category": "FSD",
-   "quote": "I know I am the boy who cried FSD, but I think we will be better than human by the end of this year.",
+   "quote": "Now, I know I'm the boy who cried FSD. I think we'll be better than human by the end of this year.",
    "quote_is_paraphrase": false,
    "date_made": "2023-07-19",
    "deadline": "2023-12-31",
@@ -5271,7 +5271,7 @@
    "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://www.cnbc.com/2023/07/19/tesla-tsla-earnings-q2-2023.html",
+   "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/64159-q2-2023/",
    "source_type": "transcript",
    "last_checked": "2026-10-11"
   },
@@ -5326,7 +5326,7 @@
    "company": "Tesla",
    "topic": "Self-Driving",
    "category": "Autopilot",
-   "quote": "I am confident that in less than a year you will be able to go from highway on ramp to highway exists without touching any controls.",
+   "quote": "I'm confident that in less than a year, you'll be able to go from highway on-ramp to highway exit without touching any controls.",
    "quote_is_paraphrase": false,
    "date_made": "2014-06-03",
    "deadline": "2015-06-03",
@@ -5334,8 +5334,8 @@
    "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://electrek.co/2014/06/04/teslas-2014-shareholder-meeting-video/",
-   "source_type": "transcript",
+   "primary_source": "https://www.youtube.com/watch?v=gXeqFrwfIsA&t=950s",
+   "source_type": "video",
    "last_checked": "2026-10-26"
   },
   {
@@ -9326,7 +9326,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2110225499205390759",
    "source_type": "tweet",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 494,
@@ -9347,7 +9347,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2110566143983223006",
    "source_type": "tweet",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 495,
@@ -9368,7 +9368,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2110564479742120079",
    "source_type": "tweet",
-   "last_checked": "2026-11-13"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 496,
@@ -9492,8 +9492,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-19"
   },
   {
@@ -9513,8 +9513,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-19"
   },
   {
@@ -9534,8 +9534,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-20"
   },
   {
@@ -9555,8 +9555,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-20"
   },
   {
@@ -9576,8 +9576,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-20"
   },
   {
@@ -9597,8 +9597,8 @@
    "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-14"
   },
   {
@@ -9618,8 +9618,8 @@
    "status": "partial",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-27"
   },
   {
@@ -9639,8 +9639,8 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/cb_doge/status/2112653610953887818",
-   "source_type": "video",
+   "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
+   "source_type": "transcript",
    "last_checked": "2026-11-20"
   },
   {
@@ -9849,12 +9849,12 @@
    "date_made": "2026-10-31",
    "deadline": "2026-11-30",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116587474021691629",
    "source_type": "tweet",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 519,
@@ -9980,7 +9980,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2120088070443655190",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 525,
@@ -10101,12 +10101,12 @@
    "date_made": "2026-11-17",
    "deadline": "2026-12-01",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 531,
@@ -10125,7 +10125,7 @@
    "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
-   "primary_source": "https://x.com/wallstengine/status/2123212558438134157",
+   "primary_source": "https://www.youtube.com/watch?v=DY8clym2-jQ&t=2430s",
    "source_type": "video",
    "last_checked": "2026-11-18"
   },
@@ -10169,7 +10169,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-11-28"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 534,
@@ -10211,7 +10211,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-01"
   },
   {
    "id": 536,
@@ -10232,7 +10232,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2127098052616016315",
    "source_type": "tweet",
-   "last_checked": null
+   "last_checked": "2026-12-01"
   }
  ]
 }

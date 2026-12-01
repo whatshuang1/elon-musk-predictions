@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for Grok 5
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/grok-5-release/), which scores each dated Musk claim against what happened. Generated 2026-11-30 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/grok-5-release/), which scores each dated Musk claim against what happened. Generated 2026-12-01 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Grok 5 released before end of 2025. **Verdict:** pending. **First said:** 2025-08-07. **First deadline:** 2025-12-31. **Current deadline:** 2026-12-31. **Times moved:** 3.
 
@@ -43,7 +43,7 @@ Deadlines in order: 2025 → 2026 → Mar 2026 → 2026.
 | 2026-09-24 | "I am cautiously optimistic that SpaceX will have a Fable/GPT-6 level model in 2 to 3 months" | [source](https://x.com/elonmusk/status/2103151040858067289) |
 | 2026-09-24 | "Another 220k GB300 will be fully operational next week and another 220k in November. If we get lucky, yet another 220k GB300 by late December." | [source](https://x.com/elonmusk/status/2103329761690865846) |
 | 2026-10-13 | "Next year" | [source](https://x.com/elonmusk/status/2110225499205390759) |
-| 2026-10-20 | "We already are in early deployment with some trusted customers, and we expect to be in wide deployment within a few weeks for enterprise customers for GrokBot." | [source](https://x.com/cb_doge/status/2112653610953887818) |
+| 2026-10-20 | "We already are in early deployment with some trusted customers, and we expect to be in wide deployment within a few weeks for enterprise customers for GrokBot." | [source](https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/) |
 | 2026-10-31 | "Gun Range is tracking to be operational by end of November and Spam in December." | [source](https://x.com/elonmusk/status/2116587474021691629) |
 | 2026-10-31 | "There will be a total of around 1.2M Blackwells at Colossus 2 by end of year" | [source](https://x.com/elonmusk/status/2116596535433871630) |
 | 2026-11-10 | "But Grok 5 should exceed Opus 5.5 and maybe that happens in 2 or 3 months, with continued acceleration thereafter." | [source](https://x.com/elonmusk/status/2120099798078656909) |
@@ -83,10 +83,10 @@ Deadlines in order: 2025 → 2026 → Mar 2026 → 2026.
 | [Colossus +220k GB300 fully operational next week](https://twoweeks.lol/predictions/grok-5-release/#colossus-220k-gb300-operational-next-week) | missed | 2026-10-04 | 2026-10-04 | 0 |
 | [AI lets solo devs ship studio-quality games by 2027](https://twoweeks.lol/predictions/grok-5-release/#solo-devs-ship-ai-games-no-studio-2027) | pending | 2027-12-31 | 2027-12-31 | 0 |
 | [Grok Bot reaches wide enterprise deployment within a few weeks](https://twoweeks.lol/predictions/grok-5-release/#grok-bot-enterprise-wide-deployment-few-weeks) | delivered | 2026-11-17 | 2026-11-17 | 0 |
-| [xAI's Gun Range data center in Memphis up and running by the end of November 2026](https://twoweeks.lol/predictions/grok-5-release/#xai-gun-range-data-center-operational-end-november-2026) | pending | 2026-11-30 | 2026-11-30 | 0 |
+| [xAI's Gun Range data center in Memphis up and running by the end of November 2026](https://twoweeks.lol/predictions/grok-5-release/#xai-gun-range-data-center-operational-end-november-2026) | missed | 2026-11-30 | 2026-11-30 | 0 |
 | [About 1.2 million Nvidia Blackwell chips at xAI's Colossus 2 by the end of 2026](https://twoweeks.lol/predictions/grok-5-release/#xai-colossus-2-1-2-million-blackwells-end-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
 | [Grok 5 exceeds Claude Opus 5.5 in 2 or 3 months](https://twoweeks.lol/predictions/grok-5-release/#grok-5-exceeds-opus-5-5-in-2-3-months) | pending | 2027-02-10 | 2027-02-10 | 0 |
 | [Grok 4.8 soft-rolls out to Bot users later this week](https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-bot-soft-rollout-this-week) | missed | 2026-11-16 | 2026-11-16 | 0 |
-| [Grok 4.8 general release in a week or two (by Dec 1, 2026)](https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two) | pending | 2026-12-01 | 2026-12-01 | 0 |
+| [Grok 4.8 general release in a week or two (by Dec 1, 2026)](https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two) | missed | 2026-12-01 | 2026-12-01 | 0 |
 
 Full history, verdict method and sources: https://twoweeks.lol/predictions/grok-5-release/

@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-30",
+ "retrieved": "2026-12-01",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -28,8 +28,8 @@
      "deadline": "2015-06-03",
      "change": "first",
      "status": "delivered-late",
-     "quote": "I am confident that in less than a year you will be able to go from highway on ramp to highway exists without touching any controls.",
-     "source": "https://electrek.co/2014/06/04/teslas-2014-shareholder-meeting-video/",
+     "quote": "I'm confident that in less than a year, you'll be able to go from highway on-ramp to highway exit without touching any controls.",
+     "source": "https://www.youtube.com/watch?v=gXeqFrwfIsA&t=950s",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#highway-on-ramp-to-exit-without-touching-controls-2015"
     },
     {
@@ -394,8 +394,8 @@
      "deadline": "2023-12-31",
      "change": "goalpost_moved",
      "status": "missed",
-     "quote": "I know I am the boy who cried FSD, but I think we will be better than human by the end of this year.",
-     "source": "https://www.cnbc.com/2023/07/19/tesla-tsla-earnings-q2-2023.html",
+     "quote": "Now, I know I'm the boy who cried FSD. I think we'll be better than human by the end of this year.",
+     "source": "https://stockanalysis.com/stocks/tsla/transcripts/64159-q2-2023/",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-better-than-human-end-2023"
     },
     {
@@ -3512,7 +3512,7 @@
      "change": "first",
      "status": "pending",
      "quote": "We certainly hope to have unsupervised FSD or Robotaxi operating in, I don't know, a dozen or so states by the end of this year.",
-     "source": "https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/",
+     "source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
      "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-dozen-states-end-2026"
     }
    ],
@@ -3544,8 +3544,8 @@
      "deadline": "2026-12-31",
      "change": "first",
      "status": "partial",
-     "quote": "Version 15, hopefully by the end of this year, but certainly by early next year. That will be a complete overhaul of the software architecture, and will run on AI5.",
-     "source": "https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/",
+     "quote": "Version 15, hopefully by the end of this year, but certainly by early next year. That will be a complete overhaul of the software architecture, and will run on AI4.",
+     "source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-end-of-2026"
     },
     {
@@ -3560,7 +3560,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31, 2026. Musk said FSD V15 goes to wide release in December 2026. Fetched Nov 28 2026: Tesla started an early-access/first-wave customer rollout of FSD (Supervised) v15.0.1 on Nov 21; FrunkLab (updated Nov 28) still has the December wide/holiday-update release as upcoming. Status stays pending.",
+    "summary": "Pending until Dec 31 2026. Fetched Dec 1 2026: Tesla's first-wave FSD (Supervised) v15.0.1 still has not gone wide. FrunkLab (updated Nov 28) and EV Bandit (Nov 30) still put the wide/holiday-update launch in December. Status stays pending.",
     "url": "https://www.frunklab.com/news/tesla-fsd-v15-rollout-reality-view"
    }
   },
@@ -3586,7 +3586,7 @@
      "change": "first",
      "status": "delivered-late",
      "quote": "Start of production is, we're assuming, somewhere around the late July, August timeframe.",
-     "source": "https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/",
+     "source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
      "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-v3-production-august-2026"
     }
    ],
@@ -4708,7 +4708,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: NASA Nov 4 recap of the Oct 23 briefing still has Artemis III as a 2027 low-Earth-orbit docking test and the first crewed lunar landing as Artemis IV in 2028. No humans have landed on the Moon since Apollo 17. Musk's <5-year window runs to 2031. Status stays pending.",
+    "summary": "Fetched Dec 1 2026: NASA's Nov 4 recap of the Oct 23 briefing still has Artemis III as a 2027 low-Earth-orbit docking test and the first crewed lunar landing as Artemis IV in 2028. Wikipedia Artemis IV (updated Nov 28) still plans early 2028. No humans have landed on the Moon since Apollo 17. Musk's <5-year window runs to 2031. Status stays pending.",
     "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/"
    }
   },
@@ -5601,7 +5601,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Nov 28 2026: GitHub xai-org/x-algorithm README is still “X For You Feed Algorithm” (78 commits; Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 1 2026: GitHub xai-org/x-algorithm README is still “X For You Feed Algorithm” (78 commits; last notable update Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -5881,7 +5881,7 @@
      "change": "restated",
      "status": "partial",
      "quote": "For Flight 15, which we expect to happen next month, we're going to attempt to catch both the booster and the ship. This will be, if we succeed, will be the first time that an orbital launch vehicle has been fully recovered.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-15-catch-booster-and-ship-november-2026"
     }
    ],
@@ -5917,8 +5917,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Nov 27 2026: docs.x.ai still lists Grok 4.7 as the most capable model and has no grok-4.8. x.ai/news latest model post is still Grok 4.7 (Sep 21). The Nov 16 Bot soft-rollout of 4.8 (#524) also missed. No public massive-gains receipt for the new C++ stack.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Still missed. Fetched Dec 1 2026: docs.grok.com still lists Grok 4.7 as the most capable model and has no grok-4.8. spacexsi.com/news latest model post is still Grok 4.7 (Sep 21). No public massive-gains receipt for the new C++ stack. Status stays missed.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -6041,7 +6041,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: 'Working will be optional' remains a long-horizon claim (deadline 2045). Tesla's Oct 21 Q3 update still lists Optimus as a Fremont early ramp for Tesla's own use, not a labor replacement that makes working a hobby. Status stays pending.",
+    "summary": "Fetched Dec 1 2026: 'Working will be optional' remains a long-horizon claim (deadline 2045). Tesla's Oct 21 Q3 update still lists Optimus as a Fremont early ramp for Tesla's own use, not a labor replacement that makes working a hobby. No newer Tesla earnings since. Status stays pending.",
     "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"
    }
   },
@@ -6072,8 +6072,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: the US has not entered a goods-and-services-growth-exceeds-money-supply deflation regime. Fed Vice Chair Bowman (Nov 10) said core PCE inflation likely moved up to 3.3% in October; BLS Oct CPI was +0.4% m/m (core +0.3%). Fed funds still 3.75–4%. Deadline 2028. Status stays pending.",
-    "url": "https://www.reuters.com/business/feds-bowman-says-still-work-to-do-inflation-2026-11-10/"
+    "summary": "Fetched Dec 1 2026: the US has not entered a goods-and-services-growth-exceeds-money-supply deflation regime. Reuters (Nov 25): October core PCE ticked up to 3.3% y/y; Fed funds still 3.75–4.00% with a December hike expected. Deadline 2028. Status stays pending.",
+    "url": "https://www.reuters.com/business/fed-survey-shows-continued-growth-sticky-inflation-recent-weeks-2026-11-25/"
    }
   },
   {
@@ -6773,7 +6773,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: Wikipedia Gigafactory Texas still cites 16,506 Austin-area employees from Tesla's 2025 Travis County compliance report. No newer official 2026 headcount at 30k. Night-shift reporting (Teslarati Nov 5) is production hours, not a 30k headcount. Deadline 2028. Status stays pending.",
+    "summary": "Fetched Dec 1 2026: Wikipedia Gigafactory Texas (updated Nov 30) still cites 16,506 Austin-area employees from Tesla's 2025 Travis County compliance report. No newer official 2026 headcount at 30k. Deadline 2028. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/Gigafactory_Texas"
    }
   },
@@ -7091,7 +7091,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: Musk's Sep 22 claim that AI will beat all fields by end of 2027 or 2028 latest remains untested. No independent receipt that AI has surpassed humans across all scientific and professional fields. Deadline Dec 31 2028. Status stays pending.",
+    "summary": "Fetched Dec 1 2026: Musk's Sep 22 claim that AI will beat all fields by end of 2027 or 2028 latest remains untested. No independent receipt that AI has surpassed humans across all scientific and professional fields. Deadline Dec 31 2028. Status stays pending.",
     "url": "https://www.indiatoday.in/technology/news/story/elon-musk-says-ai-will-master-all-fields-by-2028-3001054-2026-09-23"
    }
   },
@@ -7153,7 +7153,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Nov 27 2026: no tranche-live post that the Oct 4 extra 220k GB300 hall is operational. Compute Atlas lists Minihard as operational and Gun Range as under construction — not a receipt the promised Oct 4 extra tranche is live. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 1 2026: no tranche-live post that the Oct 4 extra 220k GB300 hall is operational. Compute Atlas lists Minihard as operational and Gun Range as under construction — not a receipt the promised Oct 4 extra tranche is live. Status stays missed.",
     "url": "https://www.compute-atlas.com/operators/xai"
    }
   },
@@ -7710,8 +7710,8 @@
      "deadline": "2019-12-31",
      "change": "first",
      "status": "missed",
-     "quote": "What people should absolutely have zero concern about, and I mean 0, is that Tesla will achieve a 10,000 unit production week by the end of next year.",
-     "source": "https://electrek.co/2017/08/03/tesla-model-3-elon-musk-production-reservations/",
+     "quote": "What people should absolutely have zero concern about, I mean zero, is that Tesla will achieve a 10,000 unit production week by the end of next year.",
+     "source": "https://stockanalysis.com/stocks/tsla/transcripts/23968-q2-2017/",
      "url": "https://twoweeks.lol/predictions/tesla-20-million-cars/#tesla-10000-per-week-by-end-2018"
     },
     {
@@ -11346,7 +11346,7 @@
      "change": "restated",
      "status": "pending",
      "quote": "We expect Starship to fly weekly at some point in the first half of next year and then second half of next year twice weekly or maybe even more frequently than that by the end of next year.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-weekly-h1-twice-weekly-h2-2027"
     }
    ],
@@ -11754,8 +11754,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: x.ai/news still has no xAI game-studio title (latest: Grok Bot 1.0 Nov 2, Grok 4.7 Sep 21). Grok Build can make user games; that is not solo developers shipping studio-quality games as a market. Deadline 2027. Status stays pending.",
-    "url": "https://x.ai/news"
+    "summary": "Fetched Dec 1 2026: spacexsi.com/news still has no xAI game-studio title (latest model post: Grok 4.7 Sep 21). Grok Build can make user games; that is not solo developers shipping studio-quality games as a market. Deadline 2027. Status stays pending.",
+    "url": "https://spacexsi.com/news"
    }
   },
   {
@@ -11785,8 +11785,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: CXMT held 9.5% of global DRAM revenue in Q2 2026 (TrendForce) and is expanding wafers toward ~600k/month by 2028; Dan Niles (Nov 3) cites ~8% share aiming at 20% by 2028. China is making more RAM, but the 2028 'a lot of RAM' claim is still ahead. Status stays pending.",
-    "url": "https://eastasiabrief.com/semiconductors/cxmt-plans-4f2-server-dram-launch-hitting-memory-shares-681"
+    "summary": "Fetched Dec 1 2026: Counterpoint via PCTestBench/MA-NO (Nov 8 / Nov 28) puts CXMT at about 9% of global DRAM revenue in Q3 2026 (down from ~10% in Q2). Morgan Stanley still cites ~500k wafers/month by 2028. China is making more RAM, but the 2028 'a lot of RAM' claim is still ahead. Status stays pending.",
+    "url": "https://www.ma-no.org/en/news-and-events/technology/cxmt-now-accounts-for-9-of-global-dram-revenue"
    }
   },
   {
@@ -11816,8 +11816,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 13 2026: SpaceX (SPCX) trades around a ~$1.9T market cap (Motley Fool citing $139.94 close Nov 12), far below $100 trillion. Deadline 2036. Status stays pending.",
-    "url": "https://www.fool.com/investing/2026/10/31/is-spacex-stock-a-buy-after-plummeting-28/"
+    "summary": "Fetched Dec 1 2026: SpaceX (SPCX) market cap is about $1.82–$1.87T (GuruFocus / Motley Fool Dec 1), far below $100 trillion. Deadline 2036. Status stays pending.",
+    "url": "https://www.gurufocus.com/stock/SPCX/report"
    }
   },
   {
@@ -11935,7 +11935,7 @@
      "change": "first",
      "status": "pending",
      "quote": "I'm fairly confident of being able to bring an incremental 10 gigawatts of compute online in 2027. That would be in addition to the roughly 3 gigawatts, maybe 2 and a half to 3 gigawatts that we'll have online by the end of this year. So, I would be surprised if we brought on less than 13 gigawatts of compute by the end of next year.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/spacex-13-gigawatts-ai-compute-end-2027/"
     }
    ],
@@ -11966,7 +11966,7 @@
      "change": "first",
      "status": "pending",
      "quote": "We're tracking to be able to bring roughly 200,000 GB300s online per month for every month [that remains] this year and continuing that pace next year with next year being primarily Rubin compute.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/spacex-13-gigawatts-ai-compute-end-2027/#spacex-200k-gb300-per-month-rest-of-2026"
     }
    ],
@@ -11997,7 +11997,7 @@
      "change": "first",
      "status": "pending",
      "quote": "We're also planning to have the most powerful training cluster online by the end of Q2, which will be 440,000 Vera Rubin computers deployed for optimal training.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/spacex-13-gigawatts-ai-compute-end-2027/#spacex-440k-vera-rubin-training-cluster-q2-2027"
     }
    ],
@@ -12028,7 +12028,7 @@
      "change": "first",
      "status": "pending",
      "quote": "In a nutshell, what this implies for SpaceX annual recurring revenue by the end of '27 is somewhere between $500 billion and a trillion.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/spacex-revenue-exceeds-nasa-budget-2026/#spacex-arr-500-billion-to-1-trillion-end-2027"
     }
    ],
@@ -12059,7 +12059,7 @@
      "change": "first",
      "status": "pending",
      "quote": "What I expect over time is not in the distant future, probably within three years, is that we will have about 100 times the bandwidth of the current Starlink constellation.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starlink-100x-bandwidth-within-three-years"
     }
    ],
@@ -12090,7 +12090,7 @@
      "change": "first",
      "status": "delivered",
      "quote": "We already are in early deployment with some trusted customers, and we expect to be in wide deployment within a few weeks for enterprise customers for GrokBot.",
-     "source": "https://x.com/cb_doge/status/2112653610953887818",
+     "source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
      "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-bot-enterprise-wide-deployment-few-weeks"
     }
    ],
@@ -12263,7 +12263,7 @@
    "title": "xAI's Gun Range data center in Memphis up and running by the end of November 2026",
    "company": "xAI",
    "topic": "AI",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2026-10-31",
    "first_deadline": "2026-11-30",
    "current_deadline": "2026-11-30",
@@ -12277,14 +12277,14 @@
      "date_made": "2026-10-31",
      "deadline": "2026-11-30",
      "change": "first",
-     "status": "pending",
+     "status": "missed",
      "quote": "Gun Range is tracking to be operational by end of November and Spam in December.",
      "source": "https://x.com/elonmusk/status/2116587474021691629",
      "url": "https://twoweeks.lol/predictions/grok-5-release/#xai-gun-range-data-center-operational-end-november-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until Nov 30, 2026. Fetched Nov 28 2026: Compute Atlas still lists xAI's Gun Range data center (Tulane Road, Southaven) as under construction (last updated Nov 17). Minihard is operational; Gun Range is not. No independent receipt that Gun Range is running AI workloads. Two days left on the deadline.",
+    "summary": "Missed. Deadline was Nov 30 2026. Fetched Dec 1 2026: Compute Atlas still lists xAI's Gun Range data center (8325 Tulane Road, Southaven) as under construction (last updated Nov 17). Minihard is operational; Gun Range and Spam are not. The Nov 30 TVA-grid hookup is Colossus 2 power, not a receipt that Gun Range is running AI workloads.",
     "url": "https://www.compute-atlas.com/facilities/xai-tulane-road-southaven-ms"
    }
   },
@@ -12421,8 +12421,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Deadline was Nov 16. Fetched Nov 27 2026: docs.x.ai still lists Grok 4.7 as the most capable model with no grok-4.8; x.ai/news has no 4.8 post. Status stays missed.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Still missed. Deadline was Nov 16. Fetched Dec 1 2026: docs.grok.com still lists Grok 4.7 as the most capable model with no grok-4.8; spacexsi.com/news has no 4.8 post. The related general-release card #530 is now also missed. Status stays missed.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -12493,7 +12493,7 @@
    "title": "Grok 4.8 general release in a week or two (by Dec 1, 2026)",
    "company": "xAI",
    "topic": "AI",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2026-11-17",
    "first_deadline": "2026-12-01",
    "current_deadline": "2026-12-01",
@@ -12507,15 +12507,15 @@
      "date_made": "2026-11-17",
      "deadline": "2026-12-01",
      "change": "first",
-     "status": "pending",
+     "status": "missed",
      "quote": "We did do a soft rollout to some Bot users, but still have another week or two of polish before general release",
      "source": "https://x.com/elonmusk/status/2122758986483269956",
      "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two"
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 1, 2026. Fetched Nov 28 2026: docs.x.ai still lists Grok 4.7 as the most capable model and has no grok-4.8. x.ai/news newest model post is still Introducing Grok 4.7 (Sep 21). General release has not happened; three days left.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Missed. Deadline was Dec 1 2026. Fetched Dec 1 2026: docs.grok.com/docs/models still lists Grok 4.7 as the most capable model and has no grok-4.8. spacexsi.com/news newest model post is still Introducing Grok 4.7 (Sep 21). No general-release announcement.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -12540,7 +12540,7 @@
      "change": "first",
      "status": "pending",
      "quote": "we'll be accelerating that next year to over a gigawatt a month of AI or probably at that point deservedly superintelligence compute every month by the end of next year",
-     "source": "https://x.com/wallstengine/status/2123212558438134157",
+     "source": "https://www.youtube.com/watch?v=DY8clym2-jQ&t=2430s",
      "url": "https://twoweeks.lol/predictions/spacex-13-gigawatts-ai-compute-end-2027/#spacex-1-gw-ai-compute-per-month-end-2027"
     }
    ],
@@ -12638,8 +12638,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11, 2026. On Nov 27 2026 Musk said a V15 point release letting owners point at a spot on the Reality View screen and have the car go there is coming in a week or two. As of Nov 27 owners on V15 have Reality View, but not this feature.",
-    "url": "https://x.com/elonmusk/status/2126513022080631259"
+    "summary": "Pending until Dec 11 2026. Fetched Dec 1 2026: Learn My EV (updated Nov 29) still has Musk's Nov 27 'week or two' point-to-go Reality View feature as upcoming, not in owners' cars. Deadline 10 days out. Status stays pending.",
+    "url": "https://www.learnmyev.com/post/tesla-fsd-v15-rollout-release-notes-reality-view-25x-safety"
    }
   },
   {
@@ -12668,7 +12668,10 @@
      "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-play-video-games-real-time-2027"
     }
    ],
-   "resolution": null
+   "resolution": {
+    "summary": "Pending until Dec 31 2027. Fetched Dec 1 2026: TeslaNorth (Nov 30) and others recap Musk's Nov 29 claim. Groktimus (video-in / keyboard-out software) has no public livestream yet, and no Optimus robot has played a game in real time. Status stays pending.",
+    "url": "https://teslanorth.com/2026/11/29/tesla-groktimus-diablo-iv-livestream/"
+   }
   }
  ],
  "statements": 483,

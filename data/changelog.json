@@ -1,13 +1,29 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-11-30",
+ "retrieved": "2026-12-01",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 360,
  "statements": 483,
- "count": 431,
+ "count": 433,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-01",
+   "kind": "prediction",
+   "slug": "xai-gun-range-data-center-operational-end-november-2026",
+   "claim_id": "c518",
+   "change": "Verdict: Pending → Missed. November 30 deadline passed with no public confirmation Gun Range is running AI workloads. Compute Atlas still lists the Tulane Road Southaven site as under construction.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#xai-gun-range-data-center-operational-end-november-2026"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "prediction",
+   "slug": "grok-4-8-general-release-week-or-two",
+   "claim_id": "c530",
+   "change": "Verdict: Pending → Missed. December 1 deadline passed with no Grok 4.8 general release. xAI docs still list Grok 4.7 as the flagship; SpaceXSI news newest model post is still Introducing Grok 4.7 (Sep 21).",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two"
+  },
   {
    "date": "2026-11-29",
    "kind": "prediction",

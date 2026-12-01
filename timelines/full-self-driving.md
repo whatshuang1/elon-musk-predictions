@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for Tesla Full Self-Driving
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/), which scores each dated Musk claim against what happened. Generated 2026-11-30 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/), which scores each dated Musk claim against what happened. Generated 2026-12-01 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Unsupervised FSD in Texas and California in 2025 (We, Robot). **Verdict:** missed. **First said:** 2014-10-10. **First deadline:** 2018-06-01. **Current deadline:** 2025-12-31. **Times moved:** 12.
 
@@ -11,7 +11,7 @@ Deadlines in order: Oct 2020 → 2018 → Oct 2018 → Jun 2018 → Apr 2019 →
 | Said on | Musk's words | Source |
 |---|---|---|
 | 2014-05-16 | "Probably, I guess, I don't know, seven or eight years from now, half of all cars produced will be fully autonomous." | [source](https://www.youtube.com/watch?v=pxS9mlZ7n8s&t=1018s) |
-| 2014-06-03 | "I am confident that in less than a year you will be able to go from highway on ramp to highway exists without touching any controls." | [source](https://electrek.co/2014/06/04/teslas-2014-shareholder-meeting-video/) |
+| 2014-06-03 | "I'm confident that in less than a year, you'll be able to go from highway on-ramp to highway exit without touching any controls." | [source](https://www.youtube.com/watch?v=gXeqFrwfIsA&t=950s) |
 | 2014-10-01 | "A Tesla car next year will probably be 90-percent capable of autopilot. Like, so 90 percent of your miles can be on auto." | [source](https://www.youtube.com/watch?v=EJmhpgW0Dmc) |
 | 2014-10-10 | "Like maybe five or six years from now, I think we'll be able to achieve true autonomous driving where you could literally get in the car, go to sleep and wake up at your destination." | [source](https://www.youtube.com/watch?v=Bjq6tXRKfUQ&t=218s) |
 | 2015-03-17 | "I almost view it as like a solved problem. We know exactly what to do, and we'll be there in a few years." | [source](https://www.youtube.com/watch?v=TDm6Snkle70) |
@@ -39,7 +39,7 @@ Deadlines in order: Oct 2020 → 2018 → Oct 2018 → Jun 2018 → Apr 2019 →
 | 2022-03-29 | "FSD Beta should be available in Europe for LHD this summer, RHD a few months later. These dates depend on regulatory approval." | [source](https://x.com/elonmusk/status/1508890304287592450) |
 | 2022-09-30 | "We're hopeful to be able to, I think from a technical standpoint FSD Beta should be, should be possible to roll out FSD Beta worldwide by the end of this year." | [source](https://www.youtube.com/watch?v=ODSJsviD_SU&t=10349s) |
 | 2022-11-01 | "The Tesla Autopilot team and AI team has done an incredible job building real-world AI and we're able to go to wide beta for all full self-driving customers in North America this year." | [source](https://www.youtube.com/watch?v=y2QSBdFfnRI) |
-| 2023-07-19 | "I know I am the boy who cried FSD, but I think we will be better than human by the end of this year." | [source](https://www.cnbc.com/2023/07/19/tesla-tsla-earnings-q2-2023.html) |
+| 2023-07-19 | "Now, I know I'm the boy who cried FSD. I think we'll be better than human by the end of this year." | [source](https://stockanalysis.com/stocks/tsla/transcripts/64159-q2-2023/) |
 | 2023-11-12 | "About 2 weeks" | [source](https://twitter.com/elonmusk/status/1723852174818471956) |
 | 2023-11-23 | "Supervised FSD is vastly safer than human driving. Unsupervised FSD is trending well. Over time, Version 12 (end-to-end neural nets) will far exceed human safety even when unsupervised." | [source](https://x.com/elonmusk/status/1727484899374899687) |
 | 2024-10-10 | "We do expect to start fully autonomous unsupervised FSD in Texas and California next year. That's with the Model 3 and Model Y." | [source](https://www.youtube.com/watch?v=6v6dbxPlsXs) |
@@ -53,7 +53,7 @@ Deadlines in order: Oct 2020 → 2018 → Oct 2018 → Jun 2018 → Apr 2019 →
 | 2025-08-06 | "Tesla is training a new FSD model with ~10X params and a big improvement to video compression loss. Probably ready for public release end of next month if testing goes well." | [source](https://x.com/elonmusk/status/1953003713666400755) |
 | 2025-08-08 | "The FSD software update next month will be a major step-change improvement for rare conditions" | [source](https://x.com/elonmusk/status/1953658200471040159) |
 | 2026-01-22 | "We hope to get Supervised Full Self-Driving approval in Europe, hopefully next month, and then maybe a similar timing, timing for China." | [source](https://www.youtube.com/watch?v=IgifEgm1-e0) |
-| 2026-04-22 | "Version 15, hopefully by the end of this year, but certainly by early next year. That will be a complete overhaul of the software architecture, and will run on AI5." | [source](https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/) |
+| 2026-04-22 | "Version 15, hopefully by the end of this year, but certainly by early next year. That will be a complete overhaul of the software architecture, and will run on AI4." | [source](https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/) |
 | 2026-05-18 | "probably 90% of all distance driven will be driven by the AI in a self driving car" | [source](https://www.youtube.com/watch?v=NgsUPJBNZcc&t=504s) |
 | 2026-06-18 | "This functionality will be there in about 3 months or so." | [source](https://x.com/elonmusk/status/2067430722399539385) |
 | 2026-10-21 | "We are now approved in many countries in Europe, and we are hoping for an EU-wide approval. It is hard to predict, but maybe within a few months, but I would be surprised if it takes longer than Q1." | [source](https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/) |

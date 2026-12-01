@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for Tesla Optimus
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/), which scores each dated Musk claim against what happened. Generated 2026-11-30 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/), which scores each dated Musk claim against what happened. Generated 2026-12-01 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Optimus high-volume external production 2026. **Verdict:** pending. **First said:** 2024-07-01. **First deadline:** 2026-12-31. **Current deadline:** 2027-12-31. **Times moved:** 1.
 
@@ -30,7 +30,7 @@ Deadlines in order: 2026 → 2027.
 | 2026-01-22 | "Probably sometime next year, I'd say by the end of next year, I think we'd be selling humanoid robots to the public." | [source](https://www.youtube.com/watch?v=IgifEgm1-e0) |
 | 2026-01-28 | "We are going to take the Model S and X production space in our Fremont factory and convert that into an Optimus factory with a long-term goal of having a million units a year. I'm confident that we'll get to a million units a year in Fremont of Optimus 3." | [source](https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/) |
 | 2026-01-28 | "We will probably unveil Optimus 3 in a few months. I think it's going to be quite surprising to people." | [source](https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/) |
-| 2026-04-22 | "Start of production is, we're assuming, somewhere around the late July, August timeframe." | [source](https://whatsuptesla.com/2026/04/22/tesla-q1-2026-earnings-call-elon-musks-vision-for-the-ai-robotics-future-april-22-2026/) |
+| 2026-04-22 | "Start of production is, we're assuming, somewhere around the late July, August timeframe." | [source](https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/) |
 | 2026-04-22 | "And we're constructing a second Optimus factory at our Giga Texas location, and that will probably start production around summer next year." | [source](https://transcripts.platformaeronaut.com/transcripts/TSLA-1Q26-transcript) |
 | 2026-05-19 | "That there will be in 5 years, let's say at least 100 million humanoid robots, but maybe a billion." | [source](https://www.youtube.com/watch?v=3PTCFgmUVaE) |
 | 2026-06-17 | "A legion of Optimi combined with solar panels will constitute the first Von Neumann probe" | [source](https://x.com/elonmusk/status/2067128845623611830) |
