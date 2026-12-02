@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-01",
+ "retrieved": "2026-12-02",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 360,
- "statements": 483,
- "count": 433,
+ "claims": 361,
+ "statements": 484,
+ "count": 435,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-02",
+   "kind": "prediction",
+   "slug": "fsd-beta-europe-summer-2022",
+   "claim_id": "c124",
+   "change": "Verdict: Missed → Delivered-late. FSD Supervised (Tesla Assisted Driving) was approved in the Netherlands on April 10 2026 and rolled out to Dutch owners, about 3.5 years after the summer 2022 target.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-beta-europe-summer-2022"
+  },
   {
    "date": "2026-12-01",
    "kind": "prediction",
@@ -23,6 +31,14 @@
    "claim_id": "c530",
    "change": "Verdict: Pending → Missed. December 1 deadline passed with no Grok 4.8 general release. xAI docs still list Grok 4.7 as the flagship; SpaceXSI news newest model post is still Introducing Grok 4.7 (Sep 21).",
    "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "prediction",
+   "slug": "fsd-v15-parking-update-this-weekend-december-2026",
+   "claim_id": "c537",
+   "change": "New prediction: On Dec 1 2026, after a Tesla AI engineer said more parking improvements are coming in the next FSD release, Musk said it will hopefully be released this weekend (https://x.com/elonmusk/status/2127951550530396338).",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026"
   },
   {
    "date": "2026-11-29",

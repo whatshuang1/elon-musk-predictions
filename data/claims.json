@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-01",
+ "retrieved": "2026-12-02",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -1708,8 +1708,8 @@
     }
    ],
    "resolution": {
-    "summary": "No longer merely disputed — definitively false. Musk admitted in January 2025 that HW3 computers would need upgrading for Full Self-Driving, and in April 2026 confirmed HW3 'simply does not have the capability to achieve unsupervised FSD.' Fetched Oct 5 2026: HW3 cars run FSD v14.2 Lite (supervised); Tesla has said HW3 will not get Unsupervised FSD or join Robotaxi. Missed.",
-    "url": "https://tslna.com/en/tesla-hw3-vs-hw4-fsd/"
+    "summary": "No longer merely disputed — definitively false. Musk admitted in January 2025 that HW3 computers would need upgrading for Full Self-Driving, and in April 2026 confirmed HW3 'simply does not have the capability to achieve unsupervised FSD.' Fetched Dec 2 2026: FSD v15 is HW4/AI4 only; HW3 cars stay on FSD v14.3 Lite. Tesla has said HW3 will not get Unsupervised FSD or join Robotaxi. Missed.",
+    "url": "https://carsandplates.com/tesla-fsd-v15/"
    }
   },
   {
@@ -2066,7 +2066,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: no self-sustaining Mars city exists. Deadline 2050. Status stays pending.",
+    "summary": "Fetched Dec 2 2026: no self-sustaining Mars city exists. Deadline 2050. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program"
    }
   },
@@ -2451,8 +2451,8 @@
     }
    ],
    "resolution": {
-    "summary": "Partially delivered. FSD v14.1 (October 2025) shipped 'Arrival Options'/'Parking at Destination' — robotaxi-style drop-offs where the car parks itself at the destination — but the full Banish flow (exit the car, it drives off unoccupied to find parking, returns via one-tap Summon) had not shipped by the 2025 deadline. Fetched Sep 5 2026: 2026.26 / FSD 14.3 release notes improve parking-spot selection and map pins; no unoccupied park-and-return Banish. Status stays partial.",
-    "url": "https://www.notateslaapp.com/software-updates/version/2026.26.6.5/release-notes"
+    "summary": "Partially delivered. FSD v14.1 (October 2025) shipped Arrival Options / Parking at Destination, but the full Banish flow (exit the car, it drives off unoccupied to find parking, returns via one-tap Summon) had not shipped by the 2025 deadline. Fetched Dec 2 2026: FSD v15 adds garage parking and tap-a-lot Reality View; Not a Tesla App says you still cannot pick a specific space while FSD is driving, and unoccupied park-and-return Banish has not shipped. Status stays partial.",
+    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
    }
   },
   {
@@ -2983,8 +2983,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: Musk said Oct 30 that Blindsight is ready from an engineering standpoint and waiting on regulatory approval. No public confirmation of restored limited sight in a 2026 human implant that would close this card. Status stays pending.",
-    "url": "https://driveteslacanada.ca/news/elon-musk-neuralink-blindsight-ready-regulatory-approval/"
+    "summary": "Fetched Dec 2 2026: Neuralink's visual-prosthesis page still lists Blindsight as a future U.S. trial via the patient registry. No public confirmation of restored limited sight in a 2026 human implant. Status stays pending.",
+    "url": "https://neuralink.com/trials/visual-prosthesis/"
    }
   },
   {
@@ -3107,8 +3107,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: last official Neuralink implant count remains 21 trial participants (Jan 28 2026). No public high-volume production or fully automated-surgery receipt for 2026. Status stays pending.",
-    "url": "https://intnews.it/en/neuralink-competitors/"
+    "summary": "Fetched Dec 2 2026: Neuralink's Nov 25 update says the FDA approved the LINK Pivotal Study and that over 30 participants have been implanted in early feasibility studies. That is still a clinical trial of tens of patients, not high-volume production or almost-entirely automated surgery. Status stays pending.",
+    "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
    }
   },
   {
@@ -3319,7 +3319,7 @@
      "date_made": "2022-03-29",
      "deadline": "2022-09-22",
      "change": "first",
-     "status": "missed",
+     "status": "delivered-late",
      "quote": "FSD Beta should be available in Europe for LHD this summer, RHD a few months later. These dates depend on regulatory approval.",
      "source": "https://x.com/elonmusk/status/1508890304287592450",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-beta-europe-summer-2022"
@@ -3336,8 +3336,8 @@
     }
    ],
    "resolution": {
-    "summary": "Musk said at Davos (Jan 22, 2026) European FSD approval was coming 'hopefully next month.' The Dutch authority RDW granted European type approval for FSD Supervised on April 10, 2026 — about six weeks after the Feb 2026 target. Caveats: it covers FSD 'Supervised' (classified Level 2 driver assistance, not self-driving), applies in the Netherlands first with EU-wide recognition still pending, and China approval has not happened.",
-    "url": "https://electrek.co/2026/04/10/tesla-fsd-supervised-approved-netherlands-rdw-europe/"
+    "summary": "Musk said FSD Beta would be available in Europe for left-hand-drive cars in summer 2022. No customer beta launched that year. The promised software later shipped: the Dutch RDW granted type approval for FSD Supervised (Tesla Assisted Driving, the European name for FSD Beta/Supervised) on April 10 2026, and Tesla Europe said it would begin rolling out in the Netherlands shortly. Fetched Dec 2 2026: RDW's April 10 notice remains in force; FSD Europe Tracker lists 12 EU countries; Tesla is rolling Assisted Driving v14.3 to Dutch owners. Status: delivered-late (L7).",
+    "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
    }
   },
   {
@@ -3398,7 +3398,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Nov 27 2026: Tesla has Optimus in early-ramp Fremont production but has not shown the Gen 3 body as an official unveil. App leaks and a promised unscripted video are not an Optimus 3 reveal. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 2 2026: iotdigitaltwinplm.com (Dec 2) says Tesla has not publicly unveiled Optimus Gen 3; Wikipedia Optimus has no official Gen 3 unveil. Tesla's 2026 Annual Meeting is Dec 3 at Giga Texas. App leaks and a promised unscripted video are not an Optimus 3 reveal. Status stays missed.",
     "url": "https://en.wikipedia.org/wiki/Optimus_(robot)"
    }
   },
@@ -3560,8 +3560,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 1 2026: Tesla's first-wave FSD (Supervised) v15.0.1 still has not gone wide. FrunkLab (updated Nov 28) and EV Bandit (Nov 30) still put the wide/holiday-update launch in December. Status stays pending.",
-    "url": "https://www.frunklab.com/news/tesla-fsd-v15-rollout-reality-view"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 2 2026: FSD (Supervised) v15.0.1 is still early-access only. Not a Tesla App (Dec 1) still puts the wide release with the December Holiday Update; no public wide launch today. Status stays pending.",
+    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
    }
   },
   {
@@ -5012,8 +5012,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Nov 27 2026: Tesla software 2026.44.1 added a Grok button in the navigation search bar for voice requests such as finding nearby hospitals, and 2026.26 Grok Commands still cover phone, music, climate and Controls search. That is not conversational Grok telling FSD to turn or park. Customer cars remain FSD (Supervised).",
-    "url": "https://tescamstudio.com/news/2026-11-20-evening"
+    "summary": "Still missed. Fetched Dec 2 2026: FSD v15 release notes and Not a Tesla App (Dec 1) cover Reality View, parking-lot tap, and garage parking. That is not conversational Grok telling FSD to turn or park. Customer cars remain FSD (Supervised). Status stays missed.",
+    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
    }
   },
   {
@@ -5229,8 +5229,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: Flight 15 flew Ship 42, so 2026 Starship production continues, but there is no public count that SpaceX has completed ~10 more Starships this year. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/Starship_flight_15"
+    "summary": "Fetched Dec 2 2026: Starship Desk pipeline (updated Dec 2) has stacking complete only through Ship 45, S46 at first section, S47 unrecorded. That is not ~10 more completed ships in 2026. Deadline Dec 31. Status stays pending.",
+    "url": "https://starshipdesk.com/pipeline/"
    }
   },
   {
@@ -5601,7 +5601,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 1 2026: GitHub xai-org/x-algorithm README is still “X For You Feed Algorithm” (78 commits; last notable update Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 2 2026: GitHub xai-org/x-algorithm README is still 'X For You Feed Algorithm' (79 commits; Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -5917,8 +5917,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 1 2026: docs.grok.com still lists Grok 4.7 as the most capable model and has no grok-4.8. spacexsi.com/news latest model post is still Grok 4.7 (Sep 21). No public massive-gains receipt for the new C++ stack. Status stays missed.",
-    "url": "https://docs.grok.com/docs/models"
+    "summary": "Still missed. Fetched Dec 2 2026: docs.grok.com lists Grok 4.7 as 'the most capable model we've built' and has no grok-4.8. No public massive-gains receipt for the C/C++ stack rewrite. Status stays missed.",
+    "url": "https://docs.grok.com/developers/models"
    }
   },
   {
@@ -7122,8 +7122,8 @@
     }
    ],
    "resolution": {
-    "summary": "Musk (Sep 24) was “cautiously optimistic” SpaceX would have a Fable/GPT-6 level model in 2 to 3 months (deadline Dec 24 2026). Fetched Nov 24 2026: docs.x.ai flagship is still grok-4.7; Grok 4.8 has not shipped. Status stays pending.",
-    "url": "https://docs.x.ai/developers/models"
+    "summary": "Musk (Sep 24) was cautiously optimistic SpaceX would have a Fable/GPT-6 level model in 2 to 3 months (deadline Dec 24 2026). Fetched Dec 2 2026: docs.grok.com flagship is still grok-4.7; Grok 4.8 has not shipped. Status stays pending.",
+    "url": "https://docs.grok.com/developers/models"
    }
   },
   {
@@ -7153,7 +7153,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 1 2026: no tranche-live post that the Oct 4 extra 220k GB300 hall is operational. Compute Atlas lists Minihard as operational and Gun Range as under construction — not a receipt the promised Oct 4 extra tranche is live. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 2 2026: no tranche-live post that the Oct 4 extra 220k GB300 hall is operational. Compute Atlas lists Minihard as operational and Gun Range as under construction (last updated Nov 17) — not a receipt the promised Oct 4 extra tranche is live. Status stays missed.",
     "url": "https://www.compute-atlas.com/operators/xai"
    }
   },
@@ -12284,7 +12284,7 @@
     }
    ],
    "resolution": {
-    "summary": "Missed. Deadline was Nov 30 2026. Fetched Dec 1 2026: Compute Atlas still lists xAI's Gun Range data center (8325 Tulane Road, Southaven) as under construction (last updated Nov 17). Minihard is operational; Gun Range and Spam are not. The Nov 30 TVA-grid hookup is Colossus 2 power, not a receipt that Gun Range is running AI workloads.",
+    "summary": "Missed. Deadline was Nov 30 2026. Fetched Dec 2 2026: Compute Atlas still lists xAI's Gun Range data center (8325 Tulane Road, Southaven) as under construction (last updated Nov 17). Minihard is operational; Gun Range and Spam are not. The Dec 1 TVA-grid hookup is Colossus 2 power, not a receipt that Gun Range is running AI workloads.",
     "url": "https://www.compute-atlas.com/facilities/xai-tulane-road-southaven-ms"
    }
   },
@@ -12421,8 +12421,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Deadline was Nov 16. Fetched Dec 1 2026: docs.grok.com still lists Grok 4.7 as the most capable model with no grok-4.8; spacexsi.com/news has no 4.8 post. The related general-release card #530 is now also missed. Status stays missed.",
-    "url": "https://docs.grok.com/docs/models"
+    "summary": "Still missed. Deadline was Nov 16. Fetched Dec 2 2026: docs.grok.com still lists Grok 4.7 as the most capable model with no grok-4.8. The related general-release card #530 is also missed. Status stays missed.",
+    "url": "https://docs.grok.com/developers/models"
    }
   },
   {
@@ -12514,8 +12514,8 @@
     }
    ],
    "resolution": {
-    "summary": "Missed. Deadline was Dec 1 2026. Fetched Dec 1 2026: docs.grok.com/docs/models still lists Grok 4.7 as the most capable model and has no grok-4.8. spacexsi.com/news newest model post is still Introducing Grok 4.7 (Sep 21). No general-release announcement.",
-    "url": "https://docs.grok.com/docs/models"
+    "summary": "Missed. Deadline was Dec 1 2026. Fetched Dec 2 2026: docs.grok.com still lists Grok 4.7 as the most capable model and has no grok-4.8. asof.is (Dec 2) names Grok 4.7 as the newest flagship. No general-release announcement.",
+    "url": "https://docs.grok.com/developers/models"
    }
   },
   {
@@ -12638,8 +12638,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11 2026. Fetched Dec 1 2026: Learn My EV (updated Nov 29) still has Musk's Nov 27 'week or two' point-to-go Reality View feature as upcoming, not in owners' cars. Deadline 10 days out. Status stays pending.",
-    "url": "https://www.learnmyev.com/post/tesla-fsd-v15-rollout-release-notes-reality-view-25x-safety"
+    "summary": "Pending until Dec 11 2026. Fetched Dec 2 2026: Not a Tesla App (Dec 1) still has Musk's Nov 27 point-to-go Reality View feature as an upcoming point release, not in owners' cars. Status stays pending.",
+    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
    }
   },
   {
@@ -12672,8 +12672,39 @@
     "summary": "Pending until Dec 31 2027. Fetched Dec 1 2026: TeslaNorth (Nov 30) and others recap Musk's Nov 29 claim. Groktimus (video-in / keyboard-out software) has no public livestream yet, and no Optimus robot has played a game in real time. Status stays pending.",
     "url": "https://teslanorth.com/2026/11/29/tesla-groktimus-diablo-iv-livestream/"
    }
+  },
+  {
+   "claim_id": "c537",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026",
+   "title": "Next FSD V15 update with better parking, hopefully this weekend (Dec 6 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "status": "pending",
+   "first_said": "2026-12-01",
+   "first_deadline": "2026-12-06",
+   "current_deadline": "2026-12-06",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 537,
+     "date_made": "2026-12-01",
+     "deadline": "2026-12-06",
+     "change": "first",
+     "status": "pending",
+     "quote": "Hopefully released this weekend",
+     "source": "https://x.com/elonmusk/status/2127951550530396338",
+     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 6 2026. Fetched Dec 2 2026: Not a Tesla App still treats Phil Duan's 'more parking improvements' and Musk's 'hopefully this weekend' as upcoming, not in owners' cars. Status stays pending.",
+    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
+   }
   }
  ],
- "statements": 483,
- "count": 360
+ "statements": 484,
+ "count": 361
 }
