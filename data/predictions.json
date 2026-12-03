@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-03",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 361,
- "statements": 484,
- "count": 484,
+ "claims": 362,
+ "statements": 485,
+ "count": 485,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -735,7 +735,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=6v6dbxPlsXs",
    "source_type": "video",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 52,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 106,
@@ -3381,7 +3381,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2032816322929897506",
    "source_type": "tweet",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 204,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 216,
@@ -4057,7 +4057,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2079758604656316619",
    "source_type": "tweet",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 236,
@@ -4078,7 +4078,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=9H5y9Uag8AA",
    "source_type": "video",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 237,
@@ -4124,7 +4124,7 @@
    "goalpost_history": [],
    "primary_source": "https://elonmuskarchive.org/video/economist-elon-musk-2026-07-23",
    "source_type": "transcript",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 239,
@@ -4166,7 +4166,7 @@
    "goalpost_history": [],
    "primary_source": "https://elonmuskarchive.org/video/economist-elon-musk-2026-07-23",
    "source_type": "transcript",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 241,
@@ -6638,7 +6638,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/23984-q3-2013/",
    "source_type": "transcript",
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 362,
@@ -9389,7 +9389,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2110789964430786745",
    "source_type": "tweet",
-   "last_checked": "2026-11-14"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 497,
@@ -10169,7 +10169,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-03"
   },
   {
    "id": 534,
@@ -10253,6 +10253,27 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2127951550530396338",
    "source_type": "tweet",
+   "last_checked": "2026-12-02"
+  },
+  {
+   "id": 538,
+   "slug": "more-ai-launched-to-space-yearly-than-on-earth-2031",
+   "claim_id": "c538",
+   "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#more-ai-launched-to-space-yearly-than-on-earth-2031",
+   "title": "More AI launched to space each year than all AI on Earth, within five years (by Feb 2031)",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Starmind",
+   "quote": "Five years from now, my prediction is we will launch and be operating every year more AI in space than the cumulative total on Earth.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-02-05",
+   "deadline": "2031-02-28",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.dwarkesh.com/p/elon-musk",
+   "source_type": "transcript",
    "last_checked": "2026-12-02"
   }
  ]

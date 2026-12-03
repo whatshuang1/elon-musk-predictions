@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-03",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -1430,8 +1430,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 15 2026: $20,000–$30,000 remains Tesla's stated long-term / at-scale Optimus target, not a current sticker. Optimus is not on public sale. Deadline 2030. Status stays pending.",
-    "url": "https://www.theverge.com/tech/1016492/tesla-optimus-robots-production-musk-q3-earnings"
+    "summary": "Fetched Dec 3 2026: $20,000–$30,000 remains Tesla's stated long-term / at-scale Optimus target, not a current sticker. The Humanoid Report: no public price, no sales channel; internal Fremont early production only. Deadline 2030. Status stays pending.",
+    "url": "https://www.thehumanoid.report/robots/tesla-optimus/"
    }
   },
   {
@@ -2845,8 +2845,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: no public release of a full-length Grok Imagine Odyssey movie. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Fetched Dec 3 2026: no full-length Grok Imagine Odyssey movie. The Guardian (Oct 27) reviewed a seven-minute Episode 1 (Wonder Studios, posted Oct 23); Musk's year-end full-length bar is unmet and the deadline is still Dec 31. Status stays pending.",
+    "url": "https://www.theguardian.com/technology/2026/oct/27/reviewers-slate-musk-ai-grok-odyssey-film-nolan"
    }
   },
   {
@@ -3206,8 +3206,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: no lab or product claims that AI exceeds the sum of all human intelligence. Deadline ~2031. Status stays pending.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Fetched Dec 3 2026: no lab or product claims that AI exceeds the sum of all human intelligence. Flagship is still Grok 4.7. Deadline ~2031. Status stays pending.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -3560,8 +3560,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 2 2026: FSD (Supervised) v15.0.1 is still early-access only. Not a Tesla App (Dec 1) still puts the wide release with the December Holiday Update; no public wide launch today. Status stays pending.",
-    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 3 2026: FSDriving (updated 3 Dec 05:54 UTC) still has FSD (Supervised) v15.0.1 on US HW4 Model Y only (TeslaFi sample 82 cars, 0.7%). Wide release remains a Holiday Update target, not a completed release. Early-access is not wide release. Status stays pending.",
+    "url": "https://fsdriving.com/fsd"
    }
   },
   {
@@ -5260,8 +5260,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: docs.x.ai still lists Grok 4.7 as the flagship. Musk's Nov 10 'Grok 5 should exceed Opus 5.5 in 2 or 3 months' post is already boarded as #523 and does not move this 2026 catch-up-to-all-leaders deadline. Status stays pending.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Fetched Dec 3 2026: docs.grok.com still lists Grok 4.7 as the flagship. LLMBenchmark (Dec 3) is led by Claude Fable 5.2, Gemini 4 Neon and GPT-6.2 Astra; Grok is not among the leaders. Deadline Dec 31 2026. Status stays pending.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -5601,7 +5601,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 2 2026: GitHub xai-org/x-algorithm README is still 'X For You Feed Algorithm' (79 commits; Oct 26 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 3 2026: GitHub xai-org/x-algorithm README is still 'X For You Feed Algorithm' (80 commits; latest CI dump Dec 3). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -6103,8 +6103,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: Tesla's Q2 2026 remarks still tie Semi autonomy to the 2027 high-volume scale-up; no receipt that self-driving is working on the Semi. Deadline early 2027. Status stays pending.",
-    "url": "https://driveteslacanada.ca/news/tesla-semi-high-volume-production-2027/"
+    "summary": "Fetched Dec 3 2026: FSDriving Semi track still says no customer FSD version; every deployed Semi is human-driven. Electric steering is groundwork, not self-driving. Deadline early 2027. Status stays pending.",
+    "url": "https://fsdriving.com/fsd"
    }
   },
   {
@@ -6134,8 +6134,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 14 2026: no receipt of an AI-robot singularity. Deadline 2036. Status stays pending.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Fetched Dec 3 2026: no receipt of an AI-robot singularity. docs.grok.com lists Grok 4.7 and Imagine models; deadline 2036. Status stays pending.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -9241,8 +9241,8 @@
     }
    ],
    "resolution": {
-    "summary": "Tesla grew from 64 to about 334 Supercharger stations in 2014 (141 in North America) and main corridors were covered, but large areas of North America and most of Eastern Europe had none.",
-    "url": "https://cleantechnica.com/2014/12/30/north-american-tesla-supercharger-network-surpasses-chademo-charging-point-numbers/"
+    "summary": "Partial — 2014 corridors, not the whole map. Fetched Dec 3 2026: Wikipedia (as of 1 Oct 2026) lists 3,594 Supercharger stations in North America and 1,788 in Europe. Later-year density does not convert a coverage-by-end-of-2014 claim into delivered-late (a later year cannot fulfil a period-tied bar). Mexico was 38 sites as of Jan 2025 on the same page; northern Canada is not covered in detail. Status stays partial.",
+    "url": "https://en.wikipedia.org/wiki/Tesla_Supercharger"
    }
   },
   {
@@ -12703,8 +12703,39 @@
     "summary": "Pending until Dec 6 2026. Fetched Dec 2 2026: Not a Tesla App still treats Phil Duan's 'more parking improvements' and Musk's 'hopefully this weekend' as upcoming, not in owners' cars. Status stays pending.",
     "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
    }
+  },
+  {
+   "claim_id": "c538",
+   "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#more-ai-launched-to-space-yearly-than-on-earth-2031",
+   "title": "More AI launched to space each year than all AI on Earth, within five years (by Feb 2031)",
+   "company": "SpaceX",
+   "topic": "Space",
+   "status": "pending",
+   "first_said": "2026-02-05",
+   "first_deadline": "2031-02-28",
+   "current_deadline": "2031-02-28",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 538,
+     "date_made": "2026-02-05",
+     "deadline": "2031-02-28",
+     "change": "first",
+     "status": "pending",
+     "quote": "Five years from now, my prediction is we will launch and be operating every year more AI in space than the cumulative total on Earth.",
+     "source": "https://www.dwarkesh.com/p/elon-musk",
+     "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#more-ai-launched-to-space-yearly-than-on-earth-2031"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Feb 28 2031. Fetched Dec 2 2026: no AI compute satellites are operating in orbit yet; SpaceX's Starmind constellation is still planned, with first launches estimated for Q3 2027 (see #234). Status stays pending.",
+    "url": "https://en.wikipedia.org/wiki/Starmind_(satellite)"
+   }
   }
  ],
- "statements": 484,
- "count": 361
+ "statements": 485,
+ "count": 362
 }

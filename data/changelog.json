@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-02",
+ "retrieved": "2026-12-03",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 361,
- "statements": 484,
- "count": 435,
+ "claims": 362,
+ "statements": 485,
+ "count": 436,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
   {
@@ -15,6 +15,14 @@
    "claim_id": "c124",
    "change": "Verdict: Missed → Delivered-late. FSD Supervised (Tesla Assisted Driving) was approved in the Netherlands on April 10 2026 and rolled out to Dutch owners, about 3.5 years after the summer 2022 target.",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-beta-europe-summer-2022"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "prediction",
+   "slug": "more-ai-launched-to-space-yearly-than-on-earth-2031",
+   "claim_id": "c538",
+   "change": "New prediction: On the Dwarkesh Podcast (Feb 5 2026) Musk predicted that within five years SpaceX will launch and operate more AI in space every year than all the AI on Earth combined, and he backed the clip again on Dec 2 2026 (https://x.com/elonmusk/status/2128160661654090087).",
+   "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#more-ai-launched-to-space-yearly-than-on-earth-2031"
   },
   {
    "date": "2026-12-01",
