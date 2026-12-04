@@ -1,13 +1,77 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-03",
+ "retrieved": "2026-12-04",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 362,
- "statements": 485,
- "count": 436,
+ "claims": 365,
+ "statements": 493,
+ "count": 444,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-04",
+   "kind": "prediction",
+   "slug": "cybercab-owner-rescue-software-week-or-two",
+   "claim_id": "c546",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said the software an individual needs to use a Cybercab without getting stuck should land in a week or two. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s)",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "tesla-fsd-china-approval-december-2026",
+   "claim_id": "c124",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said Tesla will probably get FSD approved in China this month. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s)",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "fsd-eu-wide-approval-december-2026",
+   "claim_id": "c513",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said Tesla will probably get EU-wide FSD approval this month, earlier than the first quarter of 2027 he gave in October. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s)",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-december-2026"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "unsupervised-fsd-everywhere-on-earth-2027",
+   "claim_id": "c541",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said he would be shocked if unsupervised FSD does not work everywhere on Earth next year, with government approval the only limit. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=5260s)",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "tesla-ai5-volume-production-q2-2027",
+   "claim_id": "c86",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said the AI5 chip should hopefully reach volume production in the second quarter of 2027. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=2156s)",
+   "url": "https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#tesla-ai5-volume-production-q2-2027"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "tesla-roadster-deliveries-2028",
+   "claim_id": "c24",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said he is confident Tesla will deliver the new Roadster in 2028. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=2913s)",
+   "url": "https://twoweeks.lol/predictions/tesla-roadster-production/#tesla-roadster-deliveries-2028"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "tesla-sells-first-cybercabs-december-2026",
+   "claim_id": "c544",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said Tesla will sell a few Cybercabs this month and sell more sometime next year. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s)",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "prediction",
+   "slug": "optimus-useful-at-scale-q4-2027",
+   "claim_id": "c52",
+   "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said he expects a very useful Optimus robot made at scale in roughly the fourth quarter of 2027. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=2227s)",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-useful-at-scale-q4-2027"
+  },
   {
    "date": "2026-12-02",
    "kind": "prediction",

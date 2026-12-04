@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for the Tesla Cybercab
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/cybercab-production-before-2027/), which scores each dated Musk claim against what happened. Generated 2026-12-03 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/cybercab-production-before-2027/), which scores each dated Musk claim against what happened. Generated 2026-12-04 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Cybercab in production before 2027 (We, Robot). **Verdict:** delivered. **First said:** 2024-10-10. **First deadline:** 2026-06-30. **Current deadline:** 2026-06-30. **Times moved:** 1.
 
@@ -30,6 +30,8 @@ Deadlines in order: 2026 → Jun 2026.
 | 2026-04-22 | "We certainly hope to have unsupervised FSD or Robotaxi operating in, I don't know, a dozen or so states by the end of this year." | [source](https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/) |
 | 2026-09-25 | "Probably by middle of next year it will be operating commercially in California" | [source](https://www.youtube.com/watch?v=34-5wOGmCKc&t=198s) |
 | 2026-11-16 | "Coming soon. If things well, may start trials next month. Much better to manage a fleet of cars than have to drive just one car by yourself!" | [source](https://x.com/elonmusk/status/2122449119570534680) |
+| 2026-12-03 | "We are just going to sell a few Cybercabs this month. ... I would expect that we scale sales of Cybercab sometime next year." | [source](https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s) |
+| 2026-12-03 | "We actually have not finished the software. It should be landing in a week or two. That's necessary for an individual to actually use the Cybercab and not have it get stuck somewhere and be unable to rescue it." | [source](https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s) |
 
 ## Related claims
 
@@ -46,5 +48,7 @@ Deadlines in order: 2026 → Jun 2026.
 | [Robotaxi in 8–10 metro areas by end of 2025](https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-8-to-10-metro-areas-end-2025) | missed | 2025-12-31 | 2025-12-31 | 0 |
 | [Robotaxi operating in a dozen or so states by end of 2026](https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-dozen-states-end-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
 | [Cybercab operating commercially in California by mid-2027](https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-commercial-in-california-mid-2027) | pending | 2027-06-30 | 2027-06-30 | 0 |
+| [Tesla sells its first few Cybercabs to buyers this month (Dec 2026)](https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
+| [Cybercab owner-rescue software in a week or two (Dec 2026)](https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two) | pending | 2026-12-17 | 2026-12-17 | 0 |
 
 Full history, verdict method and sources: https://twoweeks.lol/predictions/cybercab-production-before-2027/

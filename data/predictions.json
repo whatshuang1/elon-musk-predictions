@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-03",
+ "retrieved": "2026-12-04",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 362,
- "statements": 485,
- "count": 485,
+ "claims": 365,
+ "statements": 493,
+ "count": 493,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -302,7 +302,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 18,
@@ -1096,7 +1096,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=H7Uyfqi_TE8",
    "source_type": null,
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 79,
@@ -1180,7 +1180,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/01/29/tesla-tsla-q4-2024-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 83,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 106,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 216,
@@ -4187,7 +4187,7 @@
    "goalpost_history": [],
    "primary_source": "https://elonmuskarchive.org/video/economist-elon-musk-2026-07-23",
    "source_type": "transcript",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 242,
@@ -4208,7 +4208,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.investing.com/news/transcripts/earnings-call-transcript-spacex-beats-revenue-estimates-in-q2-2026-shares-swing-93CH-4836052",
    "source_type": "transcript",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 243,
@@ -4229,7 +4229,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2085530890759749760",
    "source_type": "tweet",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 244,
@@ -4250,7 +4250,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.investing.com/news/transcripts/earnings-call-transcript-spacex-beats-revenue-estimates-in-q2-2026-shares-swing-93CH-4836052",
    "source_type": "transcript",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 246,
@@ -4523,7 +4523,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=VFUp66FB4xw",
    "source_type": "video",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 259,
@@ -9410,7 +9410,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
    "source_type": "video",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 498,
@@ -9833,7 +9833,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116359819258990946",
    "source_type": "tweet",
-   "last_checked": "2026-11-15"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 518,
@@ -10085,7 +10085,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122449119570534680",
    "source_type": "tweet",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 530,
@@ -10169,7 +10169,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 534,
@@ -10211,7 +10211,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 536,
@@ -10253,7 +10253,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2127951550530396338",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-04"
   },
   {
    "id": 538,
@@ -10275,6 +10275,174 @@
    "primary_source": "https://www.dwarkesh.com/p/elon-musk",
    "source_type": "transcript",
    "last_checked": "2026-12-02"
+  },
+  {
+   "id": 539,
+   "slug": "tesla-fsd-china-approval-december-2026",
+   "claim_id": "c124",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026",
+   "title": "Tesla FSD approved in China this month (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "category": "FSD",
+   "quote": "Fingers crossed ... and approval in China this month, if, hopefully.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2026-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 540,
+   "slug": "fsd-eu-wide-approval-december-2026",
+   "claim_id": "c513",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-december-2026",
+   "title": "EU-wide FSD approval this month (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "category": "FSD",
+   "quote": "We think we will probably get approval in Europe, so EU-wide approval for FSD ... this month",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2026-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 541,
+   "slug": "unsupervised-fsd-everywhere-on-earth-2027",
+   "claim_id": "c541",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027",
+   "title": "Unsupervised FSD works everywhere on Earth next year (2027)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "category": "FSD",
+   "quote": "I would be shocked if unsupervised FSD doesn't work everywhere on Earth next year. That seems extremely likely to me. Everywhere on Earth. We may be constrained by approvals, by government approvals, but that will be the only constraint.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2027-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=5260s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 542,
+   "slug": "tesla-ai5-volume-production-q2-2027",
+   "claim_id": "c86",
+   "url": "https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#tesla-ai5-volume-production-q2-2027",
+   "title": "Tesla AI5 chip reaches volume production in Q2 2027",
+   "company": "Tesla",
+   "topic": "AI",
+   "category": "AI Chips",
+   "quote": "We've got our AI5 chip, which hopefully reaches volume production in Q2 next year. That's the expectation.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2027-06-30",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=2156s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 543,
+   "slug": "tesla-roadster-deliveries-2028",
+   "claim_id": "c24",
+   "url": "https://twoweeks.lol/predictions/tesla-roadster-production/#tesla-roadster-deliveries-2028",
+   "title": "Tesla Roadster deliveries in 2028",
+   "company": "Tesla",
+   "topic": "Cars & Energy",
+   "category": "Vehicles",
+   "quote": "I'm confident of delivering the cars in 2028. I think you can count on that, and that what you get will be great for $250,000.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2028-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=2913s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 544,
+   "slug": "tesla-sells-first-cybercabs-december-2026",
+   "claim_id": "c544",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026",
+   "title": "Tesla sells its first few Cybercabs to buyers this month (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "category": "FSD",
+   "quote": "We are just going to sell a few Cybercabs this month. ... I would expect that we scale sales of Cybercab sometime next year.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2026-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 545,
+   "slug": "optimus-useful-at-scale-q4-2027",
+   "claim_id": "c52",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-useful-at-scale-q4-2027",
+   "title": "A very useful Optimus robot made at scale around Q4 2027",
+   "company": "Tesla",
+   "topic": "Robots",
+   "category": "Robots",
+   "quote": "I expect us to have a very useful robot, and one that is made at scale, in roughly Q4 of next year.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2027-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=2227s",
+   "source_type": "video",
+   "last_checked": "2026-12-03"
+  },
+  {
+   "id": 546,
+   "slug": "cybercab-owner-rescue-software-week-or-two",
+   "claim_id": "c546",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two",
+   "title": "Cybercab owner-rescue software in a week or two (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "category": "FSD",
+   "quote": "We actually have not finished the software. It should be landing in a week or two. That's necessary for an individual to actually use the Cybercab and not have it get stuck somewhere and be unable to rescue it.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-03",
+   "deadline": "2026-12-17",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
+   "source_type": "video",
+   "last_checked": "2026-12-04"
   }
  ]
 }

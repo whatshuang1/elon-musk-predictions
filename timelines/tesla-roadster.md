@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for the Tesla Roadster
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/tesla-roadster-production/), which scores each dated Musk claim against what happened. Generated 2026-12-03 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/tesla-roadster-production/), which scores each dated Musk claim against what happened. Generated 2026-12-04 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Tesla Roadster enters production. **Verdict:** pending. **First said:** 2014-06-03. **First deadline:** 2019-12-31. **Current deadline:** 2028-12-31. **Times moved:** 8.
 
@@ -18,6 +18,7 @@ Deadlines in order: 2019 → 2020 → 2022 → 2023 → 2024 → 2025 → 2026 �
 | 2025-07-14 | "Just left the @Tesla design studio. Most epic demo ever by end of year. Ever." | [source](https://x.com/elonmusk/status/1944585146952470601) |
 | 2026-09-12 | "New Tesla Roadster Unveil 10.01" | [source](https://x.com/elonmusk/status/2098932438055469451) |
 | 2026-10-15 | "We enter production in 2028." | [source](https://www.youtube.com/watch?v=qt5p-_tE8d0) |
+| 2026-12-03 | "I'm confident of delivering the cars in 2028. I think you can count on that, and that what you get will be great for $250,000." | [source](https://www.youtube.com/watch?v=HuN0vGI3xok&t=2913s) |
 
 ## Related claims
 

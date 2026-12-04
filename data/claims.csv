@@ -14,7 +14,7 @@ c18,https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-st
 c19,https://twoweeks.lol/predictions/cybertruck-volume-production/,Cybertruck volume production in 2022,Tesla,Cars & Energy,delivered-late,2021-01-27,2022-12-31,2022-12-31,2023-11-30,4,3
 c20,https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-250-000-units-year-by,"Cybertruck 250,000 units/year by 2025",Tesla,Cars & Energy,missed,2023-10-01,2025-12-31,2025-12-31,,0,1
 c21,https://twoweeks.lol/predictions/tesla-semi-production/,Tesla Semi production in 2019,Tesla,Cars & Energy,delivered-late,2017-11-16,2019-12-31,2019-12-31,2023-11-30,3,3
-c24,https://twoweeks.lol/predictions/tesla-roadster-production/,Tesla Roadster enters production,Tesla,Cars & Energy,pending,2014-06-03,2019-12-31,2028-12-31,,8,3
+c24,https://twoweeks.lol/predictions/tesla-roadster-production/,Tesla Roadster enters production,Tesla,Cars & Energy,pending,2014-06-03,2019-12-31,2028-12-31,,8,4
 c31,https://twoweeks.lol/predictions/year-of-the-solar-roof-2019/,Year of the solar roof 2019,Tesla,Cars & Energy,missed,2019-03-14,2019-12-31,2019-12-31,,0,1
 c32,https://twoweeks.lol/predictions/tesla-20-million-cars/#500-000-cars-in-2019,"500,000 cars in 2019",Tesla,Cars & Energy,delivered-late,2019-02-20,2019-12-31,2019-12-31,2020-12-31,1,1
 c33,https://twoweeks.lol/predictions/tesla-20-million-cars/,20 million cars per year by 2030,Tesla,Cars & Energy,pending,2020-09-22,2030-12-31,2030-12-31,,0,1
@@ -26,7 +26,7 @@ c46,https://twoweeks.lol/predictions/thousands-neuralink-implants/#quadriplegics
 c48,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#thousand-optimus-factories,"1,000+ Optimus robots in Tesla factories by 2025",Tesla,Robots,missed,2024-06-13,2025-12-31,2025-12-31,,0,4
 c50,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/,Optimus high-volume external production 2026,Tesla,Robots,pending,2024-07-01,2026-12-31,2027-12-31,,1,2
 c51,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-under-20000,Optimus under $20000,Tesla,Robots,pending,2022-09-30,2030-12-31,2030-12-31,,0,2
-c52,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-1-million-units-year-in,Optimus 1 million units/year in 5-6 years,Tesla,Robots,pending,2024-10-01,2026-12-31,2027-12-31,,4,5
+c52,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-1-million-units-year-in,Optimus 1 million units/year in 5-6 years,Tesla,Robots,pending,2024-10-01,2026-12-31,2027-12-31,,4,6
 c53,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#80-of-tesla-value-will-be,80% of Tesla value will be Optimus,Tesla,Business & Money,pending,2025-09-01,2035-12-31,2035-12-31,,0,1
 c55,https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#global-starlink-coverage-by-end-of,Global Starlink coverage by end of 2021,SpaceX,Space,delivered-late,2021-02-22,2021-12-31,2021-12-31,2023-02-20,0,1
 c57,https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-boat,"Cybertruck can cross rivers, lakes, seas",Tesla,Cars & Energy,missed,2022-09-29,2023-11-30,2023-11-30,,0,1
@@ -49,7 +49,7 @@ c82,https://twoweeks.lol/predictions/optimus-high-volume-external-production-202
 c83,https://twoweeks.lol/predictions/tesla-worth-more-than-top-5/,Tesla worth 10× today's most valuable company,Tesla,Business & Money,pending,2024-06-13,2035-12-31,2035-12-31,,0,1
 c84,https://twoweeks.lol/predictions/tesla-semi-production/#semi-500-mile-range,Semi 500 mile range,Tesla,Cars & Energy,delivered,2017-11-16,2022-12-31,2022-12-31,2022-12-01,0,1
 c85,https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-fully-reusable,Starship fully reusable,SpaceX,Space,pending,2019-09-28,2025-12-31,2027-12-31,,6,4
-c86,https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#ai5-chip-production-2026-2027,AI5 chip production 2026-2027,Tesla,Self-Driving,pending,2025-11-04,2027-04-30,2027-04-30,,2,3
+c86,https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#ai5-chip-production-2026-2027,AI5 chip production 2026-2027,Tesla,Self-Driving,pending,2025-11-04,2027-04-30,2027-06-30,,3,4
 c89,https://twoweeks.lol/predictions/humans-on-mars/#first-crewed-mars-mission-12-people,First crewed Mars mission ~12 people,SpaceX,Future of Humanity,pending,2016-10-23,2029-12-31,2029-12-31,,0,1
 c90,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-10x-better-with-new-model,New FSD model with 10x parameters (2025),Tesla,Self-Driving,missed,2025-08-06,2025-09-30,2025-09-30,,0,1
 c91,https://twoweeks.lol/predictions/banish-feature-auto-parking-after-dropoff/,Banish feature (auto-parking after dropoff) in near future,Tesla,Self-Driving,partial,2018-10-31,2019-12-31,2025-12-31,2025-10-13,1,2
@@ -75,7 +75,7 @@ c119,https://twoweeks.lol/predictions/agi-achieved-in-2026/,AGI will be achieved
 c121,https://twoweeks.lol/predictions/agi-achieved-in-2026/#ai-exceeds-all-humans-2030,AI exceeds intelligence of all humans combined by 2030,xAI,Future of Humanity,pending,2026-01-06,2030-12-31,2031-07-23,,1,2
 c122,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-better-surgeon-three-years,Optimus a better surgeon than the best humans in 3 years (by 2029),Tesla,Robots,pending,2026-01-06,2029-01-06,2029-01-06,,0,1
 c123,https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-orbital-refilling-within-two-years-2022,Starship orbital refilling demonstrated within two years (by early 2024),SpaceX,Space,pending,2022-02-10,2024-02-10,2026-12-31,,2,3
-c124,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-beta-europe-summer-2022,FSD Beta in Europe this summer (2022),Tesla,Self-Driving,delivered-late,2022-03-29,2022-09-22,2022-09-22,2026-04-10,1,2
+c124,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-beta-europe-summer-2022,FSD Beta in Europe this summer (2022),Tesla,Self-Driving,pending,2022-03-29,2022-09-22,2026-12-31,,2,3
 c125,https://twoweeks.lol/predictions/model-s-x-production-ends-2026/,Model S and X production ends next quarter (Q2 2026),Tesla,Cars & Energy,delivered,2026-01-28,2026-06-30,2026-06-30,2026-05-09,0,1
 c127,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-3-unveil-few-months,Optimus V3 unveiled within a few months (mid-2026),Tesla,Robots,missed,2026-01-28,2026-07-31,2026-07-31,,0,1
 c131,https://twoweeks.lol/predictions/starship-next-flight-v3-2026/,Starship's next flight (V3 debut),SpaceX,Space,delivered-late,2025-05-29,2025-12-31,2025-12-31,2026-05-22,4,3
@@ -341,7 +341,7 @@ c503,https://twoweeks.lol/predictions/spacex-13-gigawatts-ai-compute-end-2027/#s
 c504,https://twoweeks.lol/predictions/spacex-revenue-exceeds-nasa-budget-2026/#spacex-arr-500-billion-to-1-trillion-end-2027,SpaceX reaches $500 billion to $1 trillion in annual recurring revenue by the end of 2027,SpaceX,Business & Money,pending,2026-10-20,2027-12-31,2027-12-31,,0,1
 c505,https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starlink-100x-bandwidth-within-three-years,Starlink has about 100 times today's bandwidth within about three years,SpaceX,Space,pending,2026-10-20,2029-10-20,2029-10-20,,0,1
 c506,https://twoweeks.lol/predictions/grok-5-release/#grok-bot-enterprise-wide-deployment-few-weeks,Grok Bot reaches wide enterprise deployment within a few weeks,SpaceX,AI,delivered,2026-10-20,2026-11-17,2026-11-17,2026-11-02,0,1
-c513,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027,EU-wide FSD approval by the end of Q1 2027,Tesla,Self-Driving,pending,2026-10-21,2027-03-31,2027-03-31,,0,1
+c513,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027,EU-wide FSD approval by the end of Q1 2027,Tesla,Self-Driving,pending,2026-10-21,2026-12-31,2026-12-31,,1,2
 c514,https://twoweeks.lol/predictions/tesla-20-million-cars/#tesla-5-million-vehicles-a-year-2030,Tesla makes 5 million vehicles a year by about 2030,Tesla,Cars & Energy,pending,2026-10-21,2030-12-31,2030-12-31,,0,1
 c515,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-unscripted-video-month-or-two,Tesla shows Optimus doing unscripted tasks on video within a month or two,Tesla,Robots,pending,2026-10-21,2027-01-18,2027-01-18,,1,1
 c516,https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starlink-mobile-us-network-2-or-3-years,Starlink Mobile's US carrier network is built out in 2 or 3 years,SpaceX,Space,pending,2026-10-26,2029-10-31,2029-10-31,,0,1
@@ -361,3 +361,6 @@ c535,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fs
 c536,https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-play-video-games-real-time-2027,"Optimus plays video games in real time, next year (2027)",Tesla,Robots,pending,2026-11-29,2027-12-31,2027-12-31,,0,1
 c537,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026,"Next FSD V15 update with better parking, hopefully this weekend (Dec 6 2026)",Tesla,Self-Driving,pending,2026-12-01,2026-12-06,2026-12-06,,0,1
 c538,https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#more-ai-launched-to-space-yearly-than-on-earth-2031,"More AI launched to space each year than all AI on Earth, within five years (by Feb 2031)",SpaceX,Space,pending,2026-02-05,2031-02-28,2031-02-28,,0,1
+c541,https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027,Unsupervised FSD works everywhere on Earth next year (2027),Tesla,Self-Driving,pending,2026-12-03,2027-12-31,2027-12-31,,0,1
+c544,https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026,Tesla sells its first few Cybercabs to buyers this month (Dec 2026),Tesla,Self-Driving,pending,2026-12-03,2026-12-31,2026-12-31,,0,1
+c546,https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two,Cybercab owner-rescue software in a week or two (Dec 2026),Tesla,Self-Driving,pending,2026-12-03,2026-12-17,2026-12-17,,0,1

@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-03",
+ "retrieved": "2026-12-04",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -634,8 +634,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31, 2026. Musk says owner-car trials on the Robotaxi network may start in December 2026 if things go well; Tesla's own Oct 21 earnings call pointed to around Q2 2027 for the first customer cars.",
-    "url": "https://x.com/elonmusk/status/2122449119570534680"
+    "summary": "Pending until Dec 31, 2026. Fetched Dec 4 2026: FSDriving still cites Ashok Elluswamy on the Oct 21 Q3 call — first customer-owned cars in the Robotaxi fleet around Q2 2027. Tesla's Robotaxi page/FAQ still lists Tesla-operated rides, not owner-car trials. Deadline has not passed. Status stays pending.",
+    "url": "https://fsdriving.com/fsd"
    }
   },
   {
@@ -836,7 +836,7 @@
     "2027",
     "2028"
    ],
-   "statements": 3,
+   "statements": 4,
    "timeline": [
     {
      "statement_id": 451,
@@ -867,11 +867,21 @@
      "quote": "We enter production in 2028.",
      "source": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
      "url": "https://twoweeks.lol/predictions/tesla-roadster-production/#tesla-roadster-enters-production-2028"
+    },
+    {
+     "statement_id": 543,
+     "date_made": "2026-12-03",
+     "deadline": "2028-12-31",
+     "change": "restated",
+     "status": "pending",
+     "quote": "I'm confident of delivering the cars in 2028. I think you can count on that, and that what you get will be great for $250,000.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=2913s",
+     "url": "https://twoweeks.lol/predictions/tesla-roadster-production/#tesla-roadster-deliveries-2028"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 31, 2028. Fetched Nov 15 2026: Wikipedia Tesla Roadster (second generation) still lists production as yet to commence, planned for 2028. The Oct 15 McGregor event was an unveil, not the start of production.",
-    "url": "https://en.wikipedia.org/wiki/Tesla_Roadster_(second_generation)"
+    "summary": "Pending until Dec 31 2028. As of Dec 3 2026 Roadster production has not started.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -1453,7 +1463,7 @@
     "no date",
     "2027"
    ],
-   "statements": 5,
+   "statements": 6,
    "timeline": [
     {
      "statement_id": 52,
@@ -1504,11 +1514,21 @@
      "quote": "We do have the vast majority of a million unit per line production line landed in Fremont right now. I would expect that it takes us probably at least a year, maybe a little longer, to get to that annualized rate, to get to 20,000 units a week.",
      "source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
      "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-fremont-20000-a-week-2027"
+    },
+    {
+     "statement_id": 545,
+     "date_made": "2026-12-03",
+     "deadline": "2027-12-31",
+     "change": "restated",
+     "status": "pending",
+     "quote": "I expect us to have a very useful robot, and one that is made at scale, in roughly Q4 of next year.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=2227s",
+     "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-useful-at-scale-q4-2027"
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 21 2026: Latest EV News (Nov 15) says Fremont is in early production on a line designed for about 20,000 Optimus a week / 1 million a year, with ramp-up expected to take at least a year. No 20k/week output.",
-    "url": "https://www.latestevnews.com/articles/tesla-optimus-customer-deliveries-not-until-late-2027"
+    "summary": "Pending until Dec 31 2027. As of Dec 3 2026 Fremont is starting up its Optimus line; no volume output.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -2035,7 +2055,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 17 2026: no humans have landed on Mars. Wikipedia SpaceX Mars colonization program still records no crewed landing; Starship Flight 15 was uncrewed. Status stays pending (2060 deadline).",
+    "summary": "Fetched Dec 4 2026: no humans have landed on Mars. Wikipedia SpaceX Mars colonization program records the 2026 uncrewed window deprioritized in favor of the Moon; Starship Flight 15 was uncrewed. Status stays pending (2060 deadline).",
     "url": "https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program"
    }
   },
@@ -2159,8 +2179,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 17 2026: Tesla's Oct 21 Q3 update still lists Fremont Optimus as early ramp; Musk said 20,000/week is at least a year away (late 2027). A 10× yearly ramp through 2030 is not yet evidenced. Status stays pending.",
-    "url": "https://driveteslacanada.ca/news/tesla-optimus-production-fremont-20000-week/"
+    "summary": "Fetched Dec 4 2026: Tesla's Dec 3 shareholder meeting still has Fremont starting up, with a very useful Optimus at scale around Q4 2027. A 10× yearly ramp through 2030 is not yet evidenced. Status stays pending.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -2303,15 +2323,16 @@
    "status": "pending",
    "first_said": "2025-11-04",
    "first_deadline": "2027-04-30",
-   "current_deadline": "2027-04-30",
+   "current_deadline": "2027-06-30",
    "resolved_date": null,
-   "times_moved": 2,
+   "times_moved": 3,
    "goalpost_history": [
     "2027",
     "Jun 2027",
-    "Apr 2027"
+    "Apr 2027",
+    "Jun 2027"
    ],
-   "statements": 3,
+   "statements": 4,
    "timeline": [
     {
      "statement_id": 86,
@@ -2342,11 +2363,21 @@
      "quote": "There is another milestone that I think important we want to get to, which is to integrate the Tesla AI 5 chip into Optimus, which, if things go according to plan, will be in approximately April of next year.",
      "source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
      "url": "https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#ai5-in-optimus-april-2027"
+    },
+    {
+     "statement_id": 542,
+     "date_made": "2026-12-03",
+     "deadline": "2027-06-30",
+     "change": "restated",
+     "status": "pending",
+     "quote": "We've got our AI5 chip, which hopefully reaches volume production in Q2 next year. That's the expectation.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=2156s",
+     "url": "https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#tesla-ai5-volume-production-q2-2027"
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of April 2027. Fetched Nov 21 2026: Humanoids Daily still has Musk targeting around April 2027 to integrate AI5 into Optimus (about 10x AI4 compute). No Optimus AI5 integration yet.",
-    "url": "https://www.humanoidsdaily.com/features/tesla-optimus-gen-3-figure-04-next-apollo-reveal-timeline"
+    "summary": "Pending until Jun 30 2027. As of Dec 3 2026 AI5 is in trial production, not volume.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -3302,17 +3333,18 @@
    "title": "FSD Beta in Europe this summer (2022)",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "delivered-late",
+   "status": "pending",
    "first_said": "2022-03-29",
    "first_deadline": "2022-09-22",
-   "current_deadline": "2022-09-22",
-   "resolved_date": "2026-04-10",
-   "times_moved": 1,
+   "current_deadline": "2026-12-31",
+   "resolved_date": null,
+   "times_moved": 2,
    "goalpost_history": [
     "Sep 2022",
-    "Feb 2026"
+    "Feb 2026",
+    "2026"
    ],
-   "statements": 2,
+   "statements": 3,
    "timeline": [
     {
      "statement_id": 329,
@@ -3333,11 +3365,21 @@
      "quote": "We hope to get Supervised Full Self-Driving approval in Europe, hopefully next month, and then maybe a similar timing, timing for China.",
      "source": "https://www.youtube.com/watch?v=IgifEgm1-e0",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-europe-china-approval-february-2026"
+    },
+    {
+     "statement_id": 539,
+     "date_made": "2026-12-03",
+     "deadline": "2026-12-31",
+     "change": "goalpost_moved",
+     "status": "pending",
+     "quote": "Fingers crossed ... and approval in China this month, if, hopefully.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
+     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
     }
    ],
    "resolution": {
-    "summary": "Musk said FSD Beta would be available in Europe for left-hand-drive cars in summer 2022. No customer beta launched that year. The promised software later shipped: the Dutch RDW granted type approval for FSD Supervised (Tesla Assisted Driving, the European name for FSD Beta/Supervised) on April 10 2026, and Tesla Europe said it would begin rolling out in the Netherlands shortly. Fetched Dec 2 2026: RDW's April 10 notice remains in force; FSD Europe Tracker lists 12 EU countries; Tesla is rolling Assisted Driving v14.3 to Dutch owners. Status: delivered-late (L7).",
-    "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
+    "summary": "Pending until Dec 31 2026. As of Dec 3 2026 full FSD (Supervised) has not rolled out to retail cars in mainland China; Tesla's China site lists the top package as 'coming later.'",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -3560,7 +3602,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 3 2026: FSDriving (updated 3 Dec 05:54 UTC) still has FSD (Supervised) v15.0.1 on US HW4 Model Y only (TeslaFi sample 82 cars, 0.7%). Wide release remains a Holiday Update target, not a completed release. Early-access is not wide release. Status stays pending.",
+    "summary": "Pending until Dec 31 2026. Fetched Dec 4 2026: FSDriving (checked 4 Dec 2026) still has FSD (Supervised) v15.0.1 on US HW4 Model Y only (TeslaFi sample ~77-82 cars, 0.6-0.7%). v15.0.2 reached early testers Dec 2; Tesla has not announced broader availability. Wide release remains a Holiday Update target, not a completed release. Status stays pending.",
     "url": "https://fsdriving.com/fsd"
    }
   },
@@ -5601,7 +5643,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 3 2026: GitHub xai-org/x-algorithm README is still 'X For You Feed Algorithm' (80 commits; latest CI dump Dec 3). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 4 2026: GitHub xai-org/x-algorithm README is still 'X For You Feed Algorithm' (81 commits). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -6196,8 +6238,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 15 2026: money still matters; the 2036 deadline is a decade out. Status stays pending.",
-    "url": "https://www.businessinsider.com/elon-musk-ai-robots-only-way-solve-debt-2026-10"
+    "summary": "Fetched Dec 4 2026: money still matters. At Tesla's Dec 3 shareholder meeting Musk restated that in about 10 years conventional currency may not be relevant; the 2036 deadline is a decade out. Status stays pending.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -6227,8 +6269,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 15 2026: Starship is still weeks between flights (Flight 14 Sep 28; Flight 15 Nov 13), not once a day. Deadline Aug 4 2027. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/Starship_flight_15"
+    "summary": "Fetched Dec 4 2026: Starship has flown 15 times through Flight 15 (Nov 14 2026). TeslaNorth (Dec 3) lists a tentative Dec 16 target for Flight 16. Cadence is still weeks between flights, not once a day. Deadline Aug 4 2027. Status stays pending.",
+    "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches"
    }
   },
   {
@@ -6258,8 +6300,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 15 2026: Terafab is still a planned Austin/Grimes County fab, not 50× the Pentagon. No deadline. Status stays pending.",
-    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/"
+    "summary": "Fetched Dec 4 2026: TeslaNorth (Dec 3) reports Tesla's Giga Texas research fab is aiming for a first test chip around June 2027 and volume production late 2028; the larger Terafab campus at Gibbons Creek is still planned (100 million sq ft at full scale after 2032). Not 50× the Pentagon and not complete. No deadline. Status stays pending.",
+    "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/"
    }
   },
   {
@@ -6289,7 +6331,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 15 2026: Starship has flown 15 times through Flight 15 (Nov 13–14 2026). None were crewed. Wikipedia’s launch list shows no human flight. Deadline end of 2027. Status stays pending.",
+    "summary": "Fetched Dec 4 2026: Starship has flown 15 times through Flight 15 (Nov 14). Wikipedia's launch list shows no crewed Starship. Deadline end of 2027. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches"
    }
   },
@@ -6708,8 +6750,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 15 2026: Tesla has begun early Optimus production at Fremont, far short of a billion humanoid robots. Deadline 2036. Status stays pending.",
-    "url": "https://www.theverge.com/tech/1016492/tesla-optimus-robots-production-musk-q3-earnings"
+    "summary": "Fetched Dec 4 2026: Tesla is starting the Fremont Optimus line (shareholder meeting Dec 3: a very useful robot at scale around Q4 2027). Far short of a billion humanoid robots. Deadline 2036. Status stays pending.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -12107,12 +12149,15 @@
    "topic": "Self-Driving",
    "status": "pending",
    "first_said": "2026-10-21",
-   "first_deadline": "2027-03-31",
-   "current_deadline": "2027-03-31",
+   "first_deadline": "2026-12-31",
+   "current_deadline": "2026-12-31",
    "resolved_date": null,
-   "times_moved": 0,
-   "goalpost_history": [],
-   "statements": 1,
+   "times_moved": 1,
+   "goalpost_history": [
+    "Mar 2027",
+    "2026"
+   ],
+   "statements": 2,
    "timeline": [
     {
      "statement_id": 513,
@@ -12123,11 +12168,21 @@
      "quote": "We are now approved in many countries in Europe, and we are hoping for an EU-wide approval. It is hard to predict, but maybe within a few months, but I would be surprised if it takes longer than Q1.",
      "source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027"
+    },
+    {
+     "statement_id": 540,
+     "date_made": "2026-12-03",
+     "deadline": "2026-12-31",
+     "change": "restated",
+     "status": "pending",
+     "quote": "We think we will probably get approval in Europe, so EU-wide approval for FSD ... this month",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
+     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-december-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of Q1 2027. Fetched Nov 21 2026: Electrek Nov 20 and FSD Europe Tracker (Nov 21) show Italy as the 12th EU country and first large market to approve Tesla Assisted Driving. Tracker: 12 of 27 states, 28.7% of EU population. The TCMV EU-wide vote is still pending (December at earliest). Not EU-wide approval.",
-    "url": "https://electrek.co/2026/11/20/tesla-fsd-italy-approval-assisted-driving/"
+    "summary": "Pending until Dec 31 2026. As of Dec 3 2026 FSD (Supervised) is approved in 12 of 27 EU countries; the EU-wide vote has not happened.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
   {
@@ -12253,8 +12308,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31, 2028. Fetched Nov 15 2026: no public receipt that monthly orbital compute has passed new terrestrial data-center build. Status stays pending.",
-    "url": "https://x.com/elonmusk/status/2116359819258990946"
+    "summary": "Pending until Dec 31, 2028. Fetched Dec 4 2026: Wikipedia Starmind still lists a planned constellation; FCC authorized up to 1 million satellites Nov 25 2026 with a first-launch milestone of Nov 25 2033. Nvidia's Kyber Galaxy is planned to launch with SpaceX in 2027. No public receipt that monthly orbital compute has passed new terrestrial data-center build. Status stays pending.",
+    "url": "https://en.wikipedia.org/wiki/Starmind_(satellite)"
    }
   },
   {
@@ -12638,8 +12693,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11 2026. Fetched Dec 2 2026: Not a Tesla App (Dec 1) still has Musk's Nov 27 point-to-go Reality View feature as an upcoming point release, not in owners' cars. Status stays pending.",
-    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
+    "summary": "Pending until Dec 11 2026. Fetched Dec 4 2026: FSD v15.0.1 release notes (Not a Tesla App) describe Reality View visualization, not tap-a-spot-and-the-car-drives-there. TeslaNorth on v15.0.2 (Dec 2) says the screenshot does not establish that tap-to-go is in that build. Status stays pending.",
+    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes"
    }
   },
   {
@@ -12700,8 +12755,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 6 2026. Fetched Dec 2 2026: Not a Tesla App still treats Phil Duan's 'more parking improvements' and Musk's 'hopefully this weekend' as upcoming, not in owners' cars. Status stays pending.",
-    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
+    "summary": "Pending until Dec 6 2026. Fetched Dec 4 2026: FSD v15.0.2 reached early testers Dec 2 (build 2026.38.6.12), but TeslaNorth says the screenshot does not establish that the extra parking improvements Musk hoped for this weekend are in that build. Deadline is this weekend (Dec 6). Status stays pending.",
+    "url": "https://teslanorth.com/2026/12/02/tesla-fsd-v15-0-2-early-rollout/"
    }
   },
   {
@@ -12734,8 +12789,101 @@
     "summary": "Pending until Feb 28 2031. Fetched Dec 2 2026: no AI compute satellites are operating in orbit yet; SpaceX's Starmind constellation is still planned, with first launches estimated for Q3 2027 (see #234). Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/Starmind_(satellite)"
    }
+  },
+  {
+   "claim_id": "c541",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027",
+   "title": "Unsupervised FSD works everywhere on Earth next year (2027)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "status": "pending",
+   "first_said": "2026-12-03",
+   "first_deadline": "2027-12-31",
+   "current_deadline": "2027-12-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 541,
+     "date_made": "2026-12-03",
+     "deadline": "2027-12-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "I would be shocked if unsupervised FSD doesn't work everywhere on Earth next year. That seems extremely likely to me. Everywhere on Earth. We may be constrained by approvals, by government approvals, but that will be the only constraint.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=5260s",
+     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 31 2027. As of Dec 3 2026 unsupervised FSD runs only in Tesla's Robotaxi service areas in parts of the US.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+   }
+  },
+  {
+   "claim_id": "c544",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026",
+   "title": "Tesla sells its first few Cybercabs to buyers this month (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "status": "pending",
+   "first_said": "2026-12-03",
+   "first_deadline": "2026-12-31",
+   "current_deadline": "2026-12-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 544,
+     "date_made": "2026-12-03",
+     "deadline": "2026-12-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "We are just going to sell a few Cybercabs this month. ... I would expect that we scale sales of Cybercab sometime next year.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
+     "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 31 2026. As of Dec 3 2026 Tesla has not sold a Cybercab to a private buyer.",
+    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+   }
+  },
+  {
+   "claim_id": "c546",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two",
+   "title": "Cybercab owner-rescue software in a week or two (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "status": "pending",
+   "first_said": "2026-12-03",
+   "first_deadline": "2026-12-17",
+   "current_deadline": "2026-12-17",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 546,
+     "date_made": "2026-12-03",
+     "deadline": "2026-12-17",
+     "change": "first",
+     "status": "pending",
+     "quote": "We actually have not finished the software. It should be landing in a week or two. That's necessary for an individual to actually use the Cybercab and not have it get stuck somewhere and be unable to rescue it.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
+     "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 17 2026. Fetched Dec 4 2026: TeslaNorth (Dec 3) reports Tesla is still working on the owner-rescue software and has not shipped it. No Cybercab has been sold to a private buyer yet.",
+    "url": "https://teslanorth.com/2026/12/03/tesla-plans-to-sell-just-a-few-cybercabs-this-month-heres-why/"
+   }
   }
  ],
- "statements": 485,
- "count": 362
+ "statements": 493,
+ "count": 365
 }
