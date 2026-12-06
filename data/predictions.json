@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-04",
+ "retrieved": "2026-12-06",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 365,
- "statements": 493,
- "count": 493,
+ "claims": 366,
+ "statements": 494,
+ "count": 494,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -10443,6 +10443,27 @@
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
    "last_checked": "2026-12-04"
+  },
+  {
+   "id": 547,
+   "slug": "xai-colossus-2-double-power-2-5-gw-30-days",
+   "claim_id": "c547",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#xai-colossus-2-double-power-2-5-gw-30-days",
+   "title": "xAI's Colossus 2 doubles to about 2,500 megawatts within 30 days (by Jan 5, 2027)",
+   "company": "xAI",
+   "topic": "AI",
+   "category": "AI Compute",
+   "quote": "Colossus 2 will be ~double that number within ~30 days",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-06",
+   "deadline": "2027-01-05",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2129507934644396418",
+   "source_type": "tweet",
+   "last_checked": "2026-12-06"
   }
  ]
 }

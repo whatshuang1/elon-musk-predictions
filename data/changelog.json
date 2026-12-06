@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-04",
+ "retrieved": "2026-12-06",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 365,
- "statements": 493,
- "count": 444,
+ "claims": 366,
+ "statements": 494,
+ "count": 445,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-06",
+   "kind": "prediction",
+   "slug": "xai-colossus-2-double-power-2-5-gw-30-days",
+   "claim_id": "c547",
+   "change": "New prediction: Elon Musk said xAI's Colossus 2, already listed as the world's largest AI data center at about 1,246 megawatts, will roughly double in size within about 30 days. (https://x.com/elonmusk/status/2129507934644396418)",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#xai-colossus-2-double-power-2-5-gw-30-days"
+  },
   {
    "date": "2026-12-04",
    "kind": "prediction",

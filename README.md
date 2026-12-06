@@ -3,7 +3,7 @@
 Every dated prediction Elon Musk has made in public, with the deadline he gave, every time he moved it, and what actually happened. Maintained by [twoweeks.lol](https://twoweeks.lol) and synced from the live site every day.
 
 <!-- stats -->
-Snapshot 2026-12-05: **365 claims**, 140 deadline moves.
+Snapshot 2026-12-06: **366 claims**, 140 deadline moves.
 
 | Verdict | Claims |
 |---|---|
@@ -13,11 +13,11 @@ Snapshot 2026-12-05: **365 claims**, 140 deadline moves.
 | missed | 74 |
 | cancelled | 12 |
 | disputed | 1 |
-| pending | 130 |
+| pending | 131 |
 
 Of the 234 resolved claims, 52 were delivered on time (22%).
 
-By company: Tesla 182, SpaceX 98, xAI 39, General 20, Neuralink 11, X 11, Boring Company 4
+By company: Tesla 182, SpaceX 98, xAI 40, General 20, Neuralink 11, X 11, Boring Company 4
 <!-- /stats -->
 
 ## Timelines

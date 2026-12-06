@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-04",
+ "retrieved": "2026-12-06",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -12882,8 +12882,39 @@
     "summary": "Pending until Dec 17 2026. Fetched Dec 4 2026: TeslaNorth (Dec 3) reports Tesla is still working on the owner-rescue software and has not shipped it. No Cybercab has been sold to a private buyer yet.",
     "url": "https://teslanorth.com/2026/12/03/tesla-plans-to-sell-just-a-few-cybercabs-this-month-heres-why/"
    }
+  },
+  {
+   "claim_id": "c547",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#xai-colossus-2-double-power-2-5-gw-30-days",
+   "title": "xAI's Colossus 2 doubles to about 2,500 megawatts within 30 days (by Jan 5, 2027)",
+   "company": "xAI",
+   "topic": "AI",
+   "status": "pending",
+   "first_said": "2026-12-06",
+   "first_deadline": "2027-01-05",
+   "current_deadline": "2027-01-05",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 547,
+     "date_made": "2026-12-06",
+     "deadline": "2027-01-05",
+     "change": "first",
+     "status": "pending",
+     "quote": "Colossus 2 will be ~double that number within ~30 days",
+     "source": "https://x.com/elonmusk/status/2129507934644396418",
+     "url": "https://twoweeks.lol/predictions/grok-5-release/#xai-colossus-2-double-power-2-5-gw-30-days"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Jan 5, 2027. Fetched Dec 6 2026: Epoch AI lists Colossus 2 at 1,246 MW of IT power and projects 1,776 MW in Q1 2027, short of the roughly 2,500 MW Musk's doubling implies.",
+    "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+   }
   }
  ],
- "statements": 493,
- "count": 365
+ "statements": 494,
+ "count": 366
 }
