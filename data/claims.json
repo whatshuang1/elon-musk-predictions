@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-06",
+ "retrieved": "2026-12-07",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -12734,11 +12734,11 @@
    "title": "Next FSD V15 update with better parking, hopefully this weekend (Dec 6 2026)",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "pending",
+   "status": "delivered",
    "first_said": "2026-12-01",
    "first_deadline": "2026-12-06",
    "current_deadline": "2026-12-06",
-   "resolved_date": null,
+   "resolved_date": "2026-12-02",
    "times_moved": 0,
    "goalpost_history": [],
    "statements": 1,
@@ -12748,15 +12748,15 @@
      "date_made": "2026-12-01",
      "deadline": "2026-12-06",
      "change": "first",
-     "status": "pending",
+     "status": "delivered",
      "quote": "Hopefully released this weekend",
      "source": "https://x.com/elonmusk/status/2127951550530396338",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 6 2026. Fetched Dec 4 2026: FSD v15.0.2 reached early testers Dec 2 (build 2026.38.6.12), but TeslaNorth says the screenshot does not establish that the extra parking improvements Musk hoped for this weekend are in that build. Deadline is this weekend (Dec 6). Status stays pending.",
-    "url": "https://teslanorth.com/2026/12/02/tesla-fsd-v15-0-2-early-rollout/"
+    "summary": "Delivered. The next FSD V15 update, v15.0.2 (software 2026.38.6.12), started going to early-access owner cars in North America on Dec 2 2026, the day after Musk said \"hopefully released this weekend\" and ahead of the Dec 6 deadline. Tesla's written release notes did not change, but owners reported better parking with it (e.g. FSD taking over parking from the old Auto Park, fixed parking-spot selection). v15.0.3 followed on Dec 7 with the same notes; the pick-your-own-spot and tap-to-drive features are not out yet (graded on #535, due Dec 11).",
+    "url": "https://www.teslaoracle.com/2026/12/03/tesla-begins-the-rollout-of-fsd-v15-0-2-official-release-notes-first-impressions/"
    }
   },
   {

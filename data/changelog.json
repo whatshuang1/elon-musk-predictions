@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-06",
+ "retrieved": "2026-12-07",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 366,
  "statements": 494,
- "count": 445,
+ "count": 446,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-07",
+   "kind": "prediction",
+   "slug": "fsd-v15-parking-update-this-weekend-december-2026",
+   "claim_id": "c537",
+   "change": "Verdict: Pending → Delivered. Tesla started sending the next FSD V15 update, v15.0.2, to owners' cars on Dec 2 2026, before the weekend Musk hoped for, and owners reported better parking with it.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026"
+  },
   {
    "date": "2026-12-06",
    "kind": "prediction",

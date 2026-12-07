@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-06",
+ "retrieved": "2026-12-07",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 366,
@@ -10247,13 +10247,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-01",
    "deadline": "2026-12-06",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-02",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2127951550530396338",
    "source_type": "tweet",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-07"
   },
   {
    "id": 538,
