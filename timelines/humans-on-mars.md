@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for humans on Mars
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/humans-on-mars/), which scores each dated Musk claim against what happened. Generated 2026-12-07 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/humans-on-mars/), which scores each dated Musk claim against what happened. Generated 2026-12-08 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Humans on Mars. **Verdict:** pending. **First said:** 2011-04-22. **First deadline:** 2021-04-22. **Current deadline:** 2036-01-22. **Times moved:** 8.
 
@@ -21,6 +21,7 @@ Deadlines in order: Apr 2021 → 2024 → 2025 → 2026 → 2024 → 2028 → 20
 | 2024-09-22 | "SpaceX plans to launch about five uncrewed Starships to Mars in two years. If those all land safely, then crewed missions are possible in four years." | [source](https://x.com/elonmusk/status/1837908705683059166) |
 | 2025-03-15 | "If those landings go well, then human landings may start as soon as 2029, although 2031 is more likely." | [source](https://x.com/elonmusk/status/1900774290682683612) |
 | 2026-01-22 | "Don't want to get complacent, but if civilization keeps advancing, humans will reach Mars in 5 to 10 years." | [source](https://x.com/elonmusk/status/2014435250214986003) |
+| 2026-12-06 | "I think SpaceX will probably land a Starship on Mars within five or six years. ... Not with people initially because we need to make sure the landing system works." | [source](https://www.youtube.com/watch?v=JtqP8AufO64&t=4320s) |
 
 ## Related claims
 
@@ -32,5 +33,6 @@ Deadlines in order: Apr 2021 → 2024 → 2025 → 2026 → 2024 → 2028 → 20
 | [1 million people on Mars](https://twoweeks.lol/predictions/humans-on-mars/#1-million-people-on-mars) | pending | 2060-12-31 | 2060-12-31 | 0 |
 | [First crewed Mars mission ~12 people](https://twoweeks.lol/predictions/humans-on-mars/#first-crewed-mars-mission-12-people) | pending | 2029-12-31 | 2029-12-31 | 0 |
 | [Self-sustaining Mars city ASAP](https://twoweeks.lol/predictions/humans-on-mars/#self-sustaining-mars-city-asap) | pending | 2050-12-31 | 2050-12-31 | 0 |
+| [Uncrewed Starship lands on Mars within five or six years (by 2032)](https://twoweeks.lol/predictions/humans-on-mars/#uncrewed-starship-mars-five-six-years) | pending | 2032-12-31 | 2032-12-31 | 0 |
 
 Full history, verdict method and sources: https://twoweeks.lol/predictions/humans-on-mars/

@@ -1,13 +1,69 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-07",
+ "retrieved": "2026-12-08",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 366,
- "statements": 494,
- "count": 446,
+ "claims": 369,
+ "statements": 500,
+ "count": 454,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "model-s-available-in-two-years-2009",
+   "claim_id": "c148",
+   "change": "Verdict: Missed → Delivered-late. Tesla's first Model S customer deliveries were on June 22 2012 at Fremont, more than a year after the spring 2011 target. Grading QA L16: a dated availability event that later happened is delivered-late.",
+   "url": "https://twoweeks.lol/predictions/model-s-deliveries-by-july-2012/#model-s-available-in-two-years-2009"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "starships-landing-on-moon-within-three-years-2024",
+   "claim_id": "c465",
+   "change": "Goalpost moved: on the Tim Pool Show (Dec 6 2026) Musk said he is hopeful of uncrewed Moon landings in 2028, pushing the March 2027 Abundance360 target out to the end of 2028.",
+   "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#starships-landing-on-moon-within-three-years-2024"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "uncrewed-starship-mars-five-six-years",
+   "claim_id": "c549",
+   "change": "New prediction: On the Tim Pool Show, Elon Musk said SpaceX will probably land a Starship on Mars within five or six years, uncrewed at first. (https://www.youtube.com/watch?v=JtqP8AufO64)",
+   "url": "https://twoweeks.lol/predictions/humans-on-mars/#uncrewed-starship-mars-five-six-years"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "uncrewed-starship-moon-landings-2028",
+   "claim_id": "c465",
+   "change": "New prediction: On the Tim Pool Show, Elon Musk said he is hopeful SpaceX will do uncrewed Moon landings in 2028. (https://www.youtube.com/watch?v=JtqP8AufO64)",
+   "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#uncrewed-starship-moon-landings-2028"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "crewed-starship-moon-landings-end-2028",
+   "claim_id": "c182",
+   "change": "New prediction: On the Tim Pool Show, Elon Musk said SpaceX has a decent shot of crewed Moon landings at the end of 2028. (https://www.youtube.com/watch?v=JtqP8AufO64)",
+   "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#crewed-starship-moon-landings-end-2028"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "universal-epic-income-five-to-ten-years",
+   "claim_id": "c552",
+   "change": "New prediction: On the Tim Pool Show, Elon Musk said universal epic income in five to 10 years is his prediction. (https://www.youtube.com/watch?v=JtqP8AufO64)",
+   "url": "https://twoweeks.lol/predictions/universal-epic-income-five-to-ten-years/"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "prediction",
+   "slug": "billions-of-robots-ten-to-fifteen-years",
+   "claim_id": "c258",
+   "change": "New statement: On the Tim Pool Show, Elon Musk said there will most likely be billions of robots in 10 or 15 years, restating the billion-robots-in-10-years claim with a later window. (https://www.youtube.com/watch?v=JtqP8AufO64)",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#billions-of-robots-ten-to-fifteen-years"
+  },
   {
    "date": "2026-12-07",
    "kind": "prediction",
@@ -15,6 +71,14 @@
    "claim_id": "c537",
    "change": "Verdict: Pending → Delivered. Tesla started sending the next FSD V15 update, v15.0.2, to owners' cars on Dec 2 2026, before the weekend Musk hoped for, and owners reported better parking with it.",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "prediction",
+   "slug": "starship-first-florida-launch-january-2027",
+   "claim_id": "c548",
+   "change": "New prediction: Elon Musk said Starship will launch from Cape Canaveral, Florida, for the first time next month, after SpaceX said the first Super Heavy booster is headed to the Space Coast. (https://x.com/elonmusk/status/2130100684318290370)",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-first-florida-launch-january-2027"
   },
   {
    "date": "2026-12-06",

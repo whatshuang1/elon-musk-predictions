@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for Tesla Optimus
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/), which scores each dated Musk claim against what happened. Generated 2026-12-07 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/), which scores each dated Musk claim against what happened. Generated 2026-12-08 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Optimus high-volume external production 2026. **Verdict:** pending. **First said:** 2024-07-01. **First deadline:** 2026-12-31. **Current deadline:** 2027-12-31. **Times moved:** 1.
 
@@ -41,6 +41,7 @@ Deadlines in order: 2026 → 2027.
 | 2026-11-18 | "picking up, say, a plate that's still got food remnants on it, so a dirty plate, and then wiping the food off the plate, putting it under the sink, washing it, drying it, and then putting it safely back in the closet is actually very— there's no humanoid robot that can do that. Really hard. There's no humanoid robot that can do that at all. So, but I think Optimus will be able to do it in 12 to 18 months." | [source](https://www.youtube.com/watch?v=DY8clym2-jQ&t=1550s) |
 | 2026-11-29 | "Next year, Optimus will be able to play video games in real-time, while using Grok for overall character build optimization and strategy." | [source](https://x.com/elonmusk/status/2127098052616016315) |
 | 2026-12-03 | "I expect us to have a very useful robot, and one that is made at scale, in roughly Q4 of next year." | [source](https://www.youtube.com/watch?v=HuN0vGI3xok&t=2227s) |
+| 2026-12-06 | "if you say, where are things in 10 or 15 years, there will be most likely billions of robots" | [source](https://www.youtube.com/watch?v=JtqP8AufO64&t=655s) |
 
 ## Related claims
 
@@ -63,7 +64,7 @@ Deadlines in order: 2026 → 2027.
 | [Second Optimus factory at Giga Texas starts production around summer 2027](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#giga-texas-optimus-factory-summer-2027) | pending | 2027-09-22 | 2027-09-22 | 0 |
 | [At least 100 million humanoid robots within 5 years](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#100-million-humanoid-robots-five-years) | pending | 2031-05-19 | 2031-05-19 | 0 |
 | [A legion of Optimus robots will form the first Von Neumann probe](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-von-neumann-probe) | pending |  |  | 0 |
-| [Well over a billion humanoid robots within 10 years](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#billion-humanoid-robots-ten-years) | pending | 2036-09-01 | 2036-09-01 | 0 |
+| [Well over a billion humanoid robots within 10 years](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#billion-humanoid-robots-ten-years) | pending | 2036-09-01 | 2041-12-31 | 1 |
 | [Tesla shows Optimus doing unscripted tasks on video within a month or two](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-unscripted-video-month-or-two) | pending | 2027-01-18 | 2027-01-18 | 1 |
 | [Optimus washes, dries and puts away dishes in 12 to 18 months](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-wash-dry-put-away-dishes-18-months) | pending | 2028-05-18 | 2028-05-18 | 0 |
 | [Optimus plays video games in real time, next year (2027)](https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-play-video-games-real-time-2027) | pending | 2027-12-31 | 2027-12-31 | 0 |

@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-07",
+ "retrieved": "2026-12-08",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 366,
- "statements": 494,
- "count": 494,
+ "claims": 369,
+ "statements": 500,
+ "count": 500,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -1201,7 +1201,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=remZ1KMR_Z4",
    "source_type": "video",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 84,
@@ -1632,7 +1632,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1953515379688714697",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 108,
@@ -3868,7 +3868,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2071385784154759468",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 227,
@@ -6821,13 +6821,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2009-04-10",
    "deadline": "2011-04-30",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2012-06-22",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=MxB7uNgS6J4&t=1129s",
    "source_type": "video",
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 372,
@@ -8794,14 +8794,17 @@
    "quote": "I'd be surprised if it's, if it's longer than about three years to be landing starships on the moon",
    "quote_is_paraphrase": false,
    "date_made": "2024-03-25",
-   "deadline": "2027-03-31",
+   "deadline": "2028-12-31",
    "resolved_date": null,
    "status": "pending",
-   "times_moved": 0,
-   "goalpost_history": [],
+   "times_moved": 1,
+   "goalpost_history": [
+    "2027-03-31 (about three years from Mar 2024)",
+    "2028-12-31 (uncrewed landings in 2028, Tim Pool)"
+   ],
    "primary_source": "https://www.youtube.com/watch?v=akXMYvKjUxM&t=1601s",
    "source_type": "video",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 466,
@@ -9854,7 +9857,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116587474021691629",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 519,
@@ -9980,7 +9983,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2120088070443655190",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 525,
@@ -10106,7 +10109,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 531,
@@ -10169,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 534,
@@ -10211,7 +10214,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 536,
@@ -10295,7 +10298,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 540,
@@ -10316,7 +10319,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 541,
@@ -10400,7 +10403,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-03"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 545,
@@ -10442,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-08"
   },
   {
    "id": 547,
@@ -10464,6 +10467,132 @@
    "primary_source": "https://x.com/elonmusk/status/2129507934644396418",
    "source_type": "tweet",
    "last_checked": "2026-12-06"
+  },
+  {
+   "id": 548,
+   "slug": "starship-first-florida-launch-january-2027",
+   "claim_id": "c548",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-first-florida-launch-january-2027",
+   "title": "First Starship launch from Florida (Cape Canaveral) in January 2027",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Starship",
+   "quote": "Starship launches from Cape Canaveral for the first time next month",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-07",
+   "deadline": "2027-01-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2130100684318290370",
+   "source_type": "tweet",
+   "last_checked": "2026-12-07"
+  },
+  {
+   "id": 549,
+   "slug": "uncrewed-starship-mars-five-six-years",
+   "claim_id": "c549",
+   "url": "https://twoweeks.lol/predictions/humans-on-mars/#uncrewed-starship-mars-five-six-years",
+   "title": "Uncrewed Starship lands on Mars within five or six years (by 2032)",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Mars",
+   "quote": "I think SpaceX will probably land a Starship on Mars within five or six years. ... Not with people initially because we need to make sure the landing system works.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-06",
+   "deadline": "2032-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4320s",
+   "source_type": "video",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": 550,
+   "slug": "uncrewed-starship-moon-landings-2028",
+   "claim_id": "c465",
+   "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#uncrewed-starship-moon-landings-2028",
+   "title": "Uncrewed Starship Moon landings in 2028",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Moon",
+   "quote": "I'm hopeful we do uncrewed landings in 2028",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-06",
+   "deadline": "2028-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4527s",
+   "source_type": "video",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": 551,
+   "slug": "crewed-starship-moon-landings-end-2028",
+   "claim_id": "c182",
+   "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#crewed-starship-moon-landings-end-2028",
+   "title": "Crewed Starship Moon landings at the end of 2028",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Moon",
+   "quote": "we've got a decent shot of doing crewed landings in 28 at the end of 28 on the moon",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-06",
+   "deadline": "2028-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4527s",
+   "source_type": "video",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": 552,
+   "slug": "universal-epic-income-five-to-ten-years",
+   "claim_id": "c552",
+   "url": "https://twoweeks.lol/predictions/universal-epic-income-five-to-ten-years/",
+   "title": "Universal epic income in five to 10 years (by 2036)",
+   "company": "General",
+   "topic": "Future of Humanity",
+   "category": "Economy",
+   "quote": "Universal epic income in five to 10 years is my prediction.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-06",
+   "deadline": "2036-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4820s",
+   "source_type": "video",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": 553,
+   "slug": "billions-of-robots-ten-to-fifteen-years",
+   "claim_id": "c258",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#billions-of-robots-ten-to-fifteen-years",
+   "title": "Billions of robots in 10 to 15 years (by 2041)",
+   "company": "Tesla",
+   "topic": "Robots",
+   "category": "Robots",
+   "quote": "if you say, where are things in 10 or 15 years, there will be most likely billions of robots",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-06",
+   "deadline": "2041-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=655s",
+   "source_type": "video",
+   "last_checked": "2026-12-08"
   }
  ]
 }

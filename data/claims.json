@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-07",
+ "retrieved": "2026-12-08",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -2210,8 +2210,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 17 2026: CompaniesMarketCap ranks Tesla #11 at $1.501T and Apple #1 at $5.126T — still ~0.3× today's leader and far from 10× the mid-2024 ~$3T class. 2035 deadline still open. Status stays pending.",
-    "url": "https://companiesmarketcap.com/tesla/marketcap/"
+    "summary": "Fetched Dec 8 2026: VisRatio ranks Tesla #11 at $1.455T and Apple #1 at $5.078T — still far from 10× the most valuable company. Deadline 2035. Status stays pending.",
+    "url": "https://visratio.com/rankings/market-cap/"
    }
   },
   {
@@ -3378,8 +3378,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. As of Dec 3 2026 full FSD (Supervised) has not rolled out to retail cars in mainland China; Tesla's China site lists the top package as 'coming later.'",
-    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: on Dec 4 Tesla began rolling Tesla Assisted Driving in mainland China (v14 branch, hands on wheel, 10 AI4 configs, ¥64,000). A China Tesla representative told Bloomberg the company has 'partial approval.' Electrek (Dec 4) notes Musk has used 'partial approval' since Nov 2025 and was still hoping for full approval this month. Full FSD (Supervised) city-street approval/rollout is not established. Status stays pending.",
+    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
    }
   },
   {
@@ -3602,8 +3602,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 4 2026: FSDriving (checked 4 Dec 2026) still has FSD (Supervised) v15.0.1 on US HW4 Model Y only (TeslaFi sample ~77-82 cars, 0.6-0.7%). v15.0.2 reached early testers Dec 2; Tesla has not announced broader availability. Wide release remains a Holiday Update target, not a completed release. Status stays pending.",
-    "url": "https://fsdriving.com/fsd"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: Tesla Oracle reports FSD v15.0.3 (2026.38.6.13) started rolling out and is still a limited release (TeslaFi/TeslaScope/Tessie under 1% about 24 hours in). FSDriving (checked 7 Dec) has v15.0.3 on HW4 Model Y only, TeslaFi sample 36 cars (0.3%). Official notes are unchanged from 15.0.1. Wide/Holiday Update launch has not happened.",
+    "url": "https://www.teslaoracle.com/2026/12/08/tesla-starts-the-rollout-of-fsd-v15-0-3-2026-38-6-13-its-still-a-limited-release/"
    }
   },
   {
@@ -3913,7 +3913,7 @@
      "date_made": "2009-04-10",
      "deadline": "2011-04-30",
      "change": "first",
-     "status": "missed",
+     "status": "delivered-late",
      "quote": "Well, the car will be available in two years, which is. That's when we'll be finished with all the crash testing and all the regulatory stuff and have built out the factory.",
      "source": "https://www.youtube.com/watch?v=MxB7uNgS6J4&t=1129s",
      "url": "https://twoweeks.lol/predictions/model-s-deliveries-by-july-2012/#model-s-available-in-two-years-2009"
@@ -3930,8 +3930,8 @@
     }
    ],
    "resolution": {
-    "summary": "Delivered, and slightly early. Tesla handed the first customer Model S sedans to buyers — including earliest depositor Steve Jurvetson — at a Fremont factory event on June 22, 2012, beating the 'no later than July' commitment by more than a month. One of the few clean timeline wins of the early Tesla era.",
-    "url": "https://www.greencarreports.com/news/1076737_first-2012-tesla-model-s-delivered-to-earliest-depositor-steve-jurvetson"
+    "summary": "Delivered late. Musk said in April 2009 the Model S would be available in two years (by spring 2011). Tesla's first customer deliveries were at an invitation-only event at the Fremont factory on June 22 2012, more than a year after that target.",
+    "url": "https://www.torquenews.com/1075/tesla-delivers-first-model-s-customers-ushering-more-come"
    }
   },
   {
@@ -4708,15 +4708,16 @@
    "status": "pending",
    "first_said": "2021-08-15",
    "first_deadline": "2024-12-31",
-   "current_deadline": "2031-12-31",
+   "current_deadline": "2028-12-31",
    "resolved_date": null,
-   "times_moved": 2,
+   "times_moved": 3,
    "goalpost_history": [
     "2024",
     "Apr 2029",
-    "2031"
+    "2031",
+    "2028"
    ],
-   "statements": 3,
+   "statements": 4,
    "timeline": [
     {
      "statement_id": 182,
@@ -4747,10 +4748,20 @@
      "quote": "I think we'll have landed our first people on the moon in less than 5 years. We might be able to put the first astronauts on the moon in 2 to 3 years and then expand rapidly from there so that in say 10 years from now there are thousands of people on the moon.",
      "source": "https://www.youtube.com/watch?v=5uFXlSRTlfU",
      "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/"
+    },
+    {
+     "statement_id": 551,
+     "date_made": "2026-12-06",
+     "deadline": "2028-12-31",
+     "change": "restated",
+     "status": "pending",
+     "quote": "we've got a decent shot of doing crewed landings in 28 at the end of 28 on the moon",
+     "source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4527s",
+     "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#crewed-starship-moon-landings-end-2028"
     }
    ],
    "resolution": {
-    "summary": "Fetched Dec 1 2026: NASA's Nov 4 recap of the Oct 23 briefing still has Artemis III as a 2027 low-Earth-orbit docking test and the first crewed lunar landing as Artemis IV in 2028. Wikipedia Artemis IV (updated Nov 28) still plans early 2028. No humans have landed on the Moon since Apollo 17. Musk's <5-year window runs to 2031. Status stays pending.",
+    "summary": "Pending until Dec 31 2028. Fetched Dec 8 2026: no humans have landed on the Moon since Apollo 17. NASA still targets Artemis IV in 2028 as the first crewed landing after a 2027 Earth-orbit test. Status stays pending.",
     "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/"
    }
   },
@@ -5959,7 +5970,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 2 2026: docs.grok.com lists Grok 4.7 as 'the most capable model we've built' and has no grok-4.8. No public massive-gains receipt for the C/C++ stack rewrite. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 8 2026: docs.grok.com still lists Grok 4.7 as the flagship; no grok-4.8 or grok-5 model page, API id or public launch. Industry trackers (Gate Dec 8, Tremor Dec 4) still describe 4.8 as limited testing/unreleased. Status stays missed.",
     "url": "https://docs.grok.com/developers/models"
    }
   },
@@ -6732,11 +6743,14 @@
    "status": "pending",
    "first_said": "2026-09-01",
    "first_deadline": "2036-09-01",
-   "current_deadline": "2036-09-01",
+   "current_deadline": "2041-12-31",
    "resolved_date": null,
-   "times_moved": 0,
-   "goalpost_history": [],
-   "statements": 1,
+   "times_moved": 1,
+   "goalpost_history": [
+    "Sep 2036",
+    "2041"
+   ],
+   "statements": 2,
    "timeline": [
     {
      "statement_id": 258,
@@ -6747,10 +6761,20 @@
      "quote": "If you say like 10 years from now, I would say there are well over a billion humanoid robots.",
      "source": "https://www.youtube.com/watch?v=VFUp66FB4xw",
      "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#billion-humanoid-robots-ten-years"
+    },
+    {
+     "statement_id": 553,
+     "date_made": "2026-12-06",
+     "deadline": "2041-12-31",
+     "change": "goalpost_moved",
+     "status": "pending",
+     "quote": "if you say, where are things in 10 or 15 years, there will be most likely billions of robots",
+     "source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=655s",
+     "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#billions-of-robots-ten-to-fifteen-years"
     }
    ],
    "resolution": {
-    "summary": "Fetched Dec 4 2026: Tesla is starting the Fremont Optimus line (shareholder meeting Dec 3: a very useful robot at scale around Q4 2027). Far short of a billion humanoid robots. Deadline 2036. Status stays pending.",
+    "summary": "Pending until Dec 31 2041. Fetched Dec 8 2026: at Tesla's Dec 3 2026 shareholder meeting Musk still aimed for a very useful Optimus at scale around Q4 2027. That is not billions of robots. Status stays pending.",
     "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
    }
   },
@@ -11145,26 +11169,40 @@
    "topic": "Space",
    "status": "pending",
    "first_said": "2024-03-25",
-   "first_deadline": "2027-03-31",
-   "current_deadline": "2027-03-31",
+   "first_deadline": "2028-12-31",
+   "current_deadline": "2028-12-31",
    "resolved_date": null,
-   "times_moved": 0,
-   "goalpost_history": [],
-   "statements": 1,
+   "times_moved": 2,
+   "goalpost_history": [
+    "2027-03-31 (about three years from Mar 2024)",
+    "2028-12-31 (uncrewed landings in 2028, Tim Pool)",
+    "2028"
+   ],
+   "statements": 2,
    "timeline": [
     {
      "statement_id": 465,
      "date_made": "2024-03-25",
-     "deadline": "2027-03-31",
+     "deadline": "2028-12-31",
      "change": "first",
      "status": "pending",
      "quote": "I'd be surprised if it's, if it's longer than about three years to be landing starships on the moon",
      "source": "https://www.youtube.com/watch?v=akXMYvKjUxM&t=1601s",
      "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#starships-landing-on-moon-within-three-years-2024"
+    },
+    {
+     "statement_id": 550,
+     "date_made": "2026-12-06",
+     "deadline": "2028-12-31",
+     "change": "restated",
+     "status": "pending",
+     "quote": "I'm hopeful we do uncrewed landings in 2028",
+     "source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4527s",
+     "url": "https://twoweeks.lol/predictions/first-people-moon-five-years/#uncrewed-starship-moon-landings-2028"
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 27 2026: no Starship has landed on the Moon. NASA's Nov 4 recap of the Oct 23 Artemis update still targets a crewed lunar landing in 2028 (Artemis IV), with Artemis III in 2027 as an Earth-orbit docking demo with Starship and Blue Moon test articles — not a lunar landing. Musk's March 2027 window has not passed. Status stays pending.",
+    "summary": "Pending until Dec 31 2028. Fetched Dec 8 2026: no Starship has landed on the Moon. NASA still targets Artemis III 2027 as an Earth-orbit test and Artemis IV 2028 as the crewed landing. Status stays pending.",
     "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/"
    }
   },
@@ -12181,8 +12219,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. As of Dec 3 2026 FSD (Supervised) is approved in 12 of 27 EU countries; the EU-wide vote has not happened.",
-    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: the EU TCMV meeting with a possible vote on Tesla Assisted Driving is still Dec 15. France's transport minister said on Dec 4 that France will vote yes. Tesla Mag (updated Dec 4/7) still has the system in 12 of 27 EU states; the qualified-majority EU-wide vote has not happened. Status stays pending.",
+    "url": "https://www.tesla-mag.com/en/france-vote-tesla-fsd-december-15-tabarot/"
    }
   },
   {
@@ -12339,7 +12377,7 @@
     }
    ],
    "resolution": {
-    "summary": "Missed. Deadline was Nov 30 2026. Fetched Dec 2 2026: Compute Atlas still lists xAI's Gun Range data center (8325 Tulane Road, Southaven) as under construction (last updated Nov 17). Minihard is operational; Gun Range and Spam are not. The Dec 1 TVA-grid hookup is Colossus 2 power, not a receipt that Gun Range is running AI workloads.",
+    "summary": "Still missed. Deadline was Nov 30 2026. Fetched Dec 8 2026: Compute Atlas still lists xAI's Gun Range site (Tulane Road, Southaven) as under construction (page last updated Nov 17). Local Dec 1–3 coverage of the Colossus 2 TVA hookup is campus power, not a receipt that Gun Range is running AI workloads. Status stays missed.",
     "url": "https://www.compute-atlas.com/facilities/xai-tulane-road-southaven-ms"
    }
   },
@@ -12476,7 +12514,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Deadline was Nov 16. Fetched Dec 2 2026: docs.grok.com still lists Grok 4.7 as the most capable model with no grok-4.8. The related general-release card #530 is also missed. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 8 2026: docs.grok.com still lists Grok 4.7 as the flagship; no grok-4.8 or grok-5 model page, API id or public launch. Industry trackers (Gate Dec 8, Tremor Dec 4) still describe 4.8 as limited testing/unreleased. Status stays missed.",
     "url": "https://docs.grok.com/developers/models"
    }
   },
@@ -12569,7 +12607,7 @@
     }
    ],
    "resolution": {
-    "summary": "Missed. Deadline was Dec 1 2026. Fetched Dec 2 2026: docs.grok.com still lists Grok 4.7 as the most capable model and has no grok-4.8. asof.is (Dec 2) names Grok 4.7 as the newest flagship. No general-release announcement.",
+    "summary": "Still missed. Fetched Dec 8 2026: docs.grok.com still lists Grok 4.7 as the flagship; no grok-4.8 or grok-5 model page, API id or public launch. Industry trackers (Gate Dec 8, Tremor Dec 4) still describe 4.8 as limited testing/unreleased. Status stays missed.",
     "url": "https://docs.grok.com/developers/models"
    }
   },
@@ -12693,8 +12731,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11 2026. Fetched Dec 4 2026: FSD v15.0.1 release notes (Not a Tesla App) describe Reality View visualization, not tap-a-spot-and-the-car-drives-there. TeslaNorth on v15.0.2 (Dec 2) says the screenshot does not establish that tap-to-go is in that build. Status stays pending.",
-    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes"
+    "summary": "Pending until Dec 11 2026. Fetched Dec 8 2026: Not a Tesla App 2026.38.6.13 (FSD 15.0.3) notes list Reality View visualization and related UI, not tap-a-spot-and-the-car-drives-there. Tesla Oracle (Dec 8) says official release notes are unchanged from 15.0.1/15.0.2. Status stays pending.",
+    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
    }
   },
   {
@@ -12848,8 +12886,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. As of Dec 3 2026 Tesla has not sold a Cybercab to a private buyer.",
-    "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: invite-only Cybercab orders opened Nov 13 at $29,990 with estimated December delivery in Texas. EVXL (Dec 5) and Electrek (Dec 3) still report no customer handover. Status stays pending until a sold car is delivered to a private buyer.",
+    "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
    }
   },
   {
@@ -12879,8 +12917,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 17 2026. Fetched Dec 4 2026: TeslaNorth (Dec 3) reports Tesla is still working on the owner-rescue software and has not shipped it. No Cybercab has been sold to a private buyer yet.",
-    "url": "https://teslanorth.com/2026/12/03/tesla-plans-to-sell-just-a-few-cybercabs-this-month-heres-why/"
+    "summary": "Pending until Dec 17 2026. Fetched Dec 8 2026: EVXL (Dec 5) still reports the owner-rescue software for a stuck private Cybercab is not finished. No Tesla/Elon ship receipt. Status stays pending.",
+    "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
    }
   },
   {
@@ -12913,8 +12951,101 @@
     "summary": "Pending until Jan 5, 2027. Fetched Dec 6 2026: Epoch AI lists Colossus 2 at 1,246 MW of IT power and projects 1,776 MW in Q1 2027, short of the roughly 2,500 MW Musk's doubling implies.",
     "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
    }
+  },
+  {
+   "claim_id": "c548",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-first-florida-launch-january-2027",
+   "title": "First Starship launch from Florida (Cape Canaveral) in January 2027",
+   "company": "SpaceX",
+   "topic": "Space",
+   "status": "pending",
+   "first_said": "2026-12-07",
+   "first_deadline": "2027-01-31",
+   "current_deadline": "2027-01-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 548,
+     "date_made": "2026-12-07",
+     "deadline": "2027-01-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "Starship launches from Cape Canaveral for the first time next month",
+     "source": "https://x.com/elonmusk/status/2130100684318290370",
+     "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-first-florida-launch-january-2027"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Jan 31, 2027. As of Dec 7 2026 SpaceX says the first Super Heavy booster is headed to Florida; no Starship has launched from Florida yet.",
+    "url": "https://x.com/SpaceX/status/2130051577142538496"
+   }
+  },
+  {
+   "claim_id": "c549",
+   "url": "https://twoweeks.lol/predictions/humans-on-mars/#uncrewed-starship-mars-five-six-years",
+   "title": "Uncrewed Starship lands on Mars within five or six years (by 2032)",
+   "company": "SpaceX",
+   "topic": "Space",
+   "status": "pending",
+   "first_said": "2026-12-06",
+   "first_deadline": "2032-12-31",
+   "current_deadline": "2032-12-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 549,
+     "date_made": "2026-12-06",
+     "deadline": "2032-12-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "I think SpaceX will probably land a Starship on Mars within five or six years. ... Not with people initially because we need to make sure the landing system works.",
+     "source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4320s",
+     "url": "https://twoweeks.lol/predictions/humans-on-mars/#uncrewed-starship-mars-five-six-years"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 31 2032. Fetched Dec 8 2026: no Starship has left Earth for Mars. NASA's current Artemis plan is a 2028 crewed Moon landing, not a Mars landing. Status stays pending.",
+    "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/"
+   }
+  },
+  {
+   "claim_id": "c552",
+   "url": "https://twoweeks.lol/predictions/universal-epic-income-five-to-ten-years/",
+   "title": "Universal epic income in five to 10 years (by 2036)",
+   "company": "General",
+   "topic": "Future of Humanity",
+   "status": "pending",
+   "first_said": "2026-12-06",
+   "first_deadline": "2036-12-31",
+   "current_deadline": "2036-12-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 552,
+     "date_made": "2026-12-06",
+     "deadline": "2036-12-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "Universal epic income in five to 10 years is my prediction.",
+     "source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4820s",
+     "url": "https://twoweeks.lol/predictions/universal-epic-income-five-to-ten-years/"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 31 2036. Fetched Dec 8 2026: wages, prices and conventional currency still structure daily life. Status stays pending.",
+    "url": "https://www.businessinsider.com/7-takeaways-elon-musk-tim-pool-interview-robotaxis-monarchy-mars-2026-12"
+   }
   }
  ],
- "statements": 494,
- "count": 366
+ "statements": 500,
+ "count": 369
 }
