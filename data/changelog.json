@@ -1,13 +1,29 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-08",
+ "retrieved": "2026-12-09",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 369,
  "statements": 500,
- "count": 454,
+ "count": 456,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-09",
+   "kind": "prediction",
+   "slug": "first-neuralink-human-in-six-months-2022",
+   "claim_id": "c42",
+   "change": "Verdict: Missed → Delivered-late. Neuralink's first human implant (Noland Arbaugh) was performed January 28, 2024, about eight months after the May 2023 deadline. Same Show-and-Tell claim as #44, which was already graded delivered-late.",
+   "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#first-neuralink-human-in-six-months-2022"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "prediction",
+   "slug": "cybertruck-250-000-units-year-by",
+   "claim_id": "c20",
+   "change": "Verdict: Missed → Cancelled. Musk said on Nov 6 2026 Tesla will wind down Cybertruck production at Giga Texas around mid-2027 to make room for Cybercab, abandoning the 250,000-a-year rate he projected for 2025.",
+   "url": "https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-250-000-units-year-by"
+  },
   {
    "date": "2026-12-08",
    "kind": "prediction",

@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-08",
+ "retrieved": "2026-12-09",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 369,
@@ -302,7 +302,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 18,
@@ -323,7 +323,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=464puoD09dM",
    "source_type": "video",
-   "last_checked": "2026-07-27"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 19,
@@ -364,12 +364,12 @@
    "date_made": "2023-10-01",
    "deadline": "2025-12-31",
    "resolved_date": null,
-   "status": "missed",
+   "status": "cancelled",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2023/10/18/tesla-tsla-q3-2023-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-07-29"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 21,
@@ -581,7 +581,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1900774290682683612",
    "source_type": "tweet",
-   "last_checked": "2026-11-19"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 40,
@@ -819,7 +819,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1575508498430820352",
    "source_type": "tweet",
-   "last_checked": "2026-07-29"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 58,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 106,
@@ -1608,7 +1608,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1997706687155720229",
    "source_type": "tweet",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 107,
@@ -1632,7 +1632,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1953515379688714697",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 108,
@@ -1653,7 +1653,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1975262861346951212",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 109,
@@ -1740,7 +1740,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1963646030936932737",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 114,
@@ -1782,7 +1782,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1826409318578565326",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 117,
@@ -1803,7 +1803,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2003893474878541841",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 118,
@@ -1845,7 +1845,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-11-19"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 120,
@@ -2013,7 +2013,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 129,
@@ -2391,7 +2391,7 @@
    "goalpost_history": [],
    "primary_source": "https://twitter.com/elonmusk/status/550297212769402881",
    "source_type": "tweet",
-   "last_checked": "2026-07-27"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 152,
@@ -3126,7 +3126,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2067207305503101025",
    "source_type": "tweet",
-   "last_checked": "2026-12-01"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 191,
@@ -3213,7 +3213,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2067430722399539385",
    "source_type": null,
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 196,
@@ -3360,7 +3360,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2056399924246278366",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 203,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 216,
@@ -3868,7 +3868,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2071385784154759468",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 227,
@@ -4271,7 +4271,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2026/08/11/spacex-spcx-q2-2026-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 247,
@@ -4313,7 +4313,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2091939113008238838",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 249,
@@ -4334,7 +4334,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2088306926442430578",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 250,
@@ -4355,7 +4355,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2090597441552679012",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 251,
@@ -4823,7 +4823,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103329761690865846",
    "source_type": "tweet",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 273,
@@ -4844,7 +4844,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2104241521746649165",
    "source_type": "tweet",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 274,
@@ -7541,7 +7541,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=qeZqZBRA-6Q&t=1267s",
    "source_type": "video",
-   "last_checked": "2026-11-26"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 406,
@@ -8228,13 +8228,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2022-11-30",
    "deadline": "2023-05-31",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2024-01-28",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=YreDYmXTYi4&t=1456s",
    "source_type": "video",
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 439,
@@ -9434,7 +9434,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2111136408484069470",
    "source_type": "tweet",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 499,
@@ -9455,7 +9455,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2111610981046452541",
    "source_type": "tweet",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 500,
@@ -9476,7 +9476,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2112089556615123114",
    "source_type": "tweet",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 501,
@@ -9857,7 +9857,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116587474021691629",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 519,
@@ -9878,7 +9878,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116596535433871630",
    "source_type": "tweet",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 520,
@@ -9983,7 +9983,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2120088070443655190",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 525,
@@ -10088,7 +10088,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122449119570534680",
    "source_type": "tweet",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 530,
@@ -10109,7 +10109,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 531,
@@ -10130,7 +10130,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=DY8clym2-jQ&t=2430s",
    "source_type": "video",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 532,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 534,
@@ -10214,7 +10214,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 536,
@@ -10319,7 +10319,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 541,
@@ -10403,7 +10403,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 545,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-08"
+   "last_checked": "2026-12-09"
   },
   {
    "id": 547,

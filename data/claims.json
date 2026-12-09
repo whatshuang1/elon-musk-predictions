@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-08",
+ "retrieved": "2026-12-09",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -634,7 +634,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31, 2026. Fetched Dec 4 2026: FSDriving still cites Ashok Elluswamy on the Oct 21 Q3 call — first customer-owned cars in the Robotaxi fleet around Q2 2027. Tesla's Robotaxi page/FAQ still lists Tesla-operated rides, not owner-car trials. Deadline has not passed. Status stays pending.",
+    "summary": "Pending until Dec 31, 2026. Fetched Dec 9 2026: no public launch of owner-car Robotaxi trials. Tesla's fleet trackers still describe Tesla-operated rides. Ashok Elluswamy on the Oct 21 Q3 call pointed to around Q2 2027 for first customer vehicles in the fleet. Status stays pending.",
     "url": "https://fsdriving.com/fsd"
    }
   },
@@ -732,7 +732,7 @@
    "title": "Cybertruck 250,000 units/year by 2025",
    "company": "Tesla",
    "topic": "Cars & Energy",
-   "status": "missed",
+   "status": "cancelled",
    "first_said": "2023-10-01",
    "first_deadline": "2025-12-31",
    "current_deadline": "2025-12-31",
@@ -746,15 +746,15 @@
      "date_made": "2023-10-01",
      "deadline": "2025-12-31",
      "change": "first",
-     "status": "missed",
+     "status": "cancelled",
      "quote": "I think we'll end up with roughly 0.25 million Cybertrucks a year, but we're not -- I don't think we're going to reach that output rate next year. I think we'll probably reach it sometime in 2025.",
      "source": "https://www.fool.com/earnings/call-transcripts/2023/10/18/tesla-tsla-q3-2023-earnings-call-transcript/",
      "url": "https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-250-000-units-year-by"
     }
    ],
    "resolution": {
-    "summary": "Tesla sold only 20,237 Cybertrucks in all of 2025 — down 48% from 38,965 in 2024 — versus the predicted 250,000/year run rate. Q4 2025 registrations were further inflated by ~1,339 trucks bought by Musk's own companies (SpaceX alone took 1,279).",
-    "url": "https://www.cbsnews.com/news/tesla-cybertruck-sales-elon-musk/"
+    "summary": "Musk announced on Nov 6 2026 that Tesla will wind down Cybertruck production at Giga Texas around mid-2027 (later extended through end of summer 2027) to make room for Cybercab. Cox/KBB counts put US Cybertruck sales at 38,965 in 2024, 20,237 in 2025 and 11,586 through Q3 2026 — lifetime ~70,788, never close to the 250,000/year 2025 rate. Regraded missed → cancelled: the 250k-a-year goal is abandoned as Tesla shuts the line.",
+    "url": "https://electrek.co/2026/11/06/tesla-ending-cybertruck-production-sales-10-percent-plan/"
    }
   },
   {
@@ -1232,7 +1232,7 @@
      "date_made": "2022-11-30",
      "deadline": "2023-05-31",
      "change": "restated",
-     "status": "missed",
+     "status": "delivered-late",
      "quote": "we think probably in about six months we should be able to have a first neural link in a human",
      "source": "https://www.youtube.com/watch?v=YreDYmXTYi4&t=1456s",
      "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#first-neuralink-human-in-six-months-2022"
@@ -1620,8 +1620,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still disputed. No 'boat mode' or certified water-crossing capability has ever shipped, and multiple owner reports of water-stranded Cybertrucks stand unrebutted. No new developments found in 2026 reporting. Re-graded missed (2026-07-05 audit): there is nothing genuinely contested here. No boat capability ever shipped — Wade Mode (32-inch depth, brief shallow fording) is explicitly not boat mode, and real-world attempts ended with a Cybertruck stuck in a river (Apr 2025) and one disabled and taking on water in Grapevine Lake (May 2026). A clean miss, not a dispute.",
-    "url": "https://electrek.co/2026/05/19/tesla-cybertruck-owner-believed-elon-musk-lake-jail/"
+    "summary": "Still missed. No boat-mode or certified water-crossing capability has shipped. Tesla is winding down Cybertruck production (Musk Nov 6 2026); that does not revive a water-crossing feature. Wade Mode is not boat mode. Status stays missed.",
+    "url": "https://electrek.co/2026/11/06/tesla-ending-cybertruck-production-sales-10-percent-plan/"
    }
   },
   {
@@ -2767,8 +2767,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 18 2026: Musk’s Aug 14 ‘only way to scale AI probably sometime in 2029’ remains a 2029 forecast. TeslaNorth (Oct 31) recaps his Oct 30 monthly-deployment crossover claim, already carded as #517, not a moved deadline of this card. No orbital-compute constellation in orbit. Status stays pending.",
-    "url": "https://teslanorth.com/2026/10/31/elon-orbital-compute-2028/"
+    "summary": "Fetched Dec 9 2026: NVIDIA/SpaceX Kyber Galaxy (Dec 1) is a 2027-targeted orbital platform. Musk's Aug 14 claim that orbital compute is the only way to scale AI around 2029 remains a 2029 forecast. Status stays pending.",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
    }
   },
   {
@@ -3014,8 +3014,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Dec 2 2026: Neuralink's visual-prosthesis page still lists Blindsight as a future U.S. trial via the patient registry. No public confirmation of restored limited sight in a 2026 human implant. Status stays pending.",
-    "url": "https://neuralink.com/trials/visual-prosthesis/"
+    "summary": "Fetched Dec 9 2026: Neuralink's visual-prosthesis page still lists Blindsight as a future U.S. trial via the patient registry. bionic-vision.org (updated Dec 5) records no public human Blindsight implantation. Musk's Dec 3 'coming soon' post has no date. Status stays pending.",
+    "url": "https://www.bionic-vision.org/implants/blindsight"
    }
   },
   {
@@ -3076,7 +3076,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 18 2026: Neura Pod counts 27+ publicly reported Neuralink patients as of November 2026; Neuralink’s last official total remains 21 (Jan 28 2026). That is dozens, not thousands per year. Deadline 2030. Status stays pending.",
+    "summary": "Fetched Dec 9 2026: Neura Pod counts 35 people with a Neuralink implant as of Nov 25 2026 (15 of them in 2026). Neuralink's last official total remains 21 (Jan 28 2026). Dozens, not thousands per year. Deadline 2030. Status stays pending.",
     "url": "https://www.neurapod.com/how-many-people-have-neuralink"
    }
   },
@@ -3107,7 +3107,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 18 2026: BEA advance estimate Oct 29 — real GDP +3.4% annualized in Q3 2026. Atlanta Fed GDPNow (updated Nov 17) nowcasts Q4 2026 at +3.4% SAAR. That is not double-digit growth. The 12–18 month window from Dec 24 2025 runs to mid-2027. Status stays pending.",
+    "summary": "Fetched Dec 9 2026: BEA second estimate Q3 2026 real GDP +4.3% SAAR. Atlanta Fed GDPNow (updated Dec 8) nowcasts Q4 2026 at +1.6% SAAR. That is not double-digit growth. The 12–18 month window from Dec 24 2025 runs to mid-2027. Status stays pending.",
     "url": "https://www.atlantafed.org/research-and-data/data/gdpnow"
    }
   },
@@ -3193,8 +3193,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 19 2026: x.ai/news has no AGI or Grok 5 announcement. Latest public flagship is still Grok 4.7 (Sep 21); Nov posts are Grok Bot 1.0 (Nov 11) and accounting/data bots. Nobody has a consensus AGI system in production. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://x.ai/news"
+    "summary": "Fetched Dec 9 2026: docs.grok.com still lists Grok 4.7 as the flagship ('the most capable model we've built'). No grok-4.8, grok-5, or AGI announcement. Deadline Dec 31 2026. Status stays pending.",
+    "url": "https://docs.grok.com/developers/models"
    }
   },
   {
@@ -3440,7 +3440,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 2 2026: iotdigitaltwinplm.com (Dec 2) says Tesla has not publicly unveiled Optimus Gen 3; Wikipedia Optimus has no official Gen 3 unveil. Tesla's 2026 Annual Meeting is Dec 3 at Giga Texas. App leaks and a promised unscripted video are not an Optimus 3 reveal. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 9 2026: Tesla's Dec 3 Annual Meeting passed with no official Optimus Gen 3 body reveal. Status stays missed.",
     "url": "https://en.wikipedia.org/wiki/Optimus_(robot)"
    }
   },
@@ -3602,8 +3602,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: Tesla Oracle reports FSD v15.0.3 (2026.38.6.13) started rolling out and is still a limited release (TeslaFi/TeslaScope/Tessie under 1% about 24 hours in). FSDriving (checked 7 Dec) has v15.0.3 on HW4 Model Y only, TeslaFi sample 36 cars (0.3%). Official notes are unchanged from 15.0.1. Wide/Holiday Update launch has not happened.",
-    "url": "https://www.teslaoracle.com/2026/12/08/tesla-starts-the-rollout-of-fsd-v15-0-3-2026-38-6-13-its-still-a-limited-release/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 9 2026: Tesla announced the 2026 Holiday Release on Dec 8 with FSD v15 as the headline, 'rolling out shortly.' Not a Tesla App: FSD v15 cars remain on 2026.38 and the Holiday Update has not started going to customer vehicles. Keep pending until cars receive the wide-release build (L13).",
+    "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
    }
   },
   {
@@ -5065,8 +5065,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 2 2026: FSD v15 release notes and Not a Tesla App (Dec 1) cover Reality View, parking-lot tap, and garage parking. That is not conversational Grok telling FSD to turn or park. Customer cars remain FSD (Supervised). Status stays missed.",
-    "url": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release"
+    "summary": "Still missed. Fetched Dec 9 2026: Holiday Update / FSD v15 notes add Grok Bots, texting and Reality View, not conversational Grok telling FSD to turn or route. Customer cars remain FSD (Supervised).",
+    "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
    }
   },
   {
@@ -5282,7 +5282,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Dec 2 2026: Starship Desk pipeline (updated Dec 2) has stacking complete only through Ship 45, S46 at first section, S47 unrecorded. That is not ~10 more completed ships in 2026. Deadline Dec 31. Status stays pending.",
+    "summary": "Fetched Dec 9 2026: Starship Desk records four Starship flights in 2026 so far (Flights 12–15) with Flight 16 NET Dec 16. The pipeline is not ~10 more completed ships in 2026. Deadline Dec 31. Status stays pending.",
     "url": "https://starshipdesk.com/pipeline/"
    }
   },
@@ -5654,7 +5654,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 4 2026: GitHub xai-org/x-algorithm README is still 'X For You Feed Algorithm' (81 commits). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 9 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack (latest notable update Oct 26 2026 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -5970,7 +5970,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 8 2026: docs.grok.com still lists Grok 4.7 as the flagship; no grok-4.8 or grok-5 model page, API id or public launch. Industry trackers (Gate Dec 8, Tremor Dec 4) still describe 4.8 as limited testing/unreleased. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 9 2026: docs.grok.com still lists Grok 4.7 as the flagship. No grok-4.8 or grok-5 model page, API id or public launch.",
     "url": "https://docs.grok.com/developers/models"
    }
   },
@@ -6513,8 +6513,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 18 2026: The Space Road Starship tracker (updated Nov 18) counts 15 full-stack flights total after Flight 15 (Nov 13–14), not 30+ per day. Flight 16 has not been announced. Deadline 2030-12-31. Status stays pending.",
-    "url": "https://thespaceroad.com/launches/starship/"
+    "summary": "Fetched Dec 9 2026: 15 Starship flights have flown; Flight 16 is NET Dec 16 from Starbase (FAA NOTAM / CADENA). That is not 30+ launches per day. Deadline 2030. Status stays pending.",
+    "url": "https://starshipdesk.com/launch/"
    }
   },
   {
@@ -7219,8 +7219,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 2 2026: no tranche-live post that the Oct 4 extra 220k GB300 hall is operational. Compute Atlas lists Minihard as operational and Gun Range as under construction (last updated Nov 17) — not a receipt the promised Oct 4 extra tranche is live. Status stays missed.",
-    "url": "https://www.compute-atlas.com/operators/xai"
+    "summary": "Still missed. Fetched Dec 9 2026: Epoch AI Colossus 2 still lists Buildings 4 (Gun Range) and 5 (Spam) under construction; Gun Range projected operational early Feb 2027. No tranche-live receipt that the Oct 4 extra 220k GB300 hall is operational.",
+    "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
    }
   },
   {
@@ -7250,8 +7250,8 @@
     }
    ],
    "resolution": {
-    "summary": "Musk (Sep 27 2026) said Starship is 2 to 3 years away from hourly flights (deadline Sep 27 2029). Fetched Nov 17 2026: Wikipedia Starship flight 15 records the Nov 13–14 ship catch; Wikipedia Starship flight 16 is NET December 2026 from LC-39A, not announced as a date. Cadence is still weeks apart, not hourly. Status pending.",
-    "url": "https://en.wikipedia.org/wiki/Starship_flight_15"
+    "summary": "Musk (Sep 27 2026) said Starship is 2 to 3 years away from hourly flights (deadline Sep 27 2029). Fetched Dec 9 2026: Starship Desk records Flight 15 on Nov 13 2026 and Flight 16 NET Dec 16; the latest gap was 46 days and the median of the last five gaps is 63 days. Cadence is still weeks apart, not hourly. Status stays pending.",
+    "url": "https://starshipdesk.com/flights/"
    }
   },
   {
@@ -11927,8 +11927,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 17 2026: Dataconomy (Nov 11) reports Team Group CEO Gerry Chen saying the memory-chip shortage will worsen through mid-2027, with supply/demand balancing no earlier than 2H 2028; SK Hynix still projects the crunch through 2030. Musk's 'for sure in 2027' shortage call is still open.",
-    "url": "https://dataconomy.com/2026/11/11/memory-chip-ceo-warns-shortages-will-worsen-through-mid-2027/"
+    "summary": "Pending until the end of 2027. Fetched Dec 9 2026: The Next Web / WSJ (Nov 26) reports electronics firms running memory-chip war rooms as some prices jumped 10x; SK Hynix still projects a tight DRAM/HBM market through 2029. Musk's 'for sure in 2027' shortage is still the observed market. Status stays pending.",
+    "url": "https://thenextweb.com/news/memory-shortage-war-rooms-musk-samsung-wsj"
    }
   },
   {
@@ -11958,8 +11958,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2030. Fetched Nov 17 2026: BEA's Oct 29 2026 advance estimate shows Q3 2026 real GDP up 3.4% annualized (Q2 +2.2%), far short of 50% cumulative growth by 2030. The second estimate is due Nov 25. Status stays pending.",
-    "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026"
+    "summary": "Pending until the end of 2030. Fetched Dec 9 2026: BEA second estimate (Nov 25) puts Q3 2026 real GDP at +4.3% annualized (Q2 +2.2%). Far short of 50% cumulative useful-output growth by 2030. Status stays pending.",
+    "url": "https://www.bea.gov/data/gdp/gross-domestic-product"
    }
   },
   {
@@ -11989,7 +11989,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 18 2026: The Verge (Oct 19) still records Musk’s ‘every kid in America’ SpaceX-share gift as a 2027 pledge; Shotwell’s separate December 2026 gift to about 2 million Trump Accounts is not that program. Status stays pending.",
+    "summary": "Pending until the end of 2027. Fetched Dec 9 2026: no public distribution of one SpaceX share to every kid in America. Shotwell's separate December 2026 Trump-account gift is not this pledge. Status stays pending.",
     "url": "https://www.theverge.com/tech/1013667/elon-musk-space-x-shares-us-children"
    }
   },
@@ -12219,8 +12219,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: the EU TCMV meeting with a possible vote on Tesla Assisted Driving is still Dec 15. France's transport minister said on Dec 4 that France will vote yes. Tesla Mag (updated Dec 4/7) still has the system in 12 of 27 EU states; the qualified-majority EU-wide vote has not happened. Status stays pending.",
-    "url": "https://www.tesla-mag.com/en/france-vote-tesla-fsd-december-15-tabarot/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 9 2026: the EU TCMV meeting with a possible Tesla Assisted Driving vote is still Dec 15. No qualified-majority EU-wide FSD approval receipt. Status stays pending.",
+    "url": "https://fsd-eu-tracker.de/en/"
    }
   },
   {
@@ -12377,8 +12377,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Deadline was Nov 30 2026. Fetched Dec 8 2026: Compute Atlas still lists xAI's Gun Range site (Tulane Road, Southaven) as under construction (page last updated Nov 17). Local Dec 1–3 coverage of the Colossus 2 TVA hookup is campus power, not a receipt that Gun Range is running AI workloads. Status stays missed.",
-    "url": "https://www.compute-atlas.com/facilities/xai-tulane-road-southaven-ms"
+    "summary": "Still missed. Deadline was Nov 30 2026. Fetched Dec 9 2026: Epoch AI still lists Gun Range (Building 4) as under construction, projected operational early Feb 2027. Status stays missed.",
+    "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
    }
   },
   {
@@ -12408,8 +12408,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31, 2026. Fetched Nov 17 2026: Daily Cortex recap of Musk's Oct 31 walkthrough still has Macroharder and Minihard at 220k GB300s each, Gun Range tracking end of November, and Spam in December — about 860k across the four named buildings, not 1.2M Blackwells online. Status stays pending.",
-    "url": "https://www.dailycortex.com/colossus-2-adds-two-buildings"
+    "summary": "Pending until Dec 31, 2026. Fetched Dec 9 2026: Epoch AI lists Colossus 2 at about 1,246 MW with three of five buildings operational; Gun Range and Spam still under construction. That is not a confirmed 1.2 million Blackwells online. Musk's Dec 6 'double within 30 days' line is a later power claim (#547), not a chip-count receipt. Status stays pending.",
+    "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
    }
   },
   {
@@ -12514,7 +12514,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 8 2026: docs.grok.com still lists Grok 4.7 as the flagship; no grok-4.8 or grok-5 model page, API id or public launch. Industry trackers (Gate Dec 8, Tremor Dec 4) still describe 4.8 as limited testing/unreleased. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 9 2026: docs.grok.com still lists Grok 4.7 as the flagship. No Bot-user 4.8 general/soft-rollout receipt on xAI docs.",
     "url": "https://docs.grok.com/developers/models"
    }
   },
@@ -12607,7 +12607,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 8 2026: docs.grok.com still lists Grok 4.7 as the flagship; no grok-4.8 or grok-5 model page, API id or public launch. Industry trackers (Gate Dec 8, Tremor Dec 4) still describe 4.8 as limited testing/unreleased. Status stays missed.",
+    "summary": "Still missed. Fetched Dec 9 2026: docs.grok.com still lists Grok 4.7 as the flagship. Unofficial Dec 9 4.8 teasers are not an xAI launch. Status stays missed.",
     "url": "https://docs.grok.com/developers/models"
    }
   },
@@ -12638,8 +12638,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. On Nov 18 2026 Musk put SpaceX's current pace at about half a gigawatt of new AI compute a month and said it will pass a gigawatt a month by the end of 2027.",
-    "url": "https://x.com/wallstengine/status/2123212558438134157"
+    "summary": "Pending until the end of 2027. Fetched Dec 9 2026: Epoch AI still lists Colossus 2 Buildings 4 (Gun Range) and 5 (Spam) under construction, with Gun Range projected operational early Feb 2027. Current campus IT power ~1,246 MW. Not yet over 1 GW of new AI compute a month. Status stays pending.",
+    "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
    }
   },
   {
@@ -12731,8 +12731,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11 2026. Fetched Dec 8 2026: Not a Tesla App 2026.38.6.13 (FSD 15.0.3) notes list Reality View visualization and related UI, not tap-a-spot-and-the-car-drives-there. Tesla Oracle (Dec 8) says official release notes are unchanged from 15.0.1/15.0.2. Status stays pending.",
-    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    "summary": "Pending until Dec 11 2026. Fetched Dec 9 2026: Tesla's Holiday Update announcement (Dec 8) lists FSD v15 / Reality View; Not a Tesla App says point-to-drive is not on this list and FSD v15 cars remain on 2026.38. No tap-a-spot-and-drive ship receipt. Status stays pending.",
+    "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
    }
   },
   {
@@ -12886,7 +12886,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: invite-only Cybercab orders opened Nov 13 at $29,990 with estimated December delivery in Texas. EVXL (Dec 5) and Electrek (Dec 3) still report no customer handover. Status stays pending until a sold car is delivered to a private buyer.",
+    "summary": "Pending until Dec 31 2026. Fetched Dec 9 2026: invite-only Cybercab orders remain open with estimated December Texas delivery; no public customer handover. Owner-rescue software (#546) is still unfinished. Status stays pending.",
     "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
    }
   },
@@ -12917,7 +12917,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 17 2026. Fetched Dec 8 2026: EVXL (Dec 5) still reports the owner-rescue software for a stuck private Cybercab is not finished. No Tesla/Elon ship receipt. Status stays pending.",
+    "summary": "Pending until Dec 17 2026. Fetched Dec 9 2026: no Tesla/Elon ship receipt for owner-rescue software on a stuck private Cybercab. Invite orders remain open; no customer handover. Status stays pending.",
     "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
    }
   },
