@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-09",
+ "retrieved": "2026-12-10",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -1759,8 +1759,8 @@
     }
    ],
    "resolution": {
-    "summary": "Hyperloop Alpha (Aug 12 2013) specified a 35-minute one-way LA-to-SF trip 'from county line to county line.' Musk/The Boring Company never built an operational Hyperloop; the test tube was dismantled in 2022 and the company pivoted to the low-speed Las Vegas Loop. The 35-minute LA-SF journey was never delivered. Re-graded missed (2026-07-05 audit): 'cancelled' requires the goal to have been publicly abandoned, and it never was — Musk said in Apr 2022 that Boring Co 'will attempt to build a working Hyperloop,' TBC began full-scale hyperloop testing in Nov 2022 and still maintains a live Hyperloop roadmap page, and in April 2026 Musk re-asserted the exact LA-SF route ('<5% of CA HSR's cost'). The promise is alive and unmet — the overdue clock is legitimately ticking.",
-    "url": "https://www.benzinga.com/news/politics/26/04/51725154/elon-musk-takes-swipe-at-gavin-newsom-says-boring-could-build-la-sf-tunnel-at-less-than-5-cost"
+    "summary": "Missed. Fetched Dec 10 2026: Wikipedia Hyperloop still says no hyperloop is in commercial service (Hyperloop One shut 2023; Hardt/Zeleros insolvent 2026). The Boring Company’s Vegas Loop is low-speed Teslas in tunnels, not a 35-minute LA–SF Hyperloop. Musk’s 2026 Austin–San Antonio precursor pitch has no route, permit, or build. Status stays missed.",
+    "url": "https://en.wikipedia.org/wiki/Hyperloop"
    }
   },
   {
@@ -2310,8 +2310,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 19 2026: Aviation Week (Nov 14) reports Flight 15 caught Ship 42 at the Starbase tower — the first orbital ship catch — but the Super Heavy V3 booster aborted and splashed in the Gulf. Rapid reflight of either stage has not been demonstrated; Ship 42 has no reflight date. Full reusability with rapid reflight is not achieved. Deadline 2027-12-31. Status stays pending.",
-    "url": "https://aviationweek.com/space/operations-safety/starship-flight-15-ends-first-ship-tower-catch"
+    "summary": "Fetched Dec 10 2026: NASASpaceflight/The Morning Science reports Flight 15 caught Ship 42 at the Starbase tower, with Flights 16–17 in prep; no rapid reflight of either stage has been demonstrated. Deadline 2027-12-31. Status stays pending.",
+    "url": "https://themorning.science/watch/spacex-is-testing-hard-for-starship-s-future-starship-update-_XSaGohrCR4"
    }
   },
   {
@@ -3378,8 +3378,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 8 2026: on Dec 4 Tesla began rolling Tesla Assisted Driving in mainland China (v14 branch, hands on wheel, 10 AI4 configs, ¥64,000). A China Tesla representative told Bloomberg the company has 'partial approval.' Electrek (Dec 4) notes Musk has used 'partial approval' since Nov 2025 and was still hoping for full approval this month. Full FSD (Supervised) city-street approval/rollout is not established. Status stays pending.",
-    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: tesla.cn Tesla Assisted Driving support page (updated Dec 4) is live for listed Model 3/Y/S/X configs, 2–6 week activation, driver-supervised (hands on wheel; “will not make your vehicle autonomous”). That is supervised L2 TAD, not unsupervised China FSD “works.” Deadline still Dec 31. Status stays pending.",
+    "url": "https://www.tesla.cn/support/tesla-assisted-driving"
    }
   },
   {
@@ -3602,8 +3602,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 9 2026: Tesla announced the 2026 Holiday Release on Dec 8 with FSD v15 as the headline, 'rolling out shortly.' Not a Tesla App: FSD v15 cars remain on 2026.38 and the Holiday Update has not started going to customer vehicles. Keep pending until cars receive the wide-release build (L13).",
-    "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: FSDriving still has FSD (Supervised) v15.0.3 on HW4 Model Y only (TeslaFi sample 36 cars / 0.3%). Tesla announced the 2026 Holiday Update Dec 8 with v15 as the headline, rolling out shortly; tracker still marks wide release as planned, not completed. Status stays pending.",
+    "url": "https://fsdriving.com/fsd"
    }
   },
   {
@@ -5003,8 +5003,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 19 2026: docs.x.ai still lists Grok 4.7 as SpaceXAI's latest public coding/knowledge-work model (no grok-4.8). Independent coding boards (The AI Rankings, BenchLeader, Nov 19) put frontier models in the 60–74 coding range, not Stockfish-level superhuman coding and general computer use. Status stays pending.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Fetched Dec 10 2026: BenchLeader coding board (Dec 10) is led by Claude Fable 5.2 (87.6) and Claude Opus 5.5; Grok 4.7 sits around 68, mid-pack. That is not Stockfish-level superhuman coding and generalized computer use. Deadline 2028-03-01. Status stays pending.",
+    "url": "https://www.benchleader.com/leaderboards/best/coding"
    }
   },
   {
@@ -5323,11 +5323,11 @@
    "title": "Next-gen Neuralink implant (3X capability) ready by end of 2026",
    "company": "Neuralink",
    "topic": "Neuralink & Health",
-   "status": "pending",
+   "status": "delivered",
    "first_said": "2026-01-28",
    "first_deadline": "2026-12-31",
    "current_deadline": "2026-12-31",
-   "resolved_date": null,
+   "resolved_date": "2026-09-18",
    "times_moved": 0,
    "goalpost_history": [],
    "statements": 1,
@@ -5337,15 +5337,15 @@
      "date_made": "2026-01-28",
      "deadline": "2026-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "delivered",
      "quote": "The next generation Neuralink cybernetic augment with 3X capability will be ready later this year.",
      "source": "https://x.com/elonmusk/status/2016575739655504070",
      "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#neuralink-next-gen-3x-2026"
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 27 2026: TeslaNorth (Nov 25) reports FDA clearance of Neuralink's LINK pivotal trial of the current implant in people with ALS; the device remains investigational. That is not an announced next-gen 3X product line ready for use. Terry Mandable's 3,000-channel VOICE implant is still a trial device. Deadline end of 2026. Status stays pending.",
-    "url": "https://teslanorth.com/2026/11/25/neuralink-fda-link-pivotal-brain-implant-trial-als/"
+    "summary": "Delivered. Neuralink’s official Sep 18 2026 video “Speaking With The Mind” shows VOICE trial participant Terry Mandable using an implant with ~3,000 channels — about 3× the prior 1,024-electrode N1/Telepathy device — so the next-gen 3X implant is already in a public trial user, ahead of the end-2026 deadline. The device remains investigational.",
+    "url": "https://www.youtube.com/watch?v=_j806JHhCRo"
    }
   },
   {
@@ -5654,7 +5654,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 9 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack (latest notable update Oct 26 2026 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 10 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack (latest notable update Oct 26 2026 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -6544,7 +6544,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 19 2026: Wikipedia SpaceX Starbase, Louisiana still lists the site as planned (Vermilion Parish; construction expected 2027, first launch targeting 2029). No towers built, no launches. Deadline 2030-12-31. Status stays pending.",
+    "summary": "Fetched Dec 10 2026: Wikipedia SpaceX Starbase, Louisiana still lists the site as planned (Vermilion Parish; construction expected 2027, first launch targeting 2029). The Vermilion Times Dec 10 watch: no launches yet; 14 Pecan Island job postings, no towers built. Deadline 2030-12-31. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/SpaceX_Starbase,_Louisiana"
    }
   },
@@ -6575,7 +6575,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 19 2026: Arincen (updated Nov 14 from SEC filings) reports SpaceX Q3 2026 revenue of $14.58 billion and TTM revenue of $32.04 billion through 30 Sept 2026 — still not a $3.5 trillion annual run-rate. Deadline 2033-12-31. Status stays pending.",
+    "summary": "Fetched Dec 10 2026: SpaceX Q3 2026 revenue was $14.58 billion; TTM revenue through 30 Sept 2026 is $32.04 billion (stockrow/Arincen). That is not a $3.5 trillion annual run-rate. Deadline 2033-12-31. Status stays pending.",
     "url": "https://en.arincen.com/instruments/SPCX/revenue"
    }
   },
@@ -6606,8 +6606,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 19 2026: Tesla confirmed early Fremont Optimus production (Oct 21 Q3 update / TechCrunch). Musk called it early production and said 20,000 units a week is about a year away (end of 2027). That is nowhere near a global installed base of 100 million humanoid robots. Deadline 2031. Status stays pending.",
-    "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/"
+    "summary": "Fetched Dec 10 2026: Tesla says the Fremont Optimus line is installed and commissioned at 1 million/year capacity (Dec 3 meeting), with early production since October. Musk still targets ~20,000/week about a year out and a useful at-scale robot around Q4 2027. That is nowhere near a global installed base of 100 million humanoid robots. Deadline 2031-05-19. Status stays pending.",
+    "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
    }
   },
   {
@@ -6637,7 +6637,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 20 2026: IMF October 2026 World Economic Outlook still projects global growth of 3.1% in 2026 and 3.4% in 2027 — not a doubling. Global output has not doubled since the May 19 2026 statement. Deadline 2033-05-19. Status stays pending.",
+    "summary": "Fetched Dec 10 2026: IMF October 2026 World Economic Outlook still projects global growth of 3.1% in 2026 and 3.4% in 2027 — not a doubling. Global output has not doubled since the May 19 2026 statement. Deadline 2033-05-19. Status stays pending.",
     "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
    }
   },
@@ -6668,7 +6668,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 20 2026: AustinIO Bastrop foundry page — operating date not announced; construction/buildout and hiring still underway. No independent receipt that in-house casting has accelerated nat-gas turbines by up to 18 months. Status stays pending.",
+    "summary": "Fetched Dec 10 2026: AustinIO Bastrop blades-and-vanes foundry page still describes a foundry under construction/buildout (permits pending as of the last site update); no independent receipt that in-house casting has accelerated nat-gas turbines by up to 18 months. Status stays pending.",
     "url": "https://austinio.com/bastrop-turbine-blade-foundry.html"
    }
   },
@@ -6699,8 +6699,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 20 2026: docs.x.ai still leads with Grok 4.7 as the flagship text and coding model; Grok 4.8 remains in RL/beta. Digital-superhuman-by-EOY-2027 still unmet. Status stays pending.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Fetched Dec 10 2026: docs.grok.com still leads with Grok 4.7 as the flagship text and coding model; Grok 4.8 is not listed. Independent coding boards are led by Claude Fable/Opus, not a digital-superhuman-by-EOY-2027 result. Status stays pending.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -7188,8 +7188,8 @@
     }
    ],
    "resolution": {
-    "summary": "Musk (Sep 24) was cautiously optimistic SpaceX would have a Fable/GPT-6 level model in 2 to 3 months (deadline Dec 24 2026). Fetched Dec 2 2026: docs.grok.com flagship is still grok-4.7; Grok 4.8 has not shipped. Status stays pending.",
-    "url": "https://docs.grok.com/developers/models"
+    "summary": "Pending until Dec 24 2026. Fetched Dec 10 2026: docs.grok.com still lists Grok 4.7 as the flagship text/coding model (“the most capable model we’ve built”) with no grok-4.8 or Fable/GPT-6-level SpaceX model. Status stays pending.",
+    "url": "https://docs.grok.com/docs/models"
    }
   },
   {
@@ -12020,8 +12020,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 19 2026: Wccftech covering Musk's Nov 19 DealBook/TomorrowX remarks says SpaceX is bringing about half a gigawatt of AI compute online per month (~220,000 GB300s), targeting 2.5–3 GW by end-2026 and ~13 GW by end-2027. Not there yet. Deadline 2027-12-31.",
-    "url": "https://wccftech.com/elon-musk-says-anthropic-wants-to-rent-an-additional-10-gw-of-compute-from-spacex-warning-power-is-the-real-limiting-factor-as-his-starbase-clears-1456-mws-of-gas-turbines/"
+    "summary": "Pending until the end of 2027. Fetched Dec 10 2026: SpaceX Q3 nameplate compute was 1.7 GW, targeting 2.5–3 GW by end-2026; Musk’s 13 GW figure is still an end-2027 target. Colossus 2 Gun Range/Spam buildout is underway, not 13 GW. Status stays pending.",
+    "url": "https://cryptobriefing.com/musk-13-gigawatts-ai-compute-2027/"
    }
   },
   {
@@ -12051,8 +12051,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2026. Fetched Nov 19 2026: Musk at TomorrowX (via Wccftech) said SpaceX is bringing on about half a gigawatt per month, “roughly 220,000 GB300s.” That is in the ballpark of the 200,000/month pace; the rest-of-2026 monthly claim remains open through the 2026-12-31 deadline.",
-    "url": "https://wccftech.com/elon-musk-says-anthropic-wants-to-rent-an-additional-10-gw-of-compute-from-spacex-warning-power-is-the-real-limiting-factor-as-his-starbase-clears-1456-mws-of-gas-turbines/"
+    "summary": "Pending until the end of 2026. Fetched Dec 10 2026: Musk’s Oct 20/31 remarks still describe ~200k GB300s/month and Colossus 2 Gun Range/Spam adding hundreds of thousands of GPUs; no independent month-by-month confirmation that every remaining 2026 month hit 200k online. Deadline 2026-12-31. Status stays pending.",
+    "url": "https://evxnews.com/spacex-colossus-2-gun-range-spam-gb300-training-inference/"
    }
   },
   {
@@ -12219,7 +12219,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 9 2026: the EU TCMV meeting with a possible Tesla Assisted Driving vote is still Dec 15. No qualified-majority EU-wide FSD approval receipt. Status stays pending.",
+    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: FSD EU Tracker still 12/27 states (28.7% of EU population). TCMV meeting with a possible Tesla Assisted Driving vote is Dec 15. France yes-intent; Germany minister Bilger sees a good chance of consensus, not a vote. No qualified-majority EU-wide FSD approval receipt. Status stays pending.",
     "url": "https://fsd-eu-tracker.de/en/"
    }
   },
@@ -12669,8 +12669,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until May 18, 2028. On Nov 18 2026 Musk said Optimus should be able to pick up a dirty plate, wash it, dry it, and put it away in 12 to 18 months. The card uses the 18-month end of that range.",
-    "url": "https://www.youtube.com/watch?v=DY8clym2-jQ&t=1550s"
+    "summary": "Pending until May 18, 2028. Fetched Dec 10 2026: Tesla’s Dec 3 meeting commissioned the Fremont Optimus line and restated a useful at-scale robot around Q4 2027; no public demo of Optimus picking up a dirty plate, washing, drying, and putting it away. Status stays pending.",
+    "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
    }
   },
   {
@@ -12731,8 +12731,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11 2026. Fetched Dec 9 2026: Tesla's Holiday Update announcement (Dec 8) lists FSD v15 / Reality View; Not a Tesla App says point-to-drive is not on this list and FSD v15 cars remain on 2026.38. No tap-a-spot-and-drive ship receipt. Status stays pending.",
-    "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+    "summary": "Pending until Dec 11 2026. Fetched Dec 10 2026: FSD v15.0.3 (2026.38.6.13) notes still describe Reality View visualization; FSDriving and Holiday Update coverage do not confirm tap-a-spot-and-drive has shipped in a point release. Status stays pending.",
+    "url": "https://fsdriving.com/fsd"
    }
   },
   {
@@ -12886,8 +12886,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 9 2026: invite-only Cybercab orders remain open with estimated December Texas delivery; no public customer handover. Owner-rescue software (#546) is still unfinished. Status stays pending.",
-    "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: Miami Cybercab rides start today as Tesla-owned fleet service. Invite-only buyer orders remain open with estimated December Texas delivery; no public customer handover. Owner-rescue software (#546) is still unfinished. Status stays pending.",
+    "url": "https://gettesla.com/articles/tesla-cybercab-miami-rides-start-today-at-11-a-m-et-tesla-says"
    }
   },
   {
@@ -12917,7 +12917,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 17 2026. Fetched Dec 9 2026: no Tesla/Elon ship receipt for owner-rescue software on a stuck private Cybercab. Invite orders remain open; no customer handover. Status stays pending.",
+    "summary": "Pending until Dec 17 2026. Fetched Dec 10 2026: no Tesla/Elon ship receipt for owner-rescue software on a stuck private Cybercab. Miami rides starting today are Tesla-owned fleet cars recovered by Tesla operators. Status stays pending.",
     "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
    }
   },

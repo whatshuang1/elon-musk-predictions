@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-09",
+ "retrieved": "2026-12-10",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 369,
  "statements": 500,
- "count": 456,
+ "count": 457,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-10",
+   "kind": "prediction",
+   "slug": "neuralink-next-gen-3x-2026",
+   "claim_id": "c204",
+   "change": "Verdict: Pending → Delivered. Neuralink’s Sep 18 2026 official video “Speaking With The Mind” shows a ~3,000-channel VOICE implant in trial participant Terry Mandable — about 3× the 1,024-electrode N1 — so the next-gen 3X device is already in a public trial user.",
+   "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#neuralink-next-gen-3x-2026"
+  },
   {
    "date": "2026-12-09",
    "kind": "prediction",
