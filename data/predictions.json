@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-10",
+ "retrieved": "2026-12-11",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 369,
@@ -777,7 +777,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1962618811141812475",
    "source_type": "tweet",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 55,
@@ -970,7 +970,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=YreDYmXTYi4",
    "source_type": "video",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 73,
@@ -991,7 +991,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=QGJysv_Qzkw&t=2443s",
    "source_type": "video",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 74,
@@ -1314,7 +1314,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.reddit.com/r/spacex/comments/590wi9/comment/d94txm0/",
    "source_type": "blog",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 90,
@@ -1539,13 +1539,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2025-10-23",
    "deadline": "2026-12-31",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-03",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 102,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 106,
@@ -1719,7 +1719,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1989003739831865805",
    "source_type": "tweet",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 113,
@@ -1887,7 +1887,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 122,
@@ -1908,7 +1908,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 123,
@@ -2034,7 +2034,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/",
    "source_type": null,
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 131,
@@ -2097,7 +2097,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 134,
@@ -2244,7 +2244,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=IgKWPdJWuBQ",
    "source_type": "video",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 143,
@@ -3147,7 +3147,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2067128845623611830",
    "source_type": "tweet",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 192,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 216,
@@ -4502,7 +4502,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2093810234141634702",
    "source_type": "tweet",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 258,
@@ -4802,7 +4802,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103151040858067289",
    "source_type": "tweet",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 272,
@@ -9539,7 +9539,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 504,
@@ -9560,7 +9560,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 505,
@@ -9581,7 +9581,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 506,
@@ -9644,7 +9644,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 509,
@@ -9665,7 +9665,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 510,
@@ -9686,7 +9686,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 511,
@@ -9707,7 +9707,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 512,
@@ -9728,7 +9728,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 513,
@@ -9749,7 +9749,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 514,
@@ -9770,7 +9770,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-21"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 515,
@@ -9899,7 +9899,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2118591788701421573",
    "source_type": "tweet",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 521,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 534,
@@ -10214,7 +10214,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 536,
@@ -10319,7 +10319,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 541,
@@ -10403,7 +10403,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 545,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-11"
   },
   {
    "id": 547,

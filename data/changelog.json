@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-10",
+ "retrieved": "2026-12-11",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 369,
  "statements": 500,
- "count": 457,
+ "count": 458,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-11",
+   "kind": "prediction",
+   "slug": "optimus-million-production",
+   "claim_id": "c52",
+   "change": "Verdict: Pending → Delivered. Tesla said at the Dec 3 2026 annual meeting that the Fremont Optimus line is installed and commissioned at 1 million robots a year, with early production already running — the million-unit production line Musk said Tesla would be building by end of 2026.",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-million-production"
+  },
   {
    "date": "2026-12-10",
    "kind": "prediction",

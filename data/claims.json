@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-10",
+ "retrieved": "2026-12-11",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -569,8 +569,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: Wikipedia Tesla Robotaxi — unsupervised service in Texas (Austin, Dallas, Fort Worth, Houston, San Antonio) and Florida (Miami, Orlando, Tampa), plus safety-supervisor Bay Area rides. Fort Worth launched Nov 2 and San Antonio Nov 9. Eight metros in two states is not a quarter to half of the United States. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+    "summary": "Fetched Dec 11 2026: AVwhere lists public Tesla Robotaxi in nine US cities — unsupervised in Texas (Austin, Dallas, Houston, Fort Worth, San Antonio) and Florida (Miami, Orlando, Tampa), safety-supervisor in the Bay Area. Cybercab rides opened in Miami Dec 10. Two unsupervised states / ~9 metros is not a quarter to half of the United States. Deadline Dec 31 2026. Status stays pending.",
+    "url": "https://avwhere.com/operators/tesla/"
    }
   },
   {
@@ -1397,8 +1397,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 21 2026: Humanoids Daily still has Tesla building production-quality Optimus at Fremont with outside-company deliveries targeted around end of 2027. Latest EV News (Nov 15) repeats that timeline. No outside-customer deliveries yet.",
-    "url": "https://www.humanoidsdaily.com/features/tesla-optimus-gen-3-figure-04-next-apollo-reveal-timeline"
+    "summary": "Pending until the end of 2027. Fetched Dec 11 2026: RobotToday Dec 7 and Yahoo Finance Dec 4 — Musk at the Dec 3 meeting targeted large-scale production and external customer deliveries around end of 2027. No outside-customer deliveries yet.",
+    "url": "https://robottoday.com/industry-briefing/tesla-s-optimus-robot-draws-attention-as-production-and-external-deliveries-remain-years-away/19875"
    }
   },
   {
@@ -1490,7 +1490,7 @@
      "date_made": "2025-10-23",
      "deadline": "2026-12-31",
      "change": "restated",
-     "status": "pending",
+     "status": "delivered",
      "quote": "We're going to be building a million units Optimus production line, hopefully with the production start towards the end of next year.",
      "source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
      "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-million-production"
@@ -1558,8 +1558,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 21 2026: Humanoids Daily still lists Tesla Optimus as an early Fremont ramp with outside deliveries toward end of 2027 and no disclosed robot revenue. Automotive still dominates Tesla. Deadline 2035. Status stays pending.",
-    "url": "https://www.humanoidsdaily.com/features/tesla-optimus-gen-3-figure-04-next-apollo-reveal-timeline"
+    "summary": "Fetched Dec 11 2026: Yahoo Finance Dec 4 — shareholders left the Dec 3 annual meeting without an Optimus V3 reveal; Musk said a useful robot at scale around Q4 2027. Automotive still dominates Tesla. Deadline 2035. Status stays pending.",
+    "url": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html"
    }
   },
   {
@@ -1887,7 +1887,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 21 2026: TeslaNorth Nov 7 — Musk restated that Neuralink will enable walking and using hands 'in the coming years,' a goal TeslaNorth notes has not been demonstrated. Wikipedia Neuralink still lists Telepathy/Blindsight BCI (computer/voice), not restored walking. Deadline 2030. Status stays pending.",
+    "summary": "Fetched Dec 11 2026: no receipt that Neuralink has restored walking or full body function. Public products remain Telepathy/Blindsight BCI. Deadline 2030. Status stays pending.",
     "url": "https://teslanorth.com/2026/11/07/musk-neuralink-walk-hands-coming-years/"
    }
   },
@@ -1918,7 +1918,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 21 2026: Drive Tesla Oct 30 — Musk said Blindsight is engineering-complete and waiting on regulatory approval. Wikipedia Neuralink still lists Telepathy and Blindsight as medical BCI products. No shipped superintelligence or extra-wavelength vision. Deadline 2035. Status stays pending.",
+    "summary": "Fetched Dec 11 2026: no shipped superhuman Neuralink abilities. Blindsight remains awaiting regulators. Deadline 2035. Status stays pending.",
     "url": "https://driveteslacanada.ca/news/elon-musk-neuralink-blindsight-ready-regulatory-approval/"
    }
   },
@@ -2407,8 +2407,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: Wikipedia SpaceX Mars colonization still lists the ~12-person first crew as the 2016 architecture; SpaceX deprioritized Mars in 2026 to focus on a lunar base, and no humans have flown to Mars. Crewed landing remains no earlier than 2029 in older plans; Musk's Jul 2026 'people on Mars in 5 to 7 years' post does not restate this card's crew-size claim. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program"
+    "summary": "Pending until 2029. Fetched Dec 11 2026: no humans have flown to Mars. SpaceX's own Mars page still says Starship cargo flights to the Martian surface start no earlier than 2028. On the Dec 7 Tim Pool Show Musk said uncrewed Starship on Mars in five or six years. The ~12-person first-crew architecture has not flown. Status stays pending.",
+    "url": "https://elonmusk.vi.ki/starship-and-mars"
    }
   },
   {
@@ -2983,8 +2983,8 @@
     }
    ],
    "resolution": {
-    "summary": "Still pending (deadline end of 2026). Encrypted chats/calls shipped; X Money publicly launched. Fetched Nov 22 2026: PANews Nov 19 — X Money international-wire beta to 27 countries. Travelers Today (page current Nov 22) still describes X Money as P2P payments plus a debit card — no in-app flight/hotel booking. Status stays pending.",
-    "url": "https://www.panews.io/articles/01a1f135-43e5-7489-a65a-1efec7504f41"
+    "summary": "Still pending (deadline end of 2026). Encrypted chats/calls shipped; X Money is live for US Premium users as P2P payments plus a Visa debit card. Fetched Dec 11 2026: Travelers Today (page current Dec 11) still describes X Money as a wallet — no in-app flight or hotel booking, no travel marketplace. That is not a WeChat-style everything app. Status stays pending.",
+    "url": "https://www.travelerstoday.com/articles/60321/20260630/x-money-goes-live-what-elon-musks-new-payments-app-does-does-not-do-travelers.htm"
    }
   },
   {
@@ -3268,8 +3268,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: The Verge Oct 22 — Tesla's Fremont Optimus line is early production for industrial work; Musk said the AI is not yet useful for open-ended tasks and outside deliveries are around end of 2027. Wikipedia Optimus has no surgical-capability claim. Deadline Jan 2029. Status stays pending.",
-    "url": "https://www.theverge.com/tech/1016492/tesla-optimus-robots-production-musk-q3-earnings"
+    "summary": "Fetched Dec 11 2026: Drive Tesla Dec 3 — Fremont Optimus line is commissioned for industrial production; Musk tells friends a useful robot is about a year away (end of 2027). Wikipedia Optimus has no surgical-capability claim. Deadline Jan 2029. Status stays pending.",
+    "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
    }
   },
   {
@@ -3559,8 +3559,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: Wikipedia Tesla Robotaxi — unsupervised in Texas and Florida only (8 metros including Fort Worth Nov 2 and San Antonio Nov 9); California Bay Area still has a safety supervisor. Announced but not launched: Phoenix, Las Vegas, Jacksonville. That is 2 unsupervised states, not a dozen. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+    "summary": "Fetched Dec 11 2026: AVwhere — unsupervised Robotaxi in Texas and Florida only (8 metros plus Bay Area supervised). Coming soon on Tesla's map: Las Vegas, Phoenix, Jacksonville. That is 2 unsupervised states, not a dozen. Deadline Dec 31 2026. Status stays pending.",
+    "url": "https://avwhere.com/operators/tesla/"
    }
   },
   {
@@ -3602,8 +3602,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: FSDriving still has FSD (Supervised) v15.0.3 on HW4 Model Y only (TeslaFi sample 36 cars / 0.3%). Tesla announced the 2026 Holiday Update Dec 8 with v15 as the headline, rolling out shortly; tracker still marks wide release as planned, not completed. Status stays pending.",
-    "url": "https://fsdriving.com/fsd"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 11 2026: NaTA 2026.38.6.13 / FSD v15.0.3 still lists the FSD v15 feature for New Y HW4 only (TeslaFi 948 cars / 7.7% on this firmware). v15.1 with Model 3 and Cybertruck is employee-only. Holiday Update announced Dec 8 as rolling out shortly; public wide release not complete. Status stays pending.",
+    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
    }
   },
   {
@@ -3757,8 +3757,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: EIA November STEO (released Nov 10) puts utility-scale solar at 8% of U.S. generation in 2026 and nearly 10% in 2027, versus natural gas close to 40%. Solar is not a plurality. Deadline Feb 27 2033. Status stays pending.",
-    "url": "https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php"
+    "summary": "Fetched Dec 11 2026: EIA September 2026 STEO press release puts solar at 8% of U.S. generation in 2026 and 9% in 2027, versus natural gas at 40%. Solar is not a plurality. Deadline Feb 27 2033. Status stays pending.",
+    "url": "https://www.eia.gov/pressroom/releases/press592.php"
    }
   },
   {
@@ -4969,7 +4969,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: Wikipedia Optimus covers Fremont production-line install and a planned Texas factory; it has no spaceflight, self-replicating probe, or solar-panel legion in orbit or on another body. Tesla's Fremont line is early terrestrial production. Undated aspiration. Status stays pending.",
+    "summary": "Fetched Dec 11 2026: Wikipedia Optimus covers Fremont production-line install and a planned Texas factory; it has no spaceflight, self-replicating probe, or solar-panel legion in orbit or on another body. Drive Tesla's Dec 3 commissioning is terrestrial industrial production. Undated aspiration. Status stays pending.",
     "url": "https://en.wikipedia.org/wiki/Optimus_(robot)"
    }
   },
@@ -5654,7 +5654,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 10 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack (latest notable update Oct 26 2026 Brazil-election filter removal). It is not the full X production codebase. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 11 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack (latest notable update Oct 26 2026 Brazil-election filter removal). Commits continue as ranking-parameter syncs, not a full X production-codebase dump. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -6730,8 +6730,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 22 2026: the claim is a 2027 outcome (deadline Dec 31 2027) and has not resolved. EMSNow still treats datacenter capacity as short through at least 2027, with grid hookups 24–72 months and transformer lead times above 160 weeks. Status stays pending.",
-    "url": "https://www.emsnow.com/global-datacenter-capacity-where-are-the-bottlenecks/"
+    "summary": "Pending until end of 2027. Fetched Dec 11 2026: Epoch AI Colossus 2 is operational at ~1,246 MW IT power; Buildings 4 (Gun Range) and 5 (Spam) are still projected for Q1 2027. The claim is about ~15 GW of 2027-produced AI compute that cannot be powered on in 2027 — that year has not happened, and current campus scale is ~1.2 GW. Status stays pending.",
+    "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
    }
   },
   {
@@ -7064,7 +7064,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of Q3 2028. Fetched Nov 21 2026: TweakTown (Nov 9, citing Nikkei) says Terafab has not built its first fab and is targeting mass production in the second half of 2028 and about 1 million wafers a month by 2032. No useful chips at volume.",
+    "summary": "Pending until the end of Q3 2028. Fetched Dec 11 2026: no receipt that Terafab has made useful chips at volume. Prior Nikkei/TweakTown coverage still has no first fab and mass production targeted H2 2028. Status stays pending.",
     "url": "https://www.tweaktown.com/news/114562/terafab-wants-to-produce-700000-memory-wafers-monthly-by-2032-matching-samsungs-entire-dram-output/index.html"
    }
   },
@@ -7188,7 +7188,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 24 2026. Fetched Dec 10 2026: docs.grok.com still lists Grok 4.7 as the flagship text/coding model (“the most capable model we’ve built”) with no grok-4.8 or Fable/GPT-6-level SpaceX model. Status stays pending.",
+    "summary": "Pending until Dec 24 2026. Fetched Dec 11 2026: docs.grok.com still lists Grok 4.7 as the flagship text/coding model (“the most capable model we’ve built”) with no grok-4.8 or Fable/GPT-6-level SpaceX model. Status stays pending.",
     "url": "https://docs.grok.com/docs/models"
    }
   },
@@ -11431,8 +11431,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 20 2026: Wikipedia Starship flight 16 — Flight 16 is NET December 2026 and not yet announced by SpaceX; Flight 15 (Nov 13) was the latest, 46 days after Flight 14. Weekly then twice-weekly cadence has not started. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
+    "summary": "Pending until the end of 2027. Fetched Dec 11 2026: Starship Desk lists 15 flown flights; latest gap Flight 14→15 was 46 days. Flight 16 is NET Dec 20 2026. Weekly H1 / twice-weekly H2 2027 cadence has not started. Status stays pending.",
+    "url": "https://starshipdesk.com/flights/"
    }
   },
   {
@@ -12082,8 +12082,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until June 30, 2027. Fetched Nov 20 2026: Tom's Hardware Nov 11 reports SpaceX/xAI is still designing custom Vera Rubin NVL72 'Kessel' racks; related coverage says GPU financing is for deliveries in H1 2027. The 440,000-unit Q2 2027 training cluster is not online. Status stays pending.",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/spacex-develops-its-own-kessel-rack-scale-system-featuring-72-nvidia-rubin-gpus-for-data-centers-in-space-report-claims-replaces-conventional-nvlink-cable-assemblies-with-a-massive-84-layer-printed-circuit-board"
+    "summary": "Pending until June 30, 2027. Fetched Dec 11 2026: NVIDIA GTC coverage (Dec 1–2) of Kyber Galaxy is an orbital Vera Rubin NVL72 rack with SpaceX for 2027, not the 440,000-unit Q2 2027 training cluster. No receipt that the 440k cluster is online. Status stays pending.",
+    "url": "https://www.nvidianewswire.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
    }
   },
   {
@@ -12113,8 +12113,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Nov 20 2026: Motley Fool Nov 9 — SpaceX Q3 revenue $14.6B (~$58B annualized); Musk at Baron Nov 6 restated $500B ARR in Dec 2027 as a best guess, not a current figure. No receipt that ARR has reached $500B–$1T. Status stays pending.",
-    "url": "https://www.fool.com/investing/2026/11/09/elon-musk-just-gave-the-top-end-of-his-spacex-revenue-forecast-about-a-2-chance-his-best-guess-sits-at-the-bottom-end/"
+    "summary": "Pending until the end of 2027. Fetched Dec 11 2026: no new SpaceX earnings print since Q3 ($14.6B quarter / ~$58B annualized). $500B–$1T ARR by end-2027 is still a forecast, not current revenue. Status stays pending.",
+    "url": "https://seekingalpha.com/news/4655126-spacex-aims-for-13gw-of-compute-by-end-of-2027-musk-says-price-per-watt-continues-to-rise"
    }
   },
   {
@@ -12144,8 +12144,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until about October 2029. Fetched Nov 20 2026: Starship Flight 15 (Nov 13) deployed another 26 Starlink V3 satellites (The Space Road / Wikipedia Flight 16). That is a small V3 add-on to today's constellation, not ~100× current bandwidth. Status stays pending.",
-    "url": "https://thespaceroad.com/articles/when-is-starship-flight-16/"
+    "summary": "Pending until Oct 20 2029. Fetched Dec 11 2026: no receipt that Starlink bandwidth is ~100× today's constellation. Starship Flight 16 is NET Dec 20; V3 Starlink deployments continue at test cadence, not 100× capacity. Status stays pending.",
+    "url": "https://starshipdesk.com/flights/"
    }
   },
   {
@@ -12219,7 +12219,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: FSD EU Tracker still 12/27 states (28.7% of EU population). TCMV meeting with a possible Tesla Assisted Driving vote is Dec 15. France yes-intent; Germany minister Bilger sees a good chance of consensus, not a vote. No qualified-majority EU-wide FSD approval receipt. Status stays pending.",
+    "summary": "Pending until Dec 31 2026. Fetched Dec 11 2026: FSD EU Tracker still 12/27 states (28.7% of EU population). TCMV meeting with a possible Tesla Assisted Driving vote is Dec 15. France yes-intent; no qualified-majority EU-wide FSD approval receipt. Status stays pending.",
     "url": "https://fsd-eu-tracker.de/en/"
    }
   },
@@ -12250,8 +12250,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2030. Fetched Nov 21 2026: Tesla produced 464,391 vehicles in Q3 2026 and delivered 1,324,681 through three quarters (Electrek Oct 2). It has never produced 5 million vehicles in a year. Status stays pending.",
-    "url": "https://electrek.co/2026/10/02/tesla-q3-2026-deliveries-486532/"
+    "summary": "Pending until ~2030. Fetched Dec 11 2026: Tesla Q3 2026 Exhibit 99.1 — produced 464,391 vehicles and delivered 486,532. Q1–Q3 2026 deliveries ~1.32 million. Tesla has never produced 5 million vehicles in a year. Status stays pending.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm"
    }
   },
   {
@@ -12731,8 +12731,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 11 2026. Fetched Dec 10 2026: FSD v15.0.3 (2026.38.6.13) notes still describe Reality View visualization; FSDriving and Holiday Update coverage do not confirm tap-a-spot-and-drive has shipped in a point release. Status stays pending.",
-    "url": "https://fsdriving.com/fsd"
+    "summary": "Pending until end of Dec 11 2026 (deadline day; ~7:40 AM CT when checked). Fetched Dec 11 2026: Not a Tesla App 2026.38.6.13 / FSD v15.0.3 notes still describe Reality View visualization and map parking options; they do not list tap-a-spot-and-drive. TeslaFi 948 cars / 7.7% on this firmware, rollout today 3. v15.1 is employee-only. Status stays pending.",
+    "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
    }
   },
   {
@@ -12886,8 +12886,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 10 2026: Miami Cybercab rides start today as Tesla-owned fleet service. Invite-only buyer orders remain open with estimated December Texas delivery; no public customer handover. Owner-rescue software (#546) is still unfinished. Status stays pending.",
-    "url": "https://gettesla.com/articles/tesla-cybercab-miami-rides-start-today-at-11-a-m-et-tesla-says"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 11 2026: InsideEVs reports Tesla-owned Cybercab robotaxi rides launched in Miami (215 Florida registrations). Invite-only buyer orders remain open with estimated December Texas delivery; no public customer handover. Status stays pending.",
+    "url": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/"
    }
   },
   {
@@ -12917,8 +12917,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 17 2026. Fetched Dec 10 2026: no Tesla/Elon ship receipt for owner-rescue software on a stuck private Cybercab. Miami rides starting today are Tesla-owned fleet cars recovered by Tesla operators. Status stays pending.",
-    "url": "https://evxl.co/2026/12/05/tesla-cybercab-first-sales-rescue-software-not-done-mkbhd-bet/"
+    "summary": "Pending until Dec 17 2026. Fetched Dec 11 2026: Moneycontrol recap of the Dec 3 shareholder meeting still describes owner-recovery software as unfinished and expected in one to two weeks. No Tesla/Elon ship receipt for owner-rescue on a stuck private Cybercab. Miami rides are Tesla-owned fleet cars. Status stays pending.",
+    "url": "https://www.moneycontrol.com/technology/two-years-ago-a-youtuber-promised-to-go-bald-if-tesla-s-cybercab-sold-for-30-000-elon-musk-now-wants-him-to-pay-up-with-sales-starting-this-month-article-14101901.html"
    }
   },
   {
