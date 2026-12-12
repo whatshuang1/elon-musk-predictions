@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-11",
+ "retrieved": "2026-12-12",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 369,
- "statements": 500,
- "count": 500,
+ "claims": 370,
+ "statements": 501,
+ "count": 501,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -414,7 +414,7 @@
    ],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2022/10/20/tesla-tsla-q3-2022-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-07"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 24,
@@ -1335,7 +1335,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1953003713666400755",
    "source_type": "tweet",
-   "last_checked": "2026-09-26"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 91,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 106,
@@ -1632,7 +1632,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1953515379688714697",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 108,
@@ -2013,7 +2013,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 129,
@@ -2034,7 +2034,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 131,
@@ -2113,12 +2113,12 @@
    "date_made": "2026-04-22",
    "deadline": "2026-12-31",
    "resolved_date": "2026-11-21",
-   "status": "partial",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 135,
@@ -2286,7 +2286,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=IiPJsI8pl8Q",
    "source_type": "video",
-   "last_checked": "2026-08-04"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 146,
@@ -3084,7 +3084,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2065705276334833951",
    "source_type": "tweet",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 189,
@@ -3105,7 +3105,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2064519180464861192",
    "source_type": "tweet",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 190,
@@ -3213,7 +3213,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2067430722399539385",
    "source_type": null,
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 196,
@@ -3423,7 +3423,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2007088281507488174",
    "source_type": "tweet",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 206,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 216,
@@ -3658,7 +3658,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2020912495381057909",
    "source_type": "tweet",
-   "last_checked": "2026-08-13"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 217,
@@ -3868,7 +3868,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2071385784154759468",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 227,
@@ -4802,7 +4802,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103151040858067289",
    "source_type": "tweet",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 272,
@@ -4823,7 +4823,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103329761690865846",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 273,
@@ -5036,7 +5036,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1531328534169493506",
    "source_type": "tweet",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 283,
@@ -5483,7 +5483,7 @@
    "goalpost_history": [],
    "primary_source": "https://transcripts.platformaeronaut.com/transcripts/TSLA-1Q25-transcript",
    "source_type": "transcript",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 305,
@@ -5945,7 +5945,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1173992505672519680",
    "source_type": "tweet",
-   "last_checked": "2026-10-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 327,
@@ -6905,13 +6905,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2015-12-21",
    "deadline": "2016-12-31",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2017-03-30",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=LgNekVW0pps&t=433s",
    "source_type": "video",
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 376,
@@ -7367,13 +7367,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2023-04-19",
    "deadline": "2023-09-30",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2023-11-30",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=3MVIWeU36ZY&t=484s",
    "source_type": "video",
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 398,
@@ -8522,13 +8522,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2017-06-06",
    "deadline": "2017-09-30",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2017-11-16",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=s9cT4jvn71A&t=2s",
    "source_type": "video",
-   "last_checked": "2026-10-12"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 453,
@@ -9857,7 +9857,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116587474021691629",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 519,
@@ -9983,7 +9983,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2120088070443655190",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 525,
@@ -10109,7 +10109,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 531,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 534,
@@ -10193,7 +10193,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124673053246312848",
    "source_type": "tweet",
-   "last_checked": "2026-11-22"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 535,
@@ -10209,12 +10209,12 @@
    "date_made": "2026-11-27",
    "deadline": "2026-12-11",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 536,
@@ -10298,7 +10298,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-10"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 540,
@@ -10319,7 +10319,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 541,
@@ -10403,7 +10403,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 545,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-11"
+   "last_checked": "2026-12-12"
   },
   {
    "id": 547,
@@ -10593,6 +10593,27 @@
    "primary_source": "https://www.youtube.com/watch?v=JtqP8AufO64&t=655s",
    "source_type": "video",
    "last_checked": "2026-12-08"
+  },
+  {
+   "id": 554,
+   "slug": "ai-agents-1000x-more-tokens-than-humans-2029",
+   "claim_id": "c554",
+   "url": "https://twoweeks.lol/predictions/ai-agents-1000x-more-tokens-than-humans-2029/",
+   "title": "AI agents use 1,000x more tokens than humans in 2–3 years (by 2029)",
+   "company": "General",
+   "topic": "AI",
+   "category": "AI",
+   "quote": "Agents will use 1000X more tokens than humans within 2 to 3 years",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-11",
+   "deadline": "2029-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2131482624455745896",
+   "source_type": "tweet",
+   "last_checked": "2026-12-11"
   }
  ]
 }

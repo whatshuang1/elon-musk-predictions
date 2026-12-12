@@ -1,13 +1,53 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-11",
+ "retrieved": "2026-12-12",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 369,
- "statements": 500,
- "count": 458,
+ "claims": 370,
+ "statements": 501,
+ "count": 466,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-12",
+   "kind": "prediction",
+   "slug": "fsd-v15-point-to-go-reality-view-december-2026",
+   "claim_id": "c535",
+   "change": "Verdict: Pending → Missed. The Dec 11 deadline passed with no Tesla point-to-drive ship: FSD v15.0.3 and the Holiday Update notes still omit tap-a-spot-and-drive.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "prediction",
+   "slug": "fsd-v15-end-of-2026",
+   "claim_id": "c134",
+   "change": "Verdict: Partial → Delivered. Tesla rolled FSD v15, the AI4 software overhaul, to customer cars on Nov 21 2026; a first-wave public launch counts as delivered.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-end-of-2026"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "prediction",
+   "slug": "spacex-reflies-landed-booster-in-2016",
+   "claim_id": "c150",
+   "change": "Verdict: Missed → Delivered late. SES-10 on March 30 2017 was the first reflight of a landed Falcon 9 booster, after the 2016 target.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#spacex-reflies-landed-booster-in-2016"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "prediction",
+   "slug": "cybertruck-delivery-event-q3-2023",
+   "claim_id": "c19",
+   "change": "Verdict: Missed → Delivered late. Tesla held the Cybertruck delivery event at Giga Texas on November 30 2023, two months after Q3.",
+   "url": "https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-delivery-event-q3-2023"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "prediction",
+   "slug": "tesla-semi-unveil-end-of-september-2017",
+   "claim_id": "c158",
+   "change": "Verdict: Missed → Delivered late. Tesla unveiled the Semi on November 16 2017, about seven weeks after the end-of-September target.",
+   "url": "https://twoweeks.lol/predictions/tesla-semi-production/#tesla-semi-unveil-end-of-september-2017"
+  },
   {
    "date": "2026-12-11",
    "kind": "prediction",
@@ -15,6 +55,30 @@
    "claim_id": "c52",
    "change": "Verdict: Pending → Delivered. Tesla said at the Dec 3 2026 annual meeting that the Fremont Optimus line is installed and commissioned at 1 million robots a year, with early production already running — the million-unit production line Musk said Tesla would be building by end of 2026.",
    "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-million-production"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "prediction",
+   "slug": "ai-agents-1000x-more-tokens-than-humans-2029",
+   "claim_id": "c554",
+   "change": "New prediction: Elon Musk said AI agents will use 1,000 times more tokens than humans within two to three years, up from about 10 times today.",
+   "url": "https://twoweeks.lol/predictions/ai-agents-1000x-more-tokens-than-humans-2029/"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "prediction",
+   "slug": "ai-beat-all-fields-by-end-2028",
+   "claim_id": "c270",
+   "change": "Elon Musk restated the 2028 timeline, replying that the probability of superintelligent AI by the end of 2028 is about 100%.",
+   "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#ai-beat-all-fields-by-end-2028"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "prediction",
+   "slug": "spacex-13-gigawatts-ai-compute-end-2027",
+   "claim_id": "c501",
+   "change": "Elon Musk restated the SpaceX 2027 compute target, saying an incremental 20 gigawatts of power generation would be an extremely lucky scenario and that at least 10 gigawatts is the high-probability case.",
+   "url": "https://twoweeks.lol/predictions/spacex-13-gigawatts-ai-compute-end-2027/"
   },
   {
    "date": "2026-12-10",
