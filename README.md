@@ -3,7 +3,7 @@
 Every dated prediction Elon Musk has made in public, with the deadline he gave, every time he moved it, and what actually happened. Maintained by [twoweeks.lol](https://twoweeks.lol) and synced from the live site every day.
 
 <!-- stats -->
-Snapshot 2026-12-12: **370 claims**, 144 deadline moves.
+Snapshot 2026-12-13: **370 claims**, 144 deadline moves.
 
 | Verdict | Claims |
 |---|---|
