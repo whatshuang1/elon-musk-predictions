@@ -20,6 +20,11 @@ Of the 237 resolved claims, 54 were delivered on time (23%).
 By company: Tesla 182, SpaceX 100, xAI 40, General 22, Neuralink 11, X 11, Boring Company 4
 <!-- /stats -->
 
+## 2026 scorecard
+
+<!-- scorecard-2026 -->
+<!-- /scorecard-2026 -->
+
 ## Timelines
 
 Every dated statement on the most-asked topics, in Musk's own words, with sources. Regenerated daily.
@@ -37,6 +42,7 @@ Every dated statement on the most-asked topics, in Musk's own words, with source
 |---|---|---|
 | `data/claims.csv`, `data/claims.json` | claim (one promise, e.g. "first Neuralink human implant") | scorecards, on-time rates |
 | `data/predictions.csv`, `data/predictions.json` | statement (one time he said it, with a deadline) | quotes, goalpost moves |
+| `data/scorecard-2026.csv` | claim with a deadline in 2026 | the 2026 year-end scorecard |
 | `data/changelog.json` | change on the board | what changed and when |
 | `data/schema.json` | field definitions | the meaning of every column |
 

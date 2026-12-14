@@ -8,7 +8,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ["predictions.json", "claims.json", "changelog.json", "schema.json", "predictions.csv", "claims.csv"]
+FILES = ["predictions.json", "claims.json", "changelog.json", "schema.json", "predictions.csv", "claims.csv", "scorecard-2026.csv"]
 
 def git(*a):
     r = subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
@@ -46,6 +46,23 @@ lines = [
 readme = ROOT / "README.md"
 txt = readme.read_text()
 txt = re.sub(r"<!-- stats -->.*?<!-- /stats -->", lambda m: "<!-- stats -->\n" + "\n".join(lines) + "\n<!-- /stats -->", txt, flags=re.S)
+sc = list(csv.DictReader(open(ROOT / "data" / "scorecard-2026.csv")))
+ss = collections.Counter(r["status"] for r in sc)
+buckets = [("On time", ss["delivered"]), ("Late", ss["delivered-late"]), ("Partly", ss["partial"]),
+           ("Missed or cancelled", ss["missed"] + ss["cancelled"]), ("Still open", ss["pending"] + ss["disputed"])]
+sc_lines = [
+    f"Musk gave {len(sc)} public deadlines that fell in 2026. As of {date.today():%Y-%m-%d}: "
+    f"{buckets[0][1]} came true on time, {buckets[1][1]} came late, {buckets[2][1]} partly, "
+    f"{buckets[3][1]} missed or were cancelled, and {buckets[4][1]} are still open.",
+    "",
+    "| 2026 deadline | Claims |", "|---|---|",
+    *[f"| {k} | {v} |" for k, v in buckets],
+    "",
+    "One row per claim: [`data/scorecard-2026.csv`](data/scorecard-2026.csv). Live chart: "
+    "[twoweeks.lol/elon-time/#2026](https://twoweeks.lol/elon-time/#2026) "
+    "(embeddable: https://twoweeks.lol/embed/scorecard-2026/).",
+]
+txt = re.sub(r"<!-- scorecard-2026 -->.*?<!-- /scorecard-2026 -->", lambda m: "<!-- scorecard-2026 -->\n" + "\n".join(sc_lines) + "\n<!-- /scorecard-2026 -->", txt, flags=re.S)
 readme.write_text(txt)
 
 if git("status", "--porcelain").strip():
