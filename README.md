@@ -3,19 +3,19 @@
 Every dated prediction Elon Musk has made in public, with the deadline he gave, every time he moved it, and what actually happened. Maintained by [twoweeks.lol](https://twoweeks.lol) and synced from the live site every day.
 
 <!-- stats -->
-Snapshot 2026-12-14: **370 claims**, 144 deadline moves.
+Snapshot 2026-12-15: **370 claims**, 145 deadline moves.
 
 | Verdict | Claims |
 |---|---|
-| delivered | 54 |
-| delivered-late | 80 |
+| delivered | 55 |
+| delivered-late | 79 |
 | partial | 16 |
 | missed | 74 |
 | cancelled | 13 |
 | disputed | 1 |
 | pending | 132 |
 
-Of the 237 resolved claims, 54 were delivered on time (23%).
+Of the 237 resolved claims, 55 were delivered on time (23%).
 
 By company: Tesla 182, SpaceX 100, xAI 40, General 22, Neuralink 11, X 11, Boring Company 4
 <!-- /stats -->
@@ -23,15 +23,15 @@ By company: Tesla 182, SpaceX 100, xAI 40, General 22, Neuralink 11, X 11, Borin
 ## 2026 scorecard
 
 <!-- scorecard-2026 -->
-Musk gave 63 public deadlines that fell in 2026. As of 2026-12-14: 13 came true on time, 6 came late, 4 partly, 11 missed or were cancelled, and 29 are still open.
+Musk gave 63 public deadlines that fell in 2026. As of 2026-12-15: 14 came true on time, 6 came late, 4 partly, 11 missed or were cancelled, and 28 are still open.
 
 | 2026 deadline | Claims |
 |---|---|
-| On time | 13 |
+| On time | 14 |
 | Late | 6 |
 | Partly | 4 |
 | Missed or cancelled | 11 |
-| Still open | 29 |
+| Still open | 28 |
 
 One row per claim: [`data/scorecard-2026.csv`](data/scorecard-2026.csv). Live chart: [twoweeks.lol/elon-time/#2026](https://twoweeks.lol/elon-time/#2026) (embeddable: https://twoweeks.lol/embed/scorecard-2026/).
 <!-- /scorecard-2026 -->

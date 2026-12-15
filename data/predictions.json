@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-12",
+ "retrieved": "2026-12-15",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 370,
- "statements": 501,
- "count": 501,
+ "statements": 502,
+ "count": 502,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 106,
@@ -1632,7 +1632,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1953515379688714697",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 108,
@@ -1929,7 +1929,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 124,
@@ -2013,7 +2013,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 129,
@@ -3213,7 +3213,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2067430722399539385",
    "source_type": null,
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 196,
@@ -3234,7 +3234,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=N5KCm_55xeQ",
    "source_type": null,
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 197,
@@ -3276,7 +3276,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=qeZqZBRA-6Q",
    "source_type": "video",
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 199,
@@ -3297,7 +3297,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2071184354756477041",
    "source_type": "tweet",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 200,
@@ -3318,7 +3318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2069535601892987275",
    "source_type": "tweet",
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 201,
@@ -3339,7 +3339,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2058796067592736866",
    "source_type": "tweet",
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 202,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 216,
@@ -3679,7 +3679,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1993538258253607260",
    "source_type": "tweet",
-   "last_checked": "2026-08-25"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 218,
@@ -3868,7 +3868,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2071385784154759468",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 227,
@@ -4802,7 +4802,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103151040858067289",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 272,
@@ -4823,7 +4823,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103329761690865846",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 273,
@@ -5525,7 +5525,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.cnbc.com/2025/05/20/cnbc-transcript-elon-musk-sits-down-with-cnbcs-david-faber-live-on-cnbc-today-.html",
    "source_type": "transcript",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 307,
@@ -5777,7 +5777,7 @@
    "goalpost_history": [],
    "primary_source": "https://transcripts.platformaeronaut.com/transcripts/TSLA-1Q26-transcript",
    "source_type": "transcript",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 319,
@@ -6323,7 +6323,7 @@
    "goalpost_history": [],
    "primary_source": "https://elonmuskarchive.org/video/fii8-riyadh-2024-musk",
    "source_type": "transcript",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 346,
@@ -6344,7 +6344,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2014435250214986003",
    "source_type": "tweet",
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 347,
@@ -6659,7 +6659,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=l6T9xIeZTds&t=3803s",
    "source_type": "video",
-   "last_checked": "2026-11-24"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 363,
@@ -6947,13 +6947,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2016-06-01",
    "deadline": "2016-12-31",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2018-02-06",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=wsixsRI-Sz4&t=859s",
    "source_type": "video",
-   "last_checked": "2026-10-31"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 378,
@@ -8333,13 +8333,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2017-03-31",
    "deadline": "2017-09-30",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2018-02-06",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=fRMnRR7PRvU&t=1069s",
    "source_type": "video",
-   "last_checked": "2026-10-31"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 444,
@@ -9857,7 +9857,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2116587474021691629",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 519,
@@ -9920,7 +9920,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2118737725964837353",
    "source_type": "tweet",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 522,
@@ -9941,7 +9941,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2118811926163841429",
    "source_type": "tweet",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 523,
@@ -9983,7 +9983,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2120088070443655190",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 525,
@@ -10088,7 +10088,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122449119570534680",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 530,
@@ -10109,7 +10109,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 531,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 534,
@@ -10214,7 +10214,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2126513022080631259",
    "source_type": "tweet",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 536,
@@ -10298,7 +10298,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-14"
   },
   {
    "id": 540,
@@ -10313,13 +10313,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-03",
    "deadline": "2026-12-31",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-15",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 541,
@@ -10403,7 +10403,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 545,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-12"
+   "last_checked": "2026-12-15"
   },
   {
    "id": 547,
@@ -10614,6 +10614,27 @@
    "primary_source": "https://x.com/elonmusk/status/2131482624455745896",
    "source_type": "tweet",
    "last_checked": "2026-12-11"
+  },
+  {
+   "id": 555,
+   "slug": "starship-flight-16-catch-booster-and-ship",
+   "claim_id": "c224",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-16-catch-booster-and-ship",
+   "title": "Starship Flight 16 aims to catch both the booster and the ship",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Starship",
+   "quote": "Next flight will aim to catch both booster & ship",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-14",
+   "deadline": "2027-01-04",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2132602904376680898",
+   "source_type": "tweet",
+   "last_checked": "2026-12-15"
   }
  ]
 }

@@ -1,13 +1,45 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-12",
+ "retrieved": "2026-12-15",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 370,
- "statements": 501,
- "count": 466,
+ "statements": 502,
+ "count": 470,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-15",
+   "kind": "prediction",
+   "slug": "fsd-eu-wide-approval-december-2026",
+   "claim_id": "c513",
+   "change": "Verdict: Pending → Delivered. EU member states voted on December 15, 2026 to approve Tesla Assisted Driving across the bloc.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-december-2026"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "prediction",
+   "slug": "falcon-heavy-by-end-of-2016",
+   "claim_id": "c67",
+   "change": "Verdict: Missed → Delivered late. Falcon Heavy first flew on February 6, 2018, after the end-2016 target. An event claim that later happens is delivered-late, not permanently missed.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#falcon-heavy-by-end-of-2016"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "prediction",
+   "slug": "falcon-heavy-late-summer-2017",
+   "claim_id": "c67",
+   "change": "Verdict: Missed → Delivered late. Falcon Heavy first flew on February 6, 2018, about four months after summer 2017 ended.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#falcon-heavy-late-summer-2017"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "prediction",
+   "slug": "starship-flight-16-catch-booster-and-ship",
+   "claim_id": "c224",
+   "change": "New statement: Elon said the next Starship flight will aim to catch both the booster and the ship, moving the dual-catch attempt from Flight 15 (partial) to Flight 16.",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-16-catch-booster-and-ship"
+  },
   {
    "date": "2026-12-12",
    "kind": "prediction",
