@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-15",
+ "retrieved": "2026-12-16",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -976,7 +976,7 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 26 2026: Tesla produced 464,391 vehicles in Q3 2026 and delivered 1,324,681 through three quarters (Electrek Oct 2). It has never sold 20 million vehicles in a year. The Oct 21 Q3 call's ~5 million a year by ~2030 is a separate target already boarded as #514; Musk did not withdraw the 2020 20 million promise in his own words. Deadline Dec 31 2030. Status stays pending.",
+    "summary": "Pending until Dec 31 2030. Fetched Dec 16 2026: Electrek's Oct 2 Q3 report still has Tesla producing 464,391 vehicles and delivering 486,532 in Q3 2026 (1,324,681 through three quarters). It has never sold 20 million vehicles in a year. Status stays pending.",
     "url": "https://electrek.co/2026/10/02/tesla-q3-2026-deliveries-486532/"
    }
   },
@@ -2907,8 +2907,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 25 2026: x.ai/news has no xAI game-studio title (latest: Grok Bot 1.0 Nov 11, Grok Bot for accounting Nov 16, Grok 4.7 Sep 21). Grok Build can make user games; that is not an xAI studio release of a great AI-generated game. Deadline Dec 31 2026. Status stays pending.",
-    "url": "https://x.ai/news"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 16 2026: spacexsi.com/news (xAI/SpaceXSI news) has no xAI game-studio title; latest product post is Introducing Grok 4.7 on Sep 21. Grok Build can make user games; that is not an xAI studio release of a great AI-generated game. Status stays pending.",
+    "url": "https://spacexsi.com/news"
    }
   },
   {
@@ -3528,8 +3528,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 25 2026: Terafab still makes no chips. On Tesla's Oct 21 Q3 call Musk targeted a first test chip around May or June 2027 and useful chips at volume around Q3 2028. Samsung Taylor is in AI5 trial/yield work, not Tesla's own fab. #132's deadline is keyed to 2027. Status stays pending.",
-    "url": "https://evwire.com/p/tesla-terafab-first-test-chip-2027-volume-production-2028"
+    "summary": "Pending until Dec 31 2027. Fetched Dec 16 2026: TIKR, citing Tesla's Dec 3 X post, still has the Giga Texas research fab commissioning machinery in H1 2027, a first test chip around June 2027, and volume production targeting late 2028. Terafab makes no chips today. Status stays pending.",
+    "url": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028"
    }
   },
   {
@@ -3602,8 +3602,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 15 2026: Not a Tesla App still has FSD v15.1.1 reaching Model 3/Y and Cybertruck with Musk saying it needs more polish before wide release. Fleet share remains a thin early-access wave, not wide. Status stays pending.",
-    "url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release"
+    "summary": "Pending until Dec 31 2026. Fetched Dec 16 2026: EVXL reports FSD (Supervised) v15.1.2 (2026.44.25.7) on seven Teslascope AI4 cars as of Dec 15, with TeslaFi putting that build at 0% of tracked cars and v15.1.1 at 0.2%. The Holiday Update's base 2026.44.25 is going wide without V15. Status stays pending.",
+    "url": "https://evxl.co/2026/12/15/tesla-fsd-v15-1-2-holiday-update-ai4-hw3-wide-release/"
    }
   },
   {
@@ -5654,7 +5654,7 @@
     }
    ],
    "resolution": {
-    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 15 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack. Status stays partial.",
+    "summary": "Partial — algorithm only (Jan 20 2026). Fetched Dec 16 2026: GitHub xai-org/x-algorithm README is still the X For You Feed ranking stack. Status stays partial.",
     "url": "https://github.com/xai-org/x-algorithm"
    }
   },
@@ -5950,7 +5950,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending. Fetched Dec 15 2026: SpaceX is targeting Flight 16 as early as Sunday, December 20, with additional opportunities December 21–22 and then January 4. Dual catch has not happened yet.",
+    "summary": "Pending. Fetched Dec 16 2026: Ars Technica (Dec 14) and Wikipedia list Flight 16 as unflown, targeting as early as Sunday Dec 20 (window 3 pm CT) with backups Dec 21–22 then Jan 4. Dual catch of booster and ship has not happened. Status stays pending.",
     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
    }
   },
@@ -6291,8 +6291,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Dec 4 2026: Starship has flown 15 times through Flight 15 (Nov 14 2026). TeslaNorth (Dec 3) lists a tentative Dec 16 target for Flight 16. Cadence is still weeks between flights, not once a day. Deadline Aug 4 2027. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches"
+    "summary": "Pending until Aug 4 2027. Fetched Dec 16 2026: Wikipedia lists Starship Flight 16 as unflown, NET Dec 20 with Ship 43 / booster B23. Cadence is still weeks between flights (Flight 15 Nov 13–14), not once a day. The Q3 weekly/twice-weekly 2027 cadence is already on #508. Status stays pending.",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
    }
   },
   {
@@ -6396,8 +6396,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until December 2026. Restatement of #246 — same $100B-plus ARR in December target. Fetched Nov 25 2026: no new SpaceX filing or Musk restatement that December annualized revenue has crossed $100 billion. Status stays pending.",
-    "url": "https://elonmuskarchive.org/video/baron-investment-conference-2026-11-06"
+    "summary": "Pending until December 2026. Fetched Dec 16 2026: Motley Fool (Dec 15) still cites SpaceX's first-nine-months 2026 revenue of $27.08 billion and treats $100 billion as a projected 2026 figure, not a reported December annualized run-rate. No new SpaceX filing shows December ARR above $100 billion. Status stays pending.",
+    "url": "https://www.fool.com/investing/2026/12/15/spacex-is-ending-2026-just-above-its-usd135-ipo-price-here-s-the-price-where-i-d-buy-for-2027/"
    }
   },
   {
@@ -6440,8 +6440,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 25 2026: Ship 42 was caught on Flight 15 (Nov 14) but no Starship upper stage has been reflown. Starship Desk lists Flight 16 NET Dec 10 2026 with Ship 43, not a reflight of S42. Deadline Mar 31 2027. Status stays pending.",
-    "url": "https://starshipdesk.com/flights/"
+    "summary": "Pending until Mar 31 2027. Fetched Dec 16 2026: Wikipedia lists Flight 16 as unflown, NET Dec 20 with Ship 43 and booster B23. Ship 42 was caught on Flight 15 (Nov 14) and has not been reflown. Status stays pending.",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_16"
    }
   },
   {
@@ -7106,8 +7106,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 25 2026: Apollo's Torsten Slok (Nov 19) says AI investment added about 1.3 percentage points to real GDP growth over the last three quarters, or about 65% of roughly 2% cumulative growth — not a doubling of US GDP growth to ~4%. Q3 2026 GDP grew 3.4% annualized; the 2027 ~4% window is still open. Status stays pending.",
-    "url": "https://www.apollo.com/insights-news/insights/daily-spark/ai-spending-powers-65-percent-of-gdp-growth"
+    "summary": "Pending until Dec 31 2027. Fetched Dec 16 2026: The Conference Board's Dec 15 US forecast is 2.5% GDP growth in 2026 and 2.4% in 2027, supported in part by AI-related investment — not a doubling of US GDP growth to about 4%. Status stays pending.",
+    "url": "https://www.conference-board.org/us-forecast"
    }
   },
   {
@@ -7199,7 +7199,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 24 2026. Fetched Dec 15 2026: docs.grok.com still lists Grok 4.7 as the flagship text/coding model (“the most capable model we’ve built”) with no grok-4.8, Fable, or GPT-6-level SpaceX model. Status stays pending.",
+    "summary": "Pending until Dec 24 2026. Fetched Dec 16 2026: docs.grok.com still lists Grok 4.7 as the flagship text/coding model (“the most capable model we’ve built”) with no grok-4.8, Fable, or GPT-6-level SpaceX model. TeslaNorth Dec 15 reports Musk saying an unreleased 1.7T Grok is the best so far and is not out. Status stays pending.",
     "url": "https://docs.grok.com/docs/models"
    }
   },
@@ -10150,8 +10150,8 @@
     }
    ],
    "resolution": {
-    "summary": "Fetched Nov 25 2026: Tesla Robotaxi unsupervised commercial service remains a handful of US metros plus safety-driver rides elsewhere. Fleet miles are a rounding error of US vehicle-miles, not 50% of all miles driven. Deadline 2030. Status stays pending.",
-    "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+    "summary": "Pending until Mar 17 2030. Fetched Dec 16 2026: driverless.news records Cybercab public rides in Austin, Dallas and Miami (Miami from Dec 10), plus Model Y robotaxis in a handful of other US metros. That is not 50% of all miles driven. Status stays pending.",
+    "url": "https://www.driverless.news/article/tesla-cybercab-buyers-apps-delivery-notice"
    }
   },
   {
@@ -12295,8 +12295,8 @@
     }
    ],
    "resolution": {
-    "summary": "Goalpost moved. At the TomorrowX Summit on Nov 18 2026 Musk restated the authentic/unscripted Optimus demo as still upcoming and 'might be in a month or two' (YouTube DY8clym2-jQ ~21:59). L10 two-month end from Nov 18 is Jan 18 2027. Fetched Nov 25 2026: no Tesla video of Optimus doing unscripted tasks has been released. Status stays pending.",
-    "url": "https://pjfp.com/elon-musk-tomorrowx-summit-starship-catch-starmind-compute/"
+    "summary": "Pending until Jan 18 2027. Fetched Dec 16 2026: Electrek's Oct 22 Q3-call report still has Musk promising an unscripted Optimus video in a month or two. No Tesla/Elon release of that authentic/unscripted demo has been published. Status stays pending.",
+    "url": "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/"
    }
   },
   {
@@ -12897,7 +12897,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 15 2026: invited buyers still see Cybercab in the Tesla app with a prepare-for-delivery notice and at least one purchase agreement dated Dec 15; no public customer handover receipt. Status stays pending.",
+    "summary": "Pending until Dec 31 2026. Fetched Dec 16 2026: driverless.news reports invited buyers seeing Cybercab in the Tesla app with a prepare-for-delivery notice and at least one purchase agreement dated Dec 15; Tesla has not identified a handover day and no public customer delivery receipt exists. Status stays pending.",
     "url": "https://www.driverless.news/article/tesla-cybercab-buyers-apps-delivery-notice"
    }
   },
@@ -12928,7 +12928,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 17 2026. Fetched Dec 15 2026: Cybercab buyer apps show prepare-for-delivery notices, but there is still no Tesla/Elon ship receipt that owner-rescue software for a stuck private Cybercab has landed. Status stays pending.",
+    "summary": "Pending until Dec 17 2026. Fetched Dec 16 2026: driverless.news still has Cybercab buyer apps showing prepare-for-delivery notices, and records Musk saying the owner-rescue software was not finished. There is no Tesla/Elon ship receipt that that software has landed. Status stays pending.",
     "url": "https://www.driverless.news/article/tesla-cybercab-buyers-apps-delivery-notice"
    }
   },
@@ -13086,8 +13086,70 @@
     "summary": "Pending until Dec 31, 2029. On Dec 11 2026 OpenRouter weekly tokens were 203 trillion for agents vs 24 trillion for humans, about 8.5 to 1 (a16z). The prediction needs about 1,000 to 1.",
     "url": "https://x.com/a16z/status/2131457241001902146"
    }
+  },
+  {
+   "claim_id": "c556",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/",
+   "title": "Hoping to start distributing SpaceX shares to kids this week",
+   "company": "SpaceX",
+   "topic": "Business & Money",
+   "status": "pending",
+   "first_said": "2026-12-15",
+   "first_deadline": "2026-12-20",
+   "current_deadline": "2026-12-20",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 556,
+     "date_made": "2026-12-15",
+     "deadline": "2026-12-20",
+     "change": "first",
+     "status": "pending",
+     "quote": "Hoping to start distributing @SpaceX shares to kids in America this week.",
+     "source": "https://x.com/elonmusk/status/2132973758302548014",
+     "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until December 20, 2026. Fetched Dec 16 2026: CBS News reports the Treasury deposited Gwynne and Robert Shotwell's personal SpaceX shares into about 2 million Trump Accounts on Dec 14. CBS also says SpaceX has not confirmed whether the company's pledged share to every active Trump Account has been deposited. Status stays pending.",
+    "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/"
+   }
+  },
+  {
+   "claim_id": "c557",
+   "url": "https://twoweeks.lol/predictions/china-solar-exceeds-coal-3-4-years/",
+   "title": "China's solar electricity exceeds coal in 3 or 4 years (by 2030)",
+   "company": "Tesla",
+   "topic": "Cars & Energy",
+   "status": "pending",
+   "first_said": "2026-12-15",
+   "first_deadline": "2030-12-15",
+   "current_deadline": "2030-12-15",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 557,
+     "date_made": "2026-12-15",
+     "deadline": "2030-12-15",
+     "change": "first",
+     "status": "pending",
+     "quote": "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years",
+     "source": "https://x.com/elonmusk/status/2132945397379375451",
+     "url": "https://twoweeks.lol/predictions/china-solar-exceeds-coal-3-4-years/"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until December 15, 2030. Fetched Dec 15 2026: Ember 2025 still has China coal at 5,756 TWh (54.8%) versus solar at 1,173 TWh (11.2%). Solar has not exceeded coal.",
+    "url": "https://worldpowermonitor.com/countries/china/"
+   }
   }
  ],
- "statements": 502,
- "count": 370
+ "statements": 504,
+ "count": 372
 }

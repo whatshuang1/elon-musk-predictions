@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-15",
+ "retrieved": "2026-12-16",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 370,
- "statements": 502,
- "count": 502,
+ "claims": 372,
+ "statements": 504,
+ "count": 504,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -510,7 +510,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1310486616075579393",
    "source_type": "tweet",
-   "last_checked": "2026-11-26"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 34,
@@ -714,7 +714,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2024/07/24/tesla-tsla-q2-2024-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-11-26"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 51,
@@ -1587,7 +1587,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-15"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 106,
@@ -1674,7 +1674,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1975064769729327545",
    "source_type": "tweet",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 110,
@@ -2076,7 +2076,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2035506574182199757",
    "source_type": "tweet",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 133,
@@ -3637,7 +3637,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-15"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 216,
@@ -4208,7 +4208,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.investing.com/news/transcripts/earnings-call-transcript-spacex-beats-revenue-estimates-in-q2-2026-shares-swing-93CH-4836052",
    "source_type": "transcript",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 243,
@@ -4292,7 +4292,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2090305535937851863",
    "source_type": "tweet",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 248,
@@ -4523,7 +4523,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=VFUp66FB4xw",
    "source_type": "video",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 259,
@@ -4739,7 +4739,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2101011740574052697",
    "source_type": "tweet",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 269,
@@ -4802,7 +4802,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103151040858067289",
    "source_type": "tweet",
-   "last_checked": "2026-12-15"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 272,
@@ -7499,7 +7499,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=_rQBZ3vKRA0&t=904s",
    "source_type": "video",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 404,
@@ -7520,7 +7520,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=aMcmuKTfr54&t=1352s",
    "source_type": "video",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 405,
@@ -9794,7 +9794,7 @@
    ],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 516,
@@ -10025,7 +10025,7 @@
    "goalpost_history": [],
    "primary_source": "https://elonmuskarchive.org/video/baron-investment-conference-2026-11-06",
    "source_type": "transcript",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 527,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-15"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 534,
@@ -10403,7 +10403,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-15"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 545,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-15"
+   "last_checked": "2026-12-16"
   },
   {
    "id": 547,
@@ -10633,6 +10633,48 @@
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132602904376680898",
+   "source_type": "tweet",
+   "last_checked": "2026-12-16"
+  },
+  {
+   "id": 556,
+   "slug": "spacex-shares-to-kids-this-week",
+   "claim_id": "c556",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/",
+   "title": "Hoping to start distributing SpaceX shares to kids this week",
+   "company": "SpaceX",
+   "topic": "Business & Money",
+   "category": "Finance",
+   "quote": "Hoping to start distributing @SpaceX shares to kids in America this week.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-15",
+   "deadline": "2026-12-20",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2132973758302548014",
+   "source_type": "tweet",
+   "last_checked": "2026-12-16"
+  },
+  {
+   "id": 557,
+   "slug": "china-solar-exceeds-coal-3-4-years",
+   "claim_id": "c557",
+   "url": "https://twoweeks.lol/predictions/china-solar-exceeds-coal-3-4-years/",
+   "title": "China's solar electricity exceeds coal in 3 or 4 years (by 2030)",
+   "company": "Tesla",
+   "topic": "Cars & Energy",
+   "category": "Energy",
+   "quote": "The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-15",
+   "deadline": "2030-12-15",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2132945397379375451",
    "source_type": "tweet",
    "last_checked": "2026-12-15"
   }

@@ -1,13 +1,29 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-15",
+ "retrieved": "2026-12-16",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 370,
- "statements": 502,
- "count": 470,
+ "claims": 372,
+ "statements": 504,
+ "count": 472,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-15",
+   "kind": "prediction",
+   "slug": "china-solar-exceeds-coal-3-4-years",
+   "claim_id": "c557",
+   "change": "Elon Musk said China's solar electricity production will exceed coal in three or four years.",
+   "url": "https://twoweeks.lol/predictions/china-solar-exceeds-coal-3-4-years/"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "prediction",
+   "slug": "spacex-shares-to-kids-this-week",
+   "claim_id": "c556",
+   "change": "Elon Musk said he is hoping to start distributing SpaceX shares to kids in America this week.",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/"
+  },
   {
    "date": "2026-12-15",
    "kind": "prediction",
