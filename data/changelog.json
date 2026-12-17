@@ -1,13 +1,21 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-17",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 372,
- "statements": 504,
- "count": 472,
+ "claims": 373,
+ "statements": 505,
+ "count": 473,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-17",
+   "kind": "prediction",
+   "slug": "spacex-shares-to-kids-tuesday",
+   "claim_id": "c556",
+   "change": "Goalpost moved: Elon Musk said the Treasury will most likely distribute the SpaceX shares to kids on Tuesday.",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/#spacex-shares-to-kids-tuesday"
+  },
   {
    "date": "2026-12-15",
    "kind": "prediction",
@@ -244,7 +252,7 @@
    "date": "2026-12-03",
    "kind": "prediction",
    "slug": "tesla-fsd-china-approval-december-2026",
-   "claim_id": "c124",
+   "claim_id": "c539",
    "change": "New prediction: At Tesla's 2026 shareholder meeting on Dec 3 2026, Musk said Tesla will probably get FSD approved in China this month. (https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s)",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
   },

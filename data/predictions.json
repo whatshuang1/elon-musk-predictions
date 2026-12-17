@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-17",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 372,
- "statements": 504,
- "count": 504,
+ "claims": 373,
+ "statements": 505,
+ "count": 505,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -10282,7 +10282,7 @@
   {
    "id": 539,
    "slug": "tesla-fsd-china-approval-december-2026",
-   "claim_id": "c124",
+   "claim_id": "c539",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026",
    "title": "Tesla FSD approved in China this month (Dec 2026)",
    "company": "Tesla",
@@ -10677,6 +10677,27 @@
    "primary_source": "https://x.com/elonmusk/status/2132945397379375451",
    "source_type": "tweet",
    "last_checked": "2026-12-15"
+  },
+  {
+   "id": 558,
+   "slug": "spacex-shares-to-kids-tuesday",
+   "claim_id": "c556",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/#spacex-shares-to-kids-tuesday",
+   "title": "Treasury most likely distributes SpaceX shares to kids on Tuesday",
+   "company": "SpaceX",
+   "topic": "Business & Money",
+   "category": "Finance",
+   "quote": "Looks like @USTreasury will most likely distribute the shares on Tuesday",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-17",
+   "deadline": "2026-12-22",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2133420759271997677",
+   "source_type": "tweet",
+   "last_checked": "2026-12-17"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-16",
+ "retrieved": "2026-12-17",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -3333,18 +3333,17 @@
    "title": "FSD Beta in Europe this summer (2022)",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "pending",
+   "status": "delivered-late",
    "first_said": "2022-03-29",
    "first_deadline": "2022-09-22",
-   "current_deadline": "2026-12-31",
-   "resolved_date": null,
-   "times_moved": 2,
+   "current_deadline": "2022-09-22",
+   "resolved_date": "2026-04-10",
+   "times_moved": 1,
    "goalpost_history": [
     "Sep 2022",
-    "Feb 2026",
-    "2026"
+    "Feb 2026"
    ],
-   "statements": 3,
+   "statements": 2,
    "timeline": [
     {
      "statement_id": 329,
@@ -3365,21 +3364,11 @@
      "quote": "We hope to get Supervised Full Self-Driving approval in Europe, hopefully next month, and then maybe a similar timing, timing for China.",
      "source": "https://www.youtube.com/watch?v=IgifEgm1-e0",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-europe-china-approval-february-2026"
-    },
-    {
-     "statement_id": 539,
-     "date_made": "2026-12-03",
-     "deadline": "2026-12-31",
-     "change": "goalpost_moved",
-     "status": "pending",
-     "quote": "Fingers crossed ... and approval in China this month, if, hopefully.",
-     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
-     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 31 2026. Fetched Dec 14 2026: Tesla China rolled Tesla Assisted Driving (FSD v14-based, driver-supervised L2) after a Dec 4 partial approval. That is not unsupervised China FSD. No later full-FSD China approval receipt. Status stays pending.",
-    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+    "summary": "Musk said FSD Beta would be available in Europe for left-hand-drive cars in summer 2022. No customer beta launched that year. The promised software later shipped: the Dutch RDW granted type approval for FSD Supervised (Tesla Assisted Driving, the European name for FSD Beta/Supervised) on April 10 2026, and Tesla Europe said it would begin rolling out in the Netherlands shortly. Fetched Dec 2 2026: RDW's April 10 notice remains in force; FSD Europe Tracker lists 12 EU countries; Tesla is rolling Assisted Driving v14.3 to Dutch owners. Status: delivered-late (L7).",
+    "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
    }
   },
   {
@@ -12840,6 +12829,37 @@
    }
   },
   {
+   "claim_id": "c539",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026",
+   "title": "Tesla FSD approved in China this month (Dec 2026)",
+   "company": "Tesla",
+   "topic": "Self-Driving",
+   "status": "pending",
+   "first_said": "2026-12-03",
+   "first_deadline": "2026-12-31",
+   "current_deadline": "2026-12-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 539,
+     "date_made": "2026-12-03",
+     "deadline": "2026-12-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "Fingers crossed ... and approval in China this month, if, hopefully.",
+     "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
+     "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until Dec 31 2026. Fetched Dec 14 2026: Tesla China rolled Tesla Assisted Driving (FSD v14-based, driver-supervised L2) after a Dec 4 partial approval. That is not unsupervised China FSD. No later full-FSD China approval receipt. Status stays pending.",
+    "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+   }
+  },
+  {
    "claim_id": "c541",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027",
    "title": "Unsupervised FSD works everywhere on Earth next year (2027)",
@@ -13096,11 +13116,13 @@
    "status": "pending",
    "first_said": "2026-12-15",
    "first_deadline": "2026-12-20",
-   "current_deadline": "2026-12-20",
+   "current_deadline": "2026-12-22",
    "resolved_date": null,
    "times_moved": 0,
-   "goalpost_history": [],
-   "statements": 1,
+   "goalpost_history": [
+    "Dec 2026"
+   ],
+   "statements": 2,
    "timeline": [
     {
      "statement_id": 556,
@@ -13111,10 +13133,20 @@
      "quote": "Hoping to start distributing @SpaceX shares to kids in America this week.",
      "source": "https://x.com/elonmusk/status/2132973758302548014",
      "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/"
+    },
+    {
+     "statement_id": 558,
+     "date_made": "2026-12-17",
+     "deadline": "2026-12-22",
+     "change": "goalpost_moved",
+     "status": "pending",
+     "quote": "Looks like @USTreasury will most likely distribute the shares on Tuesday",
+     "source": "https://x.com/elonmusk/status/2133420759271997677",
+     "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/#spacex-shares-to-kids-tuesday"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 20, 2026. Fetched Dec 16 2026: CBS News reports the Treasury deposited Gwynne and Robert Shotwell's personal SpaceX shares into about 2 million Trump Accounts on Dec 14. CBS also says SpaceX has not confirmed whether the company's pledged share to every active Trump Account has been deposited. Status stays pending.",
+    "summary": "Pending until December 22, 2026. Quote-tweet of the Dec 15 'this week' start. Company-share deposits into kids' Trump Accounts have not been confirmed.",
     "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/"
    }
   },
@@ -13150,6 +13182,6 @@
    }
   }
  ],
- "statements": 504,
- "count": 372
+ "statements": 505,
+ "count": 373
 }
