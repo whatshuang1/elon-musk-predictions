@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-17",
+ "retrieved": "2026-12-18",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 373,
- "statements": 505,
- "count": 505,
+ "claims": 374,
+ "statements": 507,
+ "count": 507,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -302,7 +302,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 18,
@@ -7583,7 +7583,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=rz7B8fgY06c&t=488s",
    "source_type": "video",
-   "last_checked": "2026-11-26"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 408,
@@ -10088,7 +10088,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122449119570534680",
    "source_type": "tweet",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 530,
@@ -10109,7 +10109,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 531,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 534,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 547,
@@ -10634,7 +10634,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132602904376680898",
    "source_type": "tweet",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 556,
@@ -10655,7 +10655,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132973758302548014",
    "source_type": "tweet",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-18"
   },
   {
    "id": 557,
@@ -10696,6 +10696,48 @@
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133420759271997677",
+   "source_type": "tweet",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "id": 559,
+   "slug": "grok-4-8-release-next-week",
+   "claim_id": "c530",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-release-next-week",
+   "title": "Grok 4.8 releases next week (by Dec 27, 2026)",
+   "company": "xAI",
+   "topic": "AI",
+   "category": "Grok",
+   "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-17",
+   "deadline": "2026-12-27",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
+   "source_type": "tweet",
+   "last_checked": "2026-12-18"
+  },
+  {
+   "id": 560,
+   "slug": "grok-4-9-release-3-4-weeks",
+   "claim_id": "c560",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-9-release-3-4-weeks",
+   "title": "Grok 4.9 releases in about 3 or 4 weeks (by Jan 14, 2027)",
+   "company": "xAI",
+   "topic": "AI",
+   "category": "Grok",
+   "quote": "Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9.",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-17",
+   "deadline": "2027-01-14",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
    "last_checked": "2026-12-17"
   }

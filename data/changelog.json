@@ -1,13 +1,29 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-17",
+ "retrieved": "2026-12-18",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 373,
- "statements": 505,
- "count": 473,
+ "claims": 374,
+ "statements": 507,
+ "count": 475,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-17",
+   "kind": "prediction",
+   "slug": "grok-4-8-release-next-week",
+   "claim_id": "c530",
+   "change": "Goalpost moved: Elon Musk said Grok 4.8 releases next week.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-release-next-week"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "prediction",
+   "slug": "grok-4-9-release-3-4-weeks",
+   "claim_id": "c560",
+   "change": "Elon Musk said Grok 4.9 releases in about 3 or 4 weeks, after Grok 1.8T finishes training next week.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-9-release-3-4-weeks"
+  },
   {
    "date": "2026-12-17",
    "kind": "prediction",

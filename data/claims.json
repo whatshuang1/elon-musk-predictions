@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-17",
+ "retrieved": "2026-12-18",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -12586,14 +12586,16 @@
    "title": "Grok 4.8 general release in a week or two (by Dec 1, 2026)",
    "company": "xAI",
    "topic": "AI",
-   "status": "missed",
+   "status": "pending",
    "first_said": "2026-11-17",
    "first_deadline": "2026-12-01",
-   "current_deadline": "2026-12-01",
+   "current_deadline": "2026-12-27",
    "resolved_date": null,
    "times_moved": 0,
-   "goalpost_history": [],
-   "statements": 1,
+   "goalpost_history": [
+    "Dec 2026"
+   ],
+   "statements": 2,
    "timeline": [
     {
      "statement_id": 530,
@@ -12604,10 +12606,20 @@
      "quote": "We did do a soft rollout to some Bot users, but still have another week or two of polish before general release",
      "source": "https://x.com/elonmusk/status/2122758986483269956",
      "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two"
+    },
+    {
+     "statement_id": 559,
+     "date_made": "2026-12-17",
+     "deadline": "2026-12-27",
+     "change": "goalpost_moved",
+     "status": "pending",
+     "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8.",
+     "source": "https://x.com/elonmusk/status/2133743338071212488",
+     "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-release-next-week"
     }
    ],
    "resolution": {
-    "summary": "Still missed. Fetched Dec 14 2026: docs.grok.com still lists Grok 4.7 as the flagship. Unofficial 4.8 teasers are not an xAI launch. Status stays missed.",
+    "summary": "Pending until December 27, 2026. Goalpost on #530; Grok 4.8 is not yet generally available.",
     "url": "https://docs.grok.com/docs/models"
    }
   },
@@ -13180,8 +13192,39 @@
     "summary": "Pending until December 15, 2030. Fetched Dec 15 2026: Ember 2025 still has China coal at 5,756 TWh (54.8%) versus solar at 1,173 TWh (11.2%). Solar has not exceeded coal.",
     "url": "https://worldpowermonitor.com/countries/china/"
    }
+  },
+  {
+   "claim_id": "c560",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-9-release-3-4-weeks",
+   "title": "Grok 4.9 releases in about 3 or 4 weeks (by Jan 14, 2027)",
+   "company": "xAI",
+   "topic": "AI",
+   "status": "pending",
+   "first_said": "2026-12-17",
+   "first_deadline": "2027-01-14",
+   "current_deadline": "2027-01-14",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 560,
+     "date_made": "2026-12-17",
+     "deadline": "2027-01-14",
+     "change": "first",
+     "status": "pending",
+     "quote": "Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9.",
+     "source": "https://x.com/elonmusk/status/2133743338071212488",
+     "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-9-release-3-4-weeks"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until January 14, 2027. Grok 4.9 training not yet confirmed finished.",
+    "url": "https://docs.grok.com/docs/models"
+   }
   }
  ],
- "statements": 505,
- "count": 373
+ "statements": 507,
+ "count": 374
 }
