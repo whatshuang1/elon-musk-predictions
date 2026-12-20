@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-19",
+ "retrieved": "2026-12-20",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 374,
@@ -302,7 +302,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 18,
@@ -1761,7 +1761,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1984296007581262103",
    "source_type": "tweet",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 115,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-19"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 534,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-19"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 547,
@@ -10634,7 +10634,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132602904376680898",
    "source_type": "tweet",
-   "last_checked": "2026-12-19"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 556,
@@ -10655,7 +10655,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132973758302548014",
    "source_type": "tweet",
-   "last_checked": "2026-12-19"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 557,
@@ -10697,7 +10697,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133420759271997677",
    "source_type": "tweet",
-   "last_checked": "2026-12-19"
+   "last_checked": "2026-12-20"
   },
   {
    "id": 559,
