@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-22",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -5939,8 +5939,8 @@
     }
    ],
    "resolution": {
-    "summary": "Pending. Fetched Dec 16 2026: Ars Technica (Dec 14) and Wikipedia list Flight 16 as unflown, targeting as early as Sunday Dec 20 (window 3 pm CT) with backups Dec 21–22 then Jan 4. Dual catch of booster and ship has not happened. Status stays pending.",
-    "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+    "summary": "Pending. Dec 21 2026 Flight 16: Super Heavy Booster 23 was caught by the tower about 6.5 minutes after liftoff and Ship 43 reached orbit and deployed 24 Starlink V3 satellites. The ship catch was scheduled for about Dec 22 and no result had been reported as of this search, so the dual catch is not yet complete. Status stays pending.",
+    "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
    }
   },
   {
@@ -11968,11 +11968,11 @@
    "title": "Elon gives one of his SpaceX shares to every kid in America in 2027",
    "company": "SpaceX",
    "topic": "Business & Money",
-   "status": "pending",
+   "status": "delivered",
    "first_said": "2026-10-19",
    "first_deadline": "2027-12-31",
    "current_deadline": "2027-12-31",
-   "resolved_date": null,
+   "resolved_date": "2026-12-21",
    "times_moved": 0,
    "goalpost_history": [],
    "statements": 1,
@@ -11982,15 +11982,15 @@
      "date_made": "2026-10-19",
      "deadline": "2027-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "delivered",
      "quote": "Next year, I will give one of my SpaceX shares to every kid in America. This will be the first of many.",
      "source": "https://x.com/elonmusk/status/2112089556615123114",
      "url": "https://twoweeks.lol/predictions/spacex-shares-to-every-kid-in-america/"
     }
    ],
    "resolution": {
-    "summary": "Pending until the end of 2027. Fetched Dec 9 2026: no public distribution of one SpaceX share to every kid in America. Shotwell's separate December 2026 Trump-account gift is not this pledge. Status stays pending.",
-    "url": "https://www.theverge.com/tech/1013667/elon-musk-space-x-shares-us-children"
+    "summary": "Delivered (over a year early). On December 21, 2026, SpaceX announced it had distributed one share of Class A common stock into every Trump Account claimed as of December 17, 2026 (9.2 million accounts), and that Elon Musk matched the gift by personally contributing one additional SpaceX share into each of those accounts. Fetched Dec 22, 2026.",
+    "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/"
    }
   },
   {
@@ -12960,7 +12960,7 @@
     }
    ],
    "resolution": {
-    "summary": "Pending until Dec 17 2026. Fetched Dec 16 2026: driverless.news still has Cybercab buyer apps showing prepare-for-delivery notices, and records Musk saying the owner-rescue software was not finished. There is no Tesla/Elon ship receipt that that software has landed. Status stays pending.",
+    "summary": "Pending until Dec 17 2026. Fetched Dec 16 2026: driverless.news still has Cybercab buyer apps showing prepare-for-delivery notices, and records Musk saying the owner-rescue software was not finished. There is no Tesla/Elon ship receipt that that software has landed. Status stays pending. Re-searched Dec 22: still no report of an owner-rescue software release.",
     "url": "https://www.driverless.news/article/tesla-cybercab-buyers-apps-delivery-notice"
    }
   },
@@ -13125,11 +13125,11 @@
    "title": "Hoping to start distributing SpaceX shares to kids this week",
    "company": "SpaceX",
    "topic": "Business & Money",
-   "status": "pending",
+   "status": "delivered-late",
    "first_said": "2026-12-15",
    "first_deadline": "2026-12-20",
-   "current_deadline": "2026-12-22",
-   "resolved_date": null,
+   "current_deadline": "2026-12-20",
+   "resolved_date": "2026-12-21",
    "times_moved": 0,
    "goalpost_history": [
     "Dec 2026"
@@ -13141,7 +13141,7 @@
      "date_made": "2026-12-15",
      "deadline": "2026-12-20",
      "change": "first",
-     "status": "pending",
+     "status": "delivered-late",
      "quote": "Hoping to start distributing @SpaceX shares to kids in America this week.",
      "source": "https://x.com/elonmusk/status/2132973758302548014",
      "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/"
@@ -13151,15 +13151,15 @@
      "date_made": "2026-12-17",
      "deadline": "2026-12-22",
      "change": "goalpost_moved",
-     "status": "pending",
+     "status": "delivered",
      "quote": "Looks like @USTreasury will most likely distribute the shares on Tuesday",
      "source": "https://x.com/elonmusk/status/2133420759271997677",
      "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/#spacex-shares-to-kids-tuesday"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 22, 2026. Quote-tweet of the Dec 15 'this week' start. Company-share deposits into kids' Trump Accounts have not been confirmed.",
-    "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/"
+    "summary": "Delivered late (1 day late). On Monday, December 21, 2026 — one day after his December 15 'this week' window closed on Sunday, December 20 — SpaceX announced it had distributed one share of Class A common stock (plus a matching personal share from Elon Musk) into 9.2 million claimed Trump Accounts. Fetched Dec 22, 2026.",
+    "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/"
    }
   },
   {
@@ -13223,8 +13223,39 @@
     "summary": "Pending until January 14, 2027. Grok 4.9 training not yet confirmed finished.",
     "url": "https://docs.grok.com/docs/models"
    }
+  },
+  {
+   "claim_id": "c561",
+   "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starship-starlink-100tb-per-flight-2028",
+   "title": "Starship Starlink launches reach ~100Tb per flight in 2028",
+   "company": "SpaceX",
+   "topic": "Space",
+   "status": "pending",
+   "first_said": "2026-12-21",
+   "first_deadline": "2028-12-31",
+   "current_deadline": "2028-12-31",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 561,
+     "date_made": "2026-12-21",
+     "deadline": "2028-12-31",
+     "change": "first",
+     "status": "pending",
+     "quote": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+     "source": "https://x.com/elonmusk/status/2135210947665125883",
+     "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starship-starlink-100tb-per-flight-2028"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until December 31, 2028. Flight 16 deployed 24 Starlink V3 satellites adding up to 24 terabits of capacity on December 21, 2026.",
+    "url": "https://x.com/Starlink/status/2135133959663296664"
+   }
   }
  ],
- "statements": 507,
- "count": 374
+ "statements": 508,
+ "count": 375
 }

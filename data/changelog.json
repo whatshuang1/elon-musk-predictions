@@ -1,13 +1,45 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-22",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 374,
- "statements": 507,
- "count": 475,
+ "claims": 375,
+ "statements": 508,
+ "count": 479,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "starship-starlink-100tb-per-flight-2028",
+   "claim_id": "c561",
+   "change": "Elon Musk said higher Starship payload capacity and Starlink satellite bandwidth will reach about 100 terabits per flight in 2028.",
+   "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starship-starlink-100tb-per-flight-2028"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "spacex-shares-to-every-kid-in-america",
+   "claim_id": "c500",
+   "change": "Graded Delivered (over a year early): SpaceX confirmed Elon Musk personally contributed one matching SpaceX share into each of 9.2 million claimed Trump Accounts on December 21, 2026.",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-every-kid-in-america/"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "spacex-shares-to-kids-tuesday",
+   "claim_id": "c556",
+   "change": "Graded Delivered (1 day early): SpaceX distributed shares into 9.2 million claimed Trump Accounts on Monday, December 21, 2026.",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/#spacex-shares-to-kids-tuesday"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "spacex-shares-to-kids-this-week",
+   "claim_id": "c556",
+   "change": "Graded Delivered Late (1 day late): SpaceX began distributing shares into 9.2 million claimed Trump Accounts on Monday, December 21, 2026, one day after the December 20 window closed.",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-kids-this-week/"
+  },
   {
    "date": "2026-12-17",
    "kind": "prediction",

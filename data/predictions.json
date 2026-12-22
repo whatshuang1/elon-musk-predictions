@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-21",
+ "retrieved": "2026-12-22",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 374,
- "statements": 507,
- "count": 507,
+ "claims": 375,
+ "statements": 508,
+ "count": 508,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -9470,13 +9470,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-10-19",
    "deadline": "2027-12-31",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-21",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2112089556615123114",
    "source_type": "tweet",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 501,
@@ -10172,7 +10172,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 534,
@@ -10445,7 +10445,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 547,
@@ -10634,7 +10634,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132602904376680898",
    "source_type": "tweet",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 556,
@@ -10649,13 +10649,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-15",
    "deadline": "2026-12-20",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-21",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132973758302548014",
    "source_type": "tweet",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 557,
@@ -10691,13 +10691,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-17",
    "deadline": "2026-12-22",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-21",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133420759271997677",
    "source_type": "tweet",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 559,
@@ -10718,7 +10718,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-22"
   },
   {
    "id": 560,
@@ -10740,6 +10740,27 @@
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
    "last_checked": "2026-12-17"
+  },
+  {
+   "id": 561,
+   "slug": "starship-starlink-100tb-per-flight-2028",
+   "claim_id": "c561",
+   "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starship-starlink-100tb-per-flight-2028",
+   "title": "Starship Starlink launches reach ~100Tb per flight in 2028",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Starlink",
+   "quote": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-21",
+   "deadline": "2028-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2135210947665125883",
+   "source_type": "tweet",
+   "last_checked": "2026-12-22"
   }
  ]
 }
