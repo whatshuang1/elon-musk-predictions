@@ -1,13 +1,333 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-22",
+ "retrieved": "2026-12-23",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 375,
- "statements": 508,
- "count": 479,
+ "claims": 382,
+ "statements": 509,
+ "count": 500,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "spacex-ship-tower-catch-next-flight",
+   "claim_id": "c224",
+   "change": "Verdict: Delivered → Delivered late. The next flight was Flight 14 on September 28, 2026, and SpaceX did not try to catch the ship. The tower caught the ship one flight later, on November 14, 2026.",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#spacex-ship-tower-catch-next-flight"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "starship-fully-reusable",
+   "claim_id": "c85",
+   "change": "Verdict: Pending → Missed. On March 7, 2023 Musk said full and rapid reuse would probably take a couple more years. By March 2025 no Starship upper stage had flown twice. His newest target, 2027, is still open.",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-fully-reusable"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "starship-short-hops-first-half-of-2019",
+   "claim_id": "c385",
+   "change": "Verdict: Partly delivered → Delivered late. Starhopper made its first free hop, to about 20 m, on July 25, 2019, 25 days after the June 30, 2019 deadline.",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-short-hops-first-half-of-2019"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "spacex-fairing-recovery-within-six-months",
+   "claim_id": "c384",
+   "change": "Verdict: Missed → Delivered late. SpaceX's recovery ship caught a fairing half for the first time on June 25, 2019. The six months he gave ended on August 6, 2018.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#spacex-fairing-recovery-within-six-months"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "spacex-weekly-launch-cadence-mid-2019",
+   "claim_id": "c440",
+   "change": "Verdict: Missed → Delivered late. SpaceX averaged more than one launch a week in the first half of 2022, with 27 launches by June 30, 2022. The target was mid-2019.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#spacex-weekly-launch-cadence-mid-2019"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "spacex-fairing-recovery-within-six-months",
+   "claim_id": "c384",
+   "change": "Verdict: Missed → Delivered late. SpaceX's recovery ship caught a fairing half in its net for the first time on June 25, 2019. The six months he gave ended on August 6, 2018.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#spacex-fairing-recovery-within-six-months"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "hardware-2-autopilot-parity-december-2016",
+   "claim_id": "c484",
+   "change": "Verdict: Missed → Delivered late. In June 2017 Tesla said its new Autopilot was as good as the old one, about six months after the December 2016 date.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#hardware-2-autopilot-parity-december-2016"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "robotaxi-8-to-10-metro-areas-end-2025",
+   "claim_id": "c295",
+   "change": "Verdict: Missed → Delivered late. Tesla opened Robotaxi in San Antonio on November 9, 2026. It was the eighth metro area, about ten months after the end of 2025 target.",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-8-to-10-metro-areas-end-2025"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "cybercab-mass-production",
+   "claim_id": "c103",
+   "change": "Verdict: Partly delivered → Delivered. On April 22, 2026 Musk said Cybercab production had just started. That was inside the second quarter target.",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-mass-production"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "banish-feature-auto-parking-after-dropoff",
+   "claim_id": "c91",
+   "change": "Verdict: Partly delivered → Missed. As of December 23, 2026, no Tesla owner can get out at the door and have the car find a parking spot by itself. Tesla app 4.64.0 has unreleased code for it, for personally owned Cybercabs only.",
+   "url": "https://twoweeks.lol/predictions/banish-feature-auto-parking-after-dropoff/"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "optimus-unscripted-video-month-or-two",
+   "claim_id": "c515",
+   "change": "Verdict: Pending → Missed. On October 21, 2026, Musk said the video was maybe a month or two away. That window ended on December 21, 2026, and we found no such video from Tesla or Musk.",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-unscripted-video-month-or-two"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "fremont-optimus-factory-million-units",
+   "claim_id": "c52",
+   "change": "Verdict: Partly delivered → Pending. By October 21, 2026 Tesla had started making Optimus in the old Model S and X space in Fremont. The promise is a million robots a year with no date, and Musk said that day it would take probably at least a year to reach that rate.",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#fremont-optimus-factory-million-units"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "optimus-production-ready",
+   "claim_id": "c99",
+   "change": "Verdict: Missed → Delivered late. On October 21, 2026, Tesla said Optimus production had begun in Fremont. Musk's date was the end of 2023.",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-production-ready"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "quadriplegics-control-computers-faster-than-people",
+   "claim_id": "c46",
+   "change": "Verdict: Missed → Partly delivered. On August 4, 2025, two Neuralink users posted runs above 10 bits per second on a computer cursor test. Neuralink says able-bodied people with a mouse average about 8 to 10. We found no published test on a phone.",
+   "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#quadriplegics-control-computers-faster-than-people"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "humans-on-mars-best-case-10-years-2011",
+   "claim_id": "c35",
+   "change": "Verdict: Missed → Pending. On April 22, 2011 Musk gave a range of 10 years at best and 15 to 20 years at worst. The worst case runs to April 22, 2031.",
+   "url": "https://twoweeks.lol/predictions/humans-on-mars/#humans-on-mars-best-case-10-years-2011"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "solar-roof-1000-per-week-end-2019",
+   "claim_id": "c287",
+   "change": "Verdict: Cancelled → Partly delivered. On March 15, 2020 Tesla said it had built 4 MW of Solar Roof in one week, enough for up to 1,000 homes. That was one week, about two and a half months after the end of 2019 deadline.",
+   "url": "https://twoweeks.lol/predictions/year-of-the-solar-roof-2019/#solar-roof-1000-per-week-end-2019"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "boring-la-tunnel-opens-dec-10-2018",
+   "claim_id": "c279",
+   "change": "Verdict: Missed → Partly delivered. The Hawthorne tunnel opened on December 18, 2018, eight days late, to reporters and invited guests only. The free public rides never came.",
+   "url": "https://twoweeks.lol/predictions/vegas-tunnel-finished-by-end-of-2019/#boring-la-tunnel-opens-dec-10-2018"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "tesla-semi-volume-production-2024",
+   "claim_id": "c21",
+   "change": "Verdict: Partly delivered → Missed. Tesla was still at pilot production when 2024 ended, so the 50,000 Semis were not built that year.",
+   "url": "https://twoweeks.lol/predictions/tesla-semi-production/#tesla-semi-volume-production-2024"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "roadster-unveil-october-1-2026",
+   "claim_id": "c262",
+   "change": "Verdict: Delivered → Delivered late. Tesla unveiled the new Roadster on October 15, 2026, 14 days after Musk's first date of October 1. High winds moved the demo by two weeks.",
+   "url": "https://twoweeks.lol/predictions/tesla-roadster-production/#roadster-unveil-october-1-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "roadster-0-60-in-under-1",
+   "claim_id": "c92",
+   "change": "Verdict: Delivered → Delivered late. Tesla showed a 0.81-second 0-60 run on its own clock on October 15, 2026. In February 2024 Musk had aimed to ship the car in 2025.",
+   "url": "https://twoweeks.lol/predictions/tesla-roadster-production/#roadster-0-60-in-under-1"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "tesla-roadster-production",
+   "claim_id": "c24",
+   "change": "Verdict: Pending → Missed. The new Roadster was not available in 2020, the date Musk gave in November 2017. On October 15, 2026 he said production starts in 2028.",
+   "url": "https://twoweeks.lol/predictions/tesla-roadster-production/"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "500-000-cars-in-2019",
+   "claim_id": "c32",
+   "change": "Verdict: Delivered late → Missed. Tesla built 365,232 cars in 2019, not around 500,000. It first built half a million cars in one year in 2020, when it built 509,737.",
+   "url": "https://twoweeks.lol/predictions/tesla-20-million-cars/#500-000-cars-in-2019"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "tesla-exit-2015-at-2000-cars-a-week",
+   "claim_id": "c348",
+   "change": "Verdict: Missed → Delivered late. Tesla first reached 2,000 cars a week in June 2016. The deadline was the end of 2015.",
+   "url": "https://twoweeks.lol/predictions/tesla-20-million-cars/#tesla-exit-2015-at-2000-cars-a-week"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "30000-a-year-run-rate-end-of-2013",
+   "claim_id": "c411",
+   "change": "Verdict: Missed → Delivered. Tesla ended 2013 building about 600 Model S a week, roughly 31,000 a year.",
+   "url": "https://twoweeks.lol/predictions/tesla-20-million-cars/#30000-a-year-run-rate-end-of-2013"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "tesla-1000-km-range-by-2017",
+   "claim_id": "c474",
+   "change": "Verdict: Missed → Delivered. On August 3, 2017, a Model S 100D drove 1,078 km on one charge at about 40 km/h. Musk had said \"2017 for sure\".",
+   "url": "https://twoweeks.lol/predictions/tesla-1000-km-range-by-2017/"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "machine-that-builds-machine-v1-2018",
+   "claim_id": "c161",
+   "change": "Verdict: Cancelled → Missed. Version 1.0 did not arrive in 2018. On the July 22, 2020 earnings call Musk said Gigafactory Nevada was only 'starting to approach version 1'.",
+   "url": "https://twoweeks.lol/predictions/machine-that-builds-machine-v1-2018/"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "three-times-as-many-superchargers-by-end-of-2018",
+   "claim_id": "c382",
+   "change": "Verdict: Missed → Delivered late. Tesla reported 19,437 Superchargers for the third quarter of 2020, more than three times the 6,124 it had in July 2017. The target was the end of 2018.",
+   "url": "https://twoweeks.lol/predictions/la-to-ny-superchargers-end-2013/#three-times-as-many-superchargers-by-end-of-2018"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "tesla-announces-gigafactory-locations-in-2017",
+   "claim_id": "c379",
+   "change": "Verdict: Missed → Delivered late. Tesla named its second new Gigafactory site, Berlin, on November 12, 2019. Shanghai came first, on July 10, 2018, so the low end of \"two to four\" was reached almost two years after the 2017 deadline.",
+   "url": "https://twoweeks.lol/predictions/giga-berlin-texas-production-2021/#tesla-announces-gigafactory-locations-in-2017"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "spacex-shares-to-every-kid-in-america",
+   "claim_id": "c500",
+   "change": "Verdict: Delivered → Partly delivered. On December 21, 2026, one of Elon Musk's own SpaceX shares went into each of 9.2 million claimed Trump Accounts. More than 70 million accounts exist, so about 13% have one so far.",
+   "url": "https://twoweeks.lol/predictions/spacex-shares-to-every-kid-in-america/"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "spacex-ai-revenue-exceeds-rest-september-2026",
+   "claim_id": "c406",
+   "change": "Verdict: Delivered late → Delivered. In the quarter that ended September 30, 2026, SpaceX's AI business brought in about $7.6 billion, against about $7.0 billion for the rest of the company.",
+   "url": "https://twoweeks.lol/predictions/spacex-revenue-exceeds-nasa-budget-2026/#spacex-ai-revenue-exceeds-rest-september-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "cortex-first-half-active-2026",
+   "claim_id": "c211",
+   "change": "Verdict: Delivered → Partly delivered. Tesla said on April 22, 2026 that Cortex 2 was online, but still in early ramp. In July 2026 it was at more than 115 MW, about a quarter of the planned half gigawatt.",
+   "url": "https://twoweeks.lol/predictions/tesla-cortex-2-half-gigawatt-mid-2026/#cortex-first-half-active-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "dojo-operational-2022",
+   "claim_id": "c141",
+   "change": "Verdict: Partly delivered → Delivered late. On June 21, 2023 Elon Musk said Dojo had been online and running useful tasks for a few months. The deadline was the end of 2022.",
+   "url": "https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#dojo-operational-2022"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "colossus-220k-gb300-operational-next-week",
+   "claim_id": "c272",
+   "change": "Verdict: Missed → Delivered late. The extra 220,000 chips are in a building called Minihard. On October 26, 2026, Measured AI reported that the building started running in October 2026. The deadline was October 4, 2026.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#colossus-220k-gb300-operational-next-week"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "grok-imagine-v2-step-change-2025",
+   "claim_id": "c220",
+   "change": "Verdict: Delivered late → Partly delivered. xAI released Imagine Image 2.0 on August 7, 2026, for still images only. Its newest video model was still Video 1.5 on December 23, 2026.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-imagine-v2-step-change-2025"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "grok-4-8-bot-soft-rollout-this-week",
+   "claim_id": "c524",
+   "change": "Verdict: Missed → Delivered late. On November 17, 2026, Musk confirmed that some Grok Bot users already had Grok 4.8. That was one day after the November 16 deadline.",
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-bot-soft-rollout-this-week"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "neuralink-10-patients-end-2024",
+   "claim_id": "c283",
+   "change": "Verdict: Missed → Delivered late. Musk hoped for 10 people by the end of 2024 and had three. Neuralink passed 10 in 2025: on September 9, 2025 it said 12 people had its implant.",
+   "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#neuralink-10-patients-end-2024"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "starship-flight-16-catch-booster-and-ship",
+   "claim_id": "c507",
+   "change": "Graded Delivered: SpaceX caught both the booster (December 21) and the ship (December 22) on Starship Flight 16, the first full recovery of an orbital rocket.",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-16-catch-booster-and-ship"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "fsd-eu-wide-approval-by-q1-2027",
+   "claim_id": "c513",
+   "change": "Graded Delivered: EU member states approved Tesla's FSD across the bloc on December 15, 2026, ahead of the end of Q1 2027.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "cybercab-owner-rescue-software-week-or-two",
+   "claim_id": "c546",
+   "change": "Graded Missed: the Cybercab owner-rescue software Elon Musk expected in a week or two had not been reported by December 17, 2026.",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "slug": "new-from-scratch-model-every-month-2026",
+   "claim_id": "c199",
+   "change": "Graded Missed: xAI did not release a new from-scratch model every month in 2026; October and November had none.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#new-from-scratch-model-every-month-2026"
+  },
   {
    "date": "2026-12-22",
    "kind": "prediction",
@@ -46,7 +366,7 @@
    "slug": "grok-4-8-release-next-week",
    "claim_id": "c530",
    "change": "Goalpost moved: Elon Musk said Grok 4.8 releases next week.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-release-next-week"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-release-next-week"
   },
   {
    "date": "2026-12-17",
@@ -108,7 +428,7 @@
    "date": "2026-12-14",
    "kind": "prediction",
    "slug": "starship-flight-16-catch-booster-and-ship",
-   "claim_id": "c224",
+   "claim_id": "c507",
    "change": "New statement: Elon said the next Starship flight will aim to catch both the booster and the ship, moving the dual-catch attempt from Flight 15 (partial) to Flight 16.",
    "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-16-catch-booster-and-ship"
   },
@@ -382,7 +702,7 @@
    "slug": "grok-4-8-general-release-week-or-two",
    "claim_id": "c530",
    "change": "Verdict: Pending → Missed. December 1 deadline passed with no Grok 4.8 general release. xAI docs still list Grok 4.7 as the flagship; SpaceXSI news newest model post is still Introducing Grok 4.7 (Sep 21).",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/"
   },
   {
    "date": "2026-12-01",
@@ -502,7 +822,7 @@
    "slug": "grok-4-8-bot-soft-rollout-this-week",
    "claim_id": "c524",
    "change": "Graded missed: the Nov 16 week for a Grok 4.8 soft rollout to Bot users closed with no listing on xAI's models page or news, and no confirmation it reached any Bot users.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-bot-soft-rollout-this-week"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-bot-soft-rollout-this-week"
   },
   {
    "date": "2026-11-17",
@@ -510,7 +830,7 @@
    "slug": "grok-4-8-general-release-week-or-two",
    "claim_id": "c530",
    "change": "On Nov 17 2026 Musk said xAI had done a soft rollout of Grok 4.8 to some Bot users but still needs another week or two of polish before the general release (https://x.com/elonmusk/status/2122758986483269956), which puts the public launch around Dec 1 2026.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-general-release-week-or-two"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/"
   },
   {
    "date": "2026-11-16",
@@ -532,7 +852,7 @@
    "date": "2026-11-15",
    "kind": "prediction",
    "slug": "starship-flight-15-catch-booster-and-ship-november-2026",
-   "claim_id": "c224",
+   "claim_id": "c507",
    "change": "Verdict: Pending → Partial. Starship Flight 15 caught the ship at the tower on November 14, 2026, but Super Heavy booster 22 ditched in the Gulf after the pad catch was aborted.",
    "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-15-catch-booster-and-ship-november-2026"
   },
@@ -558,7 +878,7 @@
    "slug": "grok-4-8-finish-training-this-week",
    "claim_id": "c263",
    "change": "Verdict: Missed → Delivered late. Elon Musk said on November 10 that Grok 4.8 pre-training is done and the model is now in reinforcement learning.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-finish-training-this-week"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-finish-training-this-week"
   },
   {
    "date": "2026-11-11",
@@ -582,7 +902,7 @@
    "slug": "grok-4-8-bot-soft-rollout-this-week",
    "claim_id": "c524",
    "change": "Elon Musk said Grok 4.8 is in reinforcement learning and that xAI will do a soft rollout to Grok Bot users later this week (https://x.com/elonmusk/status/2120088070443655190).",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-bot-soft-rollout-this-week"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-bot-soft-rollout-this-week"
   },
   {
    "date": "2026-11-10",
@@ -612,7 +932,7 @@
    "date": "2026-11-06",
    "kind": "prediction",
    "slug": "starmind-computer-details-unveil-2027",
-   "claim_id": "c248",
+   "claim_id": "c522",
    "change": "Elon Musk said when SpaceX unveils the details of the Starmind computer next year, it will blow people's minds (https://x.com/elonmusk/status/2118811926163841429).",
    "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#starmind-computer-details-unveil-2027"
   },
@@ -780,7 +1100,7 @@
    "date": "2026-10-21",
    "kind": "prediction",
    "slug": "terafab-useful-chips-at-volume-q3-2028",
-   "claim_id": "c267",
+   "claim_id": "c511",
    "change": "Elon Musk said Terafab aims to make useful chips at volume around the third quarter of 2028.",
    "url": "https://twoweeks.lol/predictions/terafab-chip-fab-ai5-2027/#terafab-useful-chips-at-volume-q3-2028"
   },
@@ -812,7 +1132,7 @@
    "date": "2026-10-20",
    "kind": "prediction",
    "slug": "starship-flight-15-catch-booster-and-ship-november-2026",
-   "claim_id": "c224",
+   "claim_id": "c507",
    "change": "Elon Musk said Starship Flight 15 should fly next month and will try to catch both the booster and the ship with the tower.",
    "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-flight-15-catch-booster-and-ship-november-2026"
   },
@@ -1060,7 +1380,7 @@
    "date": "2026-10-15",
    "kind": "prediction",
    "slug": "spacex-nvidia-starmind-volume-production-2027",
-   "claim_id": "c248",
+   "claim_id": "c496",
    "change": "Quoting Jensen Huang on SpaceX and Nvidia designing servers for data centers in space, Elon Musk wrote that their co-engineered Star Mind computer will reach volume production next year.",
    "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#spacex-nvidia-starmind-volume-production-2027"
   },
@@ -1171,17 +1491,17 @@
   {
    "date": "2026-10-12",
    "kind": "prediction",
-   "slug": "starship-pad-turnaround-under-24-hours-2024",
+   "slug": "falcon-9-pad-turnaround-under-24-hours-2024",
    "claim_id": "c400",
-   "change": "New card from the interview-checklist transcript mine (SpaceX Starship Update at Starbase, March 18, 2024). Graded Missed.",
-   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-pad-turnaround-under-24-hours-2024"
+   "change": "New card from the interview-checklist transcript mine (SpaceX all-hands, January 12, 2024). Graded Missed.",
+   "url": "https://twoweeks.lol/predictions/falcon-heavy-launch-next-month-jan-2018/#falcon-9-pad-turnaround-under-24-hours-2024"
   },
   {
    "date": "2026-10-12",
    "kind": "prediction",
    "slug": "starlink-mini-later-in-2024",
    "claim_id": "c399",
-   "change": "New card from the interview-checklist transcript mine (SpaceX Starship Update at Starbase, March 18, 2024). Graded Delivered.",
+   "change": "New card from the interview-checklist transcript mine (SpaceX all-hands, January 12, 2024). Graded Delivered.",
    "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#starlink-mini-later-in-2024"
   },
   {
@@ -2380,7 +2700,7 @@
    "date": "2026-10-11",
    "kind": "prediction",
    "slug": "actually-smart-summon-mid-2023",
-   "claim_id": "c286",
+   "claim_id": "c334",
    "change": "Graded Delivered Late: Musk put Actually Smart Summon a month or two after mid-July 2023. Tesla released it on September 3 2024, about a year late.",
    "url": "https://twoweeks.lol/predictions/banish-feature-auto-parking-after-dropoff/#actually-smart-summon-mid-2023"
   },
@@ -2412,7 +2732,7 @@
    "date": "2026-10-11",
    "kind": "prediction",
    "slug": "tesla-semi-2022-cybertruck-2023",
-   "claim_id": "c21",
+   "claim_id": "c330",
    "change": "Graded Delivered: Musk said the Semi would start shipping in 2022 and Cybertruck in 2023. Tesla delivered the first Semis to PepsiCo on December 1 2022 and the first Cybertrucks on November 30 2023.",
    "url": "https://twoweeks.lol/predictions/tesla-semi-production/#tesla-semi-2022-cybertruck-2023"
   },
@@ -3029,7 +3349,7 @@
    "kind": "prediction",
    "slug": "grok-4-7-out-in-10-days",
    "claim_id": "c259",
-   "change": "Verdict: Missed → Delivered Late. After the Sep 16 miss, xAI publicly released Grok 4.7 on Sep 21 2026 (https://x.ai/news/grok-4-7) — Cursor, Grok Build, and API model id grok-4.7 with pricing on docs.x.ai/docs/models. 5 days late.",
+   "change": "Verdict: Missed → Delivered Late. After the Sep 16 miss, xAI publicly released Grok 4.7 on Sep 21 2026 (https://x.ai/news/grok-4-7) — Cursor, Grok Build, and API model id grok-4.7 with pricing on docs.x.ai/docs/models. 10 days late.",
    "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-7-out-in-10-days"
   },
   {
@@ -3038,7 +3358,7 @@
    "slug": "grok-4-8-finish-training-this-week",
    "claim_id": "c263",
    "change": "Verdict: Pending → Missed. Sep 20 deadline passed with no public confirmation that Grok 4.8 finished training and started RL. Fetched Sep 21: x.ai/news and docs.x.ai/docs/models still have no grok-4.8 id, price, or launch post; flagship remains Grok 4.6 (Aug 12).",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-finish-training-this-week"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-finish-training-this-week"
   },
   {
    "date": "2026-09-18",
@@ -3110,7 +3430,7 @@
    "slug": "grok-4-8-finish-training-this-week",
    "claim_id": "c263",
    "change": "New prediction: evening Sep 13 2026 tweet — Musk said Grok 4.8 (2.5T, new C++ stack) will finish training this week and start RL (https://x.com/elonmusk/status/2099308197802631191). Novel vs #259 Grok 4.7 release (check_duplicate NOVEL). CEO evening scout.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-8-finish-training-this-week"
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-finish-training-this-week"
   },
   {
    "date": "2026-09-12",
@@ -3276,7 +3596,7 @@
    "date": "2026-08-27",
    "kind": "prediction",
    "slug": "orbital-compute-only-way-2029",
-   "claim_id": "c106",
+   "claim_id": "c249",
    "change": "New prediction: on Aug 14 2026 Musk said orbital compute will be the only way to scale AI probably sometime in 2029, because of power availability and permitting problems on land.",
    "url": "https://twoweeks.lol/predictions/gigawatt-space-ai-compute-2027/#orbital-compute-only-way-2029"
   },
@@ -3341,7 +3661,7 @@
    "kind": "prediction",
    "slug": "grok-4-6-out-in-a-week",
    "claim_id": "c239",
-   "change": "Graded DELIVERED-LATE: xAI publicly released Grok 4.6 on Aug 7 2026, one day past the Aug 6 implied deadline from Musk's Jul 30 'in a week' promise.",
+   "change": "Graded DELIVERED-LATE: xAI released Grok 4.6 on August 12, 2026, six days after the August 6 deadline from Musk's Jul 30 'in a week' promise.",
    "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-6-out-in-a-week"
   },
   {
@@ -3493,7 +3813,7 @@
    "kind": "prediction",
    "slug": "grok-4-5-public-release",
    "claim_id": "c229",
-   "change": "Delivered on schedule — Grok 4.5 went public July 9 across the xAI API, Grok Build and all Cursor tiers; graded delivered.",
+   "change": "Delivered on schedule — Grok 4.5 went public July 8 across the xAI API, Grok Build and all Cursor tiers; graded delivered.",
    "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-4-5-public-release"
   },
   {
@@ -3687,158 +4007,6 @@
    "claim_id": "c3",
    "change": "Two entries for the same Oct 2016 coast-to-coast autonomous-drive promise were merged into one.",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#cross-country-autonomous-drive"
-  },
-  {
-   "date": "2026-06-12",
-   "kind": "prediction",
-   "slug": null,
-   "claim_id": null,
-   "change": "Titles clarified, verbatim quotes restored from primary sources, paraphrases now labeled, and several resolution dates made precise.",
-   "url": null
-  },
-  {
-   "date": "2026-06-12",
-   "kind": "prediction",
-   "slug": "fsd-10x-better-with-new-model",
-   "claim_id": "c90",
-   "change": "DELIVERED-LATE — FSD v14.1 with the promised ~10x parameter count began rolling out October 7, 2025, about a week past the 'end of next month' (Sept 30, 2025) target from Musk's Aug 6 tweet.",
-   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-10x-better-with-new-model"
-  },
-  {
-   "date": "2026-06-12",
-   "kind": "prediction",
-   "slug": null,
-   "claim_id": null,
-   "change": "Historical build-out (2008–2024 sweeps): Solar a plurality of US power within 20 years (2013); Drive LA to New York on Superchargers by end of 2013; Supercharging free for Model S buyers, forever (2013); Humans on Mars: best case 10 years, worst case 15-20 (2011); SpaceX puts first astronauts in space within ~3 years (2011); Model X production end of 2013, bulk production in 2014…",
-   "url": null
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": null,
-   "claim_id": null,
-   "change": "twoweeks.lol rebuilt: 117 predictions, per-prediction pages, primary sources, daily robot updates.",
-   "url": null
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "robotaxis-metro-areas",
-   "claim_id": "c13",
-   "change": "Verdict: Pending → Missed. Austin ended 2025 with roughly 60-72 robotaxis, nowhere near the 500+ Musk predicted on the Oct 2025 earnings call.",
-   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxis-metro-areas"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "robotaxis-in-half-of-us-population",
-   "claim_id": "c14",
-   "change": "Verdict: Pending → Missed. At the end of 2025, Tesla's only robotaxi deployment was Austin (Bay Area rides used human safety drivers), and even Austin rides still had in-car safety monitors until January 22, 2026.",
-   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxis-in-half-of-us-population"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "cybertruck-250-000-units-year-by",
-   "claim_id": "c20",
-   "change": "Verdict: Pending → Missed. Tesla sold only 20,237 Cybertrucks in all of 2025 — down 48% from 38,965 in 2024 — versus the predicted 250,000/year run rate.",
-   "url": "https://twoweeks.lol/predictions/cybertruck-volume-production/#cybertruck-250-000-units-year-by"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "humans-on-mars",
-   "claim_id": "c35",
-   "change": "Verdict: Pending → Cancelled. Humans on Mars by 2026 is now impossible: on February 8, 2026, Musk announced SpaceX has shifted focus to building a city on the Moon, with Mars development pushed back about five to seven years.",
-   "url": "https://twoweeks.lol/predictions/humans-on-mars/"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "quadriplegics-control-computers-faster-than-people",
-   "claim_id": "c46",
-   "change": "Verdict: Pending → Missed. Not achieved by the 2025 deadline.",
-   "url": "https://twoweeks.lol/predictions/thousands-neuralink-implants/#quadriplegics-control-computers-faster-than-people"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "thousand-optimus-factories",
-   "claim_id": "c48",
-   "change": "Verdict: Pending → Missed. Tesla did not have 1,000+ Optimus robots working in its factories by end of 2025.",
-   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#thousand-optimus-factories"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "5-000-optimus-robots-in-2025",
-   "claim_id": "c48",
-   "change": "Verdict: Pending → Missed. Tesla promised 'several thousand' Optimus robots in 2025 (internal plan ~10,000) but reportedly completed only a few hundred, and Musk admitted in January 2026 that none were doing useful factory work in a material way.",
-   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#5-000-optimus-robots-in-2025"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "hw3-sufficient-for-fsd",
-   "claim_id": "c62",
-   "change": "Verdict: Disputed → Missed. No longer merely disputed — definitively false.",
-   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#hw3-sufficient-for-fsd"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "5-uncrewed-starships-to-mars-2026",
-   "claim_id": null,
-   "change": "Verdict: Pending → Cancelled. The five-ship uncrewed Mars campaign for the Nov-Dec 2026 transfer window was shelved.",
-   "url": null
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "banish-feature-auto-parking-after-dropoff",
-   "claim_id": "c91",
-   "change": "Verdict: Pending → Partial. Partially delivered.",
-   "url": "https://twoweeks.lol/predictions/banish-feature-auto-parking-after-dropoff/"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "driverless-robotaxis-austin",
-   "claim_id": "c6",
-   "change": "Verdict: Delivered → Delivered Late. The current 'delivered 2025-12-14' marking is too generous: at end of 2025 only a handful of empty test vehicles were running (testing confirmed ~Dec 13-15), while the rider-facing fleet still carried safety monitors.",
-   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#driverless-robotaxis-austin"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "cybercab-mass-production",
-   "claim_id": "c103",
-   "change": "Verdict: Pending → Partial. Cybercab production began at Giga Texas — first unit reportedly rolled off the line February 17, 2026, and Musk confirmed the start on the Q1 2026 earnings call (April 23) — but it is a slow pilot ramp, not mass production.",
-   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-mass-production"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": "x-money-launch",
-   "claim_id": "c110",
-   "change": "Verdict: Pending → Partial. 'Soon' (Nov 2025) did not mean 2025.",
-   "url": "https://twoweeks.lol/predictions/x-money-launch/"
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": null,
-   "claim_id": null,
-   "change": "New entries from the 2026 sweep: Neuralink high-volume production and automated surgery in 2026; AGI will be achieved in 2026; Grok 5 ships in Q1 2026; AI exceeds intelligence of all humans combined by 2030; Optimus a better surgeon than the best humans in 3 years (by 2029); Starship orbital refueling demo by end of 2026; FSD approval in Europe (and maybe China) by February 2026; Model S and X production ends next quarter (Q2 2026)…",
-   "url": null
-  },
-  {
-   "date": "2026-06-11",
-   "kind": "prediction",
-   "slug": null,
-   "claim_id": null,
-   "change": "Every live prediction now cites Elon Musk directly (tweet, video, his own writing, or earnings transcript). 5 entries without a verifiable primary source were unpublished pending better sourcing.",
-   "url": null
   }
  ]
 }

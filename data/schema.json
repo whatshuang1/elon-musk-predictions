@@ -59,19 +59,22 @@
      "type": [
       "string",
       "null"
-     ]
+     ],
+     "description": "Earliest deadline among the claim's statements. When a statement's own deadline moved, the first date he gave is goalpost_history[0]."
     },
     "current_deadline": {
      "type": [
       "string",
       "null"
-     ]
+     ],
+     "description": "Deadline in the latest statement."
     },
     "resolved_date": {
      "type": [
       "string",
       "null"
-     ]
+     ],
+     "description": "The day the outcome was known. Quarterly and yearly results are reported days after the deadline, so use status, not this date, to tell on time from late. Null when still open, missed, or dropped with no single day to point to."
     },
     "times_moved": {
      "type": "integer"
