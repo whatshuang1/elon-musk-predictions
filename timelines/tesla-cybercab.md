@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for the Tesla Cybercab
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/cybercab-production-before-2027/), which scores each dated Musk claim against what happened. Generated 2026-12-23 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/cybercab-production-before-2027/), which scores each dated Musk claim against what happened. Generated 2026-12-24 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Cybercab in production before 2027 (We, Robot). **Verdict:** delivered. **First said:** 2024-10-10. **First deadline:** 2026-12-31. **Current deadline:** 2026-06-30. **Times moved:** 0.
 
@@ -49,7 +49,7 @@ Deadlines in order: 2026 → Jun 2026.
 | [Robotaxi in 8–10 metro areas by end of 2025](https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-8-to-10-metro-areas-end-2025) | delivered-late | 2025-12-31 | 2025-12-31 | 0 |
 | [Robotaxi operating in a dozen or so states by end of 2026](https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-dozen-states-end-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
 | [Cybercab operating commercially in California by mid-2027](https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-commercial-in-california-mid-2027) | pending | 2027-06-30 | 2027-06-30 | 0 |
-| [Tesla sells its first few Cybercabs to buyers this month (Dec 2026)](https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
+| [Tesla sells its first few Cybercabs to buyers this month (Dec 2026)](https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026) | delivered | 2026-12-31 | 2026-12-31 | 0 |
 | [Cybercab owner-rescue software in a week or two (Dec 2026)](https://twoweeks.lol/predictions/cybercab-production-before-2027/#cybercab-owner-rescue-software-week-or-two) | missed | 2026-12-17 | 2026-12-17 | 0 |
 
 Full history, verdict method and sources: https://twoweeks.lol/predictions/cybercab-production-before-2027/

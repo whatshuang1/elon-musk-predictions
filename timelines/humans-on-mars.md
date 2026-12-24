@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for humans on Mars
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/humans-on-mars/), which scores each dated Musk claim against what happened. Generated 2026-12-23 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/humans-on-mars/), which scores each dated Musk claim against what happened. Generated 2026-12-24 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Humans on Mars. **Verdict:** pending. **First said:** 2011-04-22. **First deadline:** 2031-04-22. **Current deadline:** 2033-07-29. **Times moved:** 7.
 

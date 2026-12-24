@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-23",
+ "retrieved": "2026-12-24",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 382,
- "statements": 509,
- "count": 509,
+ "claims": 383,
+ "statements": 510,
+ "count": 510,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -27,7 +27,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=EJmhpgW0Dmc",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 3,
@@ -51,7 +51,7 @@
    ],
    "primary_source": "https://www.youtube.com/watch?v=-vjGEEF_p5E",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 4,
@@ -75,7 +75,7 @@
    ],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2019/10/24/tesla-inc-tsla-q3-2019-earnings-call-transcript.aspx",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 5,
@@ -96,7 +96,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 6,
@@ -117,7 +117,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=Ucp0TTmvqOE",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 7,
@@ -306,7 +306,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 18,
@@ -1763,7 +1763,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1963646030936932737",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 114,
@@ -3799,7 +3799,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1955645757899641294",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 221,
@@ -4865,7 +4865,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103151040858067289",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 272,
@@ -9889,8 +9889,8 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-10-21",
    "deadline": "2027-03-31",
-   "resolved_date": "2026-12-15",
-   "status": "delivered",
+   "resolved_date": null,
+   "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 534,
@@ -10459,8 +10459,8 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-03",
    "deadline": "2026-12-31",
-   "resolved_date": "2026-12-15",
-   "status": "delivered",
+   "resolved_date": null,
+   "status": "pending",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
@@ -10543,13 +10543,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-03",
    "deadline": "2026-12-31",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-23",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 545,
@@ -10780,7 +10780,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2132602904376680898",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 556,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-24"
   },
   {
    "id": 560,
@@ -10930,6 +10930,27 @@
    "primary_source": "https://x.com/elonmusk/status/2082347505099128899",
    "source_type": "tweet",
    "last_checked": "2026-12-23"
+  },
+  {
+   "id": 563,
+   "slug": "tesla-solar-factory-volume-production-within-12-months",
+   "claim_id": "c563",
+   "url": "https://twoweeks.lol/predictions/tesla-solar-factory-volume-production-within-12-months/",
+   "title": "Tesla's Texas solar factory begins volume production within 12 months (by Dec 2027)",
+   "company": "Tesla",
+   "topic": "Cars & Energy",
+   "category": "Energy",
+   "quote": "I’d be disappointed if solar didn’t begin volume production within 12 months",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-24",
+   "deadline": "2027-12-24",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2136002606157955165",
+   "source_type": "tweet",
+   "last_checked": "2026-12-24"
   }
  ]
 }

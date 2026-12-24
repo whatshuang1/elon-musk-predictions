@@ -1,13 +1,45 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-23",
+ "retrieved": "2026-12-24",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 382,
- "statements": 509,
+ "claims": 383,
+ "statements": 510,
  "count": 500,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-24",
+   "kind": "prediction",
+   "slug": "tesla-sells-first-cybercabs-december-2026",
+   "claim_id": "c544",
+   "change": "Graded delivered: Tesla delivered its first Cybercab to an external customer in Austin on December 23, 2026, inside the December window.",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "prediction",
+   "slug": "tesla-solar-factory-volume-production-within-12-months",
+   "claim_id": "c563",
+   "change": "New statement: Elon said he would be disappointed if Tesla's Texas solar factory did not begin volume production within 12 months.",
+   "url": "https://twoweeks.lol/predictions/tesla-solar-factory-volume-production-within-12-months/"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "fsd-eu-wide-approval-december-2026",
+   "claim_id": "c513",
+   "change": "Verdict: Delivered → Pending. EU member states voted yes on December 15, 2026, but the European Commission has not adopted the decision yet, so the approval is not in force.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-december-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "slug": "fsd-eu-wide-approval-by-q1-2027",
+   "claim_id": "c513",
+   "change": "Verdict: Delivered → Pending. The December 15, 2026 vote passed. The approval counts once the European Commission adopts it, which was reported for January 2027.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027"
+  },
   {
    "date": "2026-12-23",
    "kind": "prediction",
@@ -3975,38 +4007,6 @@
    "claim_id": "c191",
    "change": "NEW — Musk (June 17) said a legion of Optimus robots plus solar panels would be the first Von Neumann probe (self-replicating spacecraft); no timeline.",
    "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-von-neumann-probe"
-  },
-  {
-   "date": "2026-06-16",
-   "kind": "prediction",
-   "slug": "ai-stockfish-level-coding",
-   "claim_id": "c192",
-   "change": "NEW — Musk (June 16) predicted AI will achieve 'Stockfish-level coding and generalized computer use,' after SpaceX's acquisition of Cursor.",
-   "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#ai-stockfish-level-coding"
-  },
-  {
-   "date": "2026-06-15",
-   "kind": "prediction",
-   "slug": "5x-more-satellites-than-world-2031",
-   "claim_id": "c188",
-   "change": "NEW prediction tracked — Musk (June 13) predicted Starlink would have ~5× the satellites of the rest of the world within ~5 years.",
-   "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/#5x-more-satellites-than-world-2031"
-  },
-  {
-   "date": "2026-06-15",
-   "kind": "prediction",
-   "slug": "1-million-tons-to-orbit-2031",
-   "claim_id": "c189",
-   "change": "NEW prediction tracked — Musk (June 10) said 1M tons to orbit should be possible in roughly 5 years (~2031).",
-   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#1-million-tons-to-orbit-2031"
-  },
-  {
-   "date": "2026-06-12",
-   "kind": "prediction",
-   "slug": "cross-country-autonomous-drive",
-   "claim_id": "c3",
-   "change": "Two entries for the same Oct 2016 coast-to-coast autonomous-drive promise were merged into one.",
-   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#cross-country-autonomous-drive"
   }
  ]
 }

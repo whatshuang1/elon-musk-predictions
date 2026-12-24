@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-23",
+ "retrieved": "2026-12-24",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -12402,14 +12402,14 @@
   {
    "claim_id": "c513",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027",
-   "title": "EU-wide FSD approval by the end of Q1 2027",
+   "title": "EU-wide FSD approval this month (Dec 2026)",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "delivered",
+   "status": "pending",
    "first_said": "2026-10-21",
    "first_deadline": "2027-03-31",
    "current_deadline": "2026-12-31",
-   "resolved_date": "2026-12-15",
+   "resolved_date": null,
    "times_moved": 0,
    "goalpost_history": [
     "Mar 2027",
@@ -12422,7 +12422,7 @@
      "date_made": "2026-10-21",
      "deadline": "2027-03-31",
      "change": "first",
-     "status": "delivered",
+     "status": "pending",
      "quote": "We are now approved in many countries in Europe, and we are hoping for an EU-wide approval. It is hard to predict, but maybe within a few months, but I would be surprised if it takes longer than Q1.",
      "source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027"
@@ -12432,14 +12432,14 @@
      "date_made": "2026-12-03",
      "deadline": "2026-12-31",
      "change": "restated",
-     "status": "delivered",
+     "status": "pending",
      "quote": "We think we will probably get approval in Europe, so EU-wide approval for FSD ... this month",
      "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-december-2026"
     }
    ],
    "resolution": {
-    "summary": "On December 15, 2026, EU member states voted by qualified majority to approve Tesla Assisted Driving, the EU name for FSD Supervised, across the EU. That was three and a half months before the deadline. The European Commission still has to adopt the decision before the rollout across the EU starts. That was reported for January 2027.",
+    "summary": "Still open. EU member states voted on December 15, 2026 to approve Tesla Assisted Driving, the EU name for FSD Supervised. The European Commission still has to adopt the decision before the approval counts. That was reported for January 2027, after the end-of-December date Musk gave.",
     "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
    }
   },
@@ -13160,11 +13160,11 @@
    "title": "Tesla sells its first few Cybercabs to buyers this month (Dec 2026)",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "pending",
+   "status": "delivered",
    "first_said": "2026-12-03",
    "first_deadline": "2026-12-31",
    "current_deadline": "2026-12-31",
-   "resolved_date": null,
+   "resolved_date": "2026-12-23",
    "times_moved": 0,
    "goalpost_history": [],
    "statements": 1,
@@ -13174,15 +13174,15 @@
      "date_made": "2026-12-03",
      "deadline": "2026-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "delivered",
      "quote": "We are just going to sell a few Cybercabs this month. ... I would expect that we scale sales of Cybercab sometime next year.",
      "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=4161s",
      "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#tesla-sells-first-cybercabs-december-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 31, 2026. Two invited buyers, Matt Holm of Austin and a buyer who posts as Sat, said on December 22 that their Cybercab deliveries were confirmed for December 23, 2026. Tesla has not announced a date, and no completed handover had been reported early on December 23. The first confirmed handover makes this delivered.",
-    "url": "https://driveteslacanada.ca/news/cybercab-customer-deliveries-austin/"
+    "summary": "Tesla delivered its first Cybercab to an outside customer on December 23, 2026, inside the December window Musk gave. Musk posted \"First Cybercab delivery to an external customer\" the same day. The car drove itself from the factory to buyer Matt Holm's home in Austin. Musk expects to scale sales in 2027; a US federal compliance probe of about 1,000 vehicles is ongoing.",
+    "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
    }
   },
   {
@@ -13507,8 +13507,39 @@
     "summary": "Pending until December 31, 2028. Flight 16 deployed 24 Starlink V3 satellites adding up to 24 terabits of capacity on December 21, 2026.",
     "url": "https://x.com/Starlink/status/2135133959663296664"
    }
+  },
+  {
+   "claim_id": "c563",
+   "url": "https://twoweeks.lol/predictions/tesla-solar-factory-volume-production-within-12-months/",
+   "title": "Tesla's Texas solar factory begins volume production within 12 months (by Dec 2027)",
+   "company": "Tesla",
+   "topic": "Cars & Energy",
+   "status": "pending",
+   "first_said": "2026-12-24",
+   "first_deadline": "2027-12-24",
+   "current_deadline": "2027-12-24",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 563,
+     "date_made": "2026-12-24",
+     "deadline": "2027-12-24",
+     "change": "first",
+     "status": "pending",
+     "quote": "I’d be disappointed if solar didn’t begin volume production within 12 months",
+     "source": "https://x.com/elonmusk/status/2136002606157955165",
+     "url": "https://twoweeks.lol/predictions/tesla-solar-factory-volume-production-within-12-months/"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until December 24, 2027. Construction is underway at Tesla's planned 100GW/year solar factory site in Texas.",
+    "url": "https://x.com/elonmusk/status/2136002606157955165"
+   }
   }
  ],
- "statements": 509,
- "count": 382
+ "statements": 510,
+ "count": 383
 }

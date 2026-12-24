@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for Tesla Full Self-Driving
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/), which scores each dated Musk claim against what happened. Generated 2026-12-23 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/), which scores each dated Musk claim against what happened. Generated 2026-12-24 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Unsupervised FSD in Texas and California in 2025 (We, Robot). **Verdict:** missed. **First said:** 2014-10-10. **First deadline:** 2020-10-10. **Current deadline:** 2025-12-31. **Times moved:** 9.
 
@@ -96,7 +96,7 @@ Deadlines in order: Oct 2020 → 2018 → Oct 2018 → Jun 2018 → Apr 2019 →
 | [FSD v15 complete software overhaul by end of 2026](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-end-of-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
 | [AI drives 90% of all distance driven within about 10 years (by 2036)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#ai-drives-90-percent-of-distance-by-2036) | pending | 2036-05-31 | 2036-05-31 | 0 |
 | [Talk to Grok in FSD within ~3 months](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#conversational-grok-in-fsd) | missed | 2026-09-30 | 2026-09-30 | 0 |
-| [EU-wide FSD approval by the end of Q1 2027](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027) | delivered | 2027-03-31 | 2026-12-31 | 0 |
+| [EU-wide FSD approval this month (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027) | pending | 2027-03-31 | 2026-12-31 | 0 |
 | [Tap a spot on the screen and FSD drives there, in 1-2 weeks (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026) | missed | 2026-12-11 | 2026-12-11 | 0 |
 | [Next FSD V15 update with better parking, hopefully this weekend (Dec 6 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026) | delivered | 2026-12-06 | 2026-12-06 | 0 |
 | [Tesla FSD approved in China this month (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
