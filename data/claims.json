@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-24",
+ "retrieved": "2026-12-25",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -3207,13 +3207,13 @@
   {
    "claim_id": "c121",
    "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#ai-exceeds-all-humans-2030",
-   "title": "AI exceeds the sum of all human intelligence in ~5 years",
+   "title": "Digital superintelligence exceeds almost all (maybe all) humans at everything in 2027",
    "company": "xAI",
    "topic": "Future of Humanity",
    "status": "pending",
    "first_said": "2025-12-22",
    "first_deadline": "2030-12-31",
-   "current_deadline": "2031-07-20",
+   "current_deadline": "2027-12-31",
    "resolved_date": null,
    "times_moved": 3,
    "goalpost_history": [
@@ -3221,9 +3221,10 @@
     "2030 (said Dec 2024 and Dec 2025)",
     "2031 (said Jan 2026)",
     "2032 (said Feb 2026)",
-    "Jul 2031"
+    "Jul 2031",
+    "2027"
    ],
-   "statements": 2,
+   "statements": 3,
    "timeline": [
     {
      "statement_id": 121,
@@ -3244,11 +3245,21 @@
      "quote": "I think AI may exceed the sum of human intelligence in about, in around five years.",
      "source": "https://elonmuskarchive.org/video/economist-elon-musk-2026-07-23",
      "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#ai-exceed-sum-human-intelligence"
+    },
+    {
+     "statement_id": 564,
+     "date_made": "2026-12-25",
+     "deadline": "2027-12-31",
+     "change": "restated",
+     "status": "pending",
+     "quote": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+     "source": "https://x.com/elonmusk/status/2136330436267622853",
+     "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#digital-superintelligence-exceeds-humans-2027"
     }
    ],
    "resolution": {
-    "summary": "Pending until July 20, 2031. On November 22, 2026, Musk wrote on X that super intelligence \"has arrived\", but he gave no test for it. On December 23, 2026, xAI still listed Grok 4.7 as its top model.",
-    "url": "https://x.com/elonmusk/status/2124464633490850164"
+    "summary": "Pending until December 31, 2027. No AI system yet exceeds almost all humans at everything.",
+    "url": "https://x.com/elonmusk/status/2136330436267622853"
    }
   },
   {
@@ -7189,7 +7200,7 @@
    "title": "SpaceX Fable/GPT-6-level model in 2–3 months",
    "company": "SpaceX",
    "topic": "AI",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2026-09-24",
    "first_deadline": "2026-12-24",
    "current_deadline": "2026-12-24",
@@ -7203,14 +7214,14 @@
      "date_made": "2026-09-24",
      "deadline": "2026-12-24",
      "change": "first",
-     "status": "pending",
+     "status": "missed",
      "quote": "I am cautiously optimistic that SpaceX will have a Fable/GPT-6 level model in 2 to 3 months",
      "source": "https://x.com/elonmusk/status/2103151040858067289",
      "url": "https://twoweeks.lol/predictions/grok-5-release/#spacex-fable-gpt6-level-model-2-3-months"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 24, 2026. As of December 23, Grok 4.7 is still the newest public model. On December 17 Musk said the 1.7T model releases next week as Grok 4.8, and called it a 'Major improvement over Grok 4.7, but not yet a leading model'.",
+    "summary": "On September 24, 2026 Musk said he was cautiously optimistic SpaceX would have a Fable/GPT-6-level model in 2 to 3 months, so by December 24. That did not happen. As of December 25, 2026 Grok 4.7 is still the newest public model, and on December 17 Musk himself called the coming Grok 4.8 a 'Major improvement over Grok 4.7, but not yet a leading model'. A 3.6T model began training on December 24.",
     "url": "https://x.com/elonmusk/status/2133743338071212488"
    }
   },
@@ -12439,7 +12450,7 @@
     }
    ],
    "resolution": {
-    "summary": "Still open. EU member states voted on December 15, 2026 to approve Tesla Assisted Driving, the EU name for FSD Supervised. The European Commission still has to adopt the decision before the approval counts. That was reported for January 2027, after the end-of-December date Musk gave.",
+    "summary": "Still open. EU member states voted on December 15, 2026 to approve Tesla Assisted Driving, the EU name for FSD Supervised. The European Commission still has to adopt the decision before the approval counts. That was reported for January 2027, after the end-of-December date Musk gave. Still no Commission decision as of December 25, 2026.",
     "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
    }
   },
@@ -13540,6 +13551,6 @@
    }
   }
  ],
- "statements": 510,
+ "statements": 511,
  "count": 383
 }

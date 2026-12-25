@@ -1,13 +1,29 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-24",
+ "retrieved": "2026-12-25",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 383,
- "statements": 510,
+ "statements": 511,
  "count": 500,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "slug": "spacex-fable-gpt6-level-model-2-3-months",
+   "claim_id": "c271",
+   "change": "Graded missed: no Fable/GPT-6-level SpaceX model by the December 24 deadline; Musk said Grok 4.8 is 'not yet a leading model'.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#spacex-fable-gpt6-level-model-2-3-months"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "prediction",
+   "slug": "digital-superintelligence-exceeds-humans-2027",
+   "claim_id": "c121",
+   "change": "New statement (restated against #121): Elon predicted digital superintelligence will exceed almost all (maybe all) humans at everything in 2027.",
+   "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#digital-superintelligence-exceeds-humans-2027"
+  },
   {
    "date": "2026-12-24",
    "kind": "prediction",
@@ -3991,22 +4007,6 @@
    "claim_id": "c193",
    "change": "Corrected: stated on JRE #2281 (Feb 28 2025), not 2026. 'This year' meant 2025 — no ship was recovered intact in 2025, so this is now resolved MISSED.",
    "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#recover-starship-ship-intact-2025"
-  },
-  {
-   "date": "2026-06-17",
-   "kind": "prediction",
-   "slug": "grok-full-movies-end-2026",
-   "claim_id": "c108",
-   "change": "NEW — Musk (June 17) escalated his AI-movie claim to 'full movies by the end of this year,' replying to xAI's Grok Imagine Video 1.5.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-full-movies-end-2026"
-  },
-  {
-   "date": "2026-06-17",
-   "kind": "prediction",
-   "slug": "optimus-von-neumann-probe",
-   "claim_id": "c191",
-   "change": "NEW — Musk (June 17) said a legion of Optimus robots plus solar panels would be the first Von Neumann probe (self-replicating spacecraft); no timeline.",
-   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/#optimus-von-neumann-probe"
   }
  ]
 }

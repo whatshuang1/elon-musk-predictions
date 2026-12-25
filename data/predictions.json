@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-24",
+ "retrieved": "2026-12-25",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 383,
- "statements": 510,
- "count": 510,
+ "statements": 511,
+ "count": 511,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -159,7 +159,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=MdpZUp4I-H8",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "id": 9,
@@ -201,7 +201,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2019/10/24/tesla-inc-tsla-q3-2019-earnings-call-transcript.aspx",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "id": 11,
@@ -4860,12 +4860,12 @@
    "date_made": "2026-09-24",
    "deadline": "2026-12-24",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2103151040858067289",
    "source_type": "tweet",
-   "last_checked": "2026-12-24"
+   "last_checked": "2026-12-25"
   },
   {
    "id": 272,
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-24"
+   "last_checked": "2026-12-25"
   },
   {
    "id": 534,
@@ -10465,7 +10465,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "id": 541,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-24"
+   "last_checked": "2026-12-25"
   },
   {
    "id": 560,
@@ -10951,6 +10951,27 @@
    "primary_source": "https://x.com/elonmusk/status/2136002606157955165",
    "source_type": "tweet",
    "last_checked": "2026-12-24"
+  },
+  {
+   "id": 564,
+   "slug": "digital-superintelligence-exceeds-humans-2027",
+   "claim_id": "c121",
+   "url": "https://twoweeks.lol/predictions/agi-achieved-in-2026/#digital-superintelligence-exceeds-humans-2027",
+   "title": "Digital superintelligence exceeds almost all (maybe all) humans at everything in 2027",
+   "company": "xAI",
+   "topic": "AI",
+   "category": "AGI",
+   "quote": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-25",
+   "deadline": "2027-12-31",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2136330436267622853",
+   "source_type": "tweet",
+   "last_checked": "2026-12-25"
   }
  ]
 }
