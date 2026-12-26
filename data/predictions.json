@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-25",
+ "retrieved": "2026-12-26",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 383,
@@ -306,7 +306,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-24"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 18,
@@ -7662,7 +7662,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=qeZqZBRA-6Q&t=1283s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 406,
@@ -9769,7 +9769,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/spcx/transcripts/723936-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 508,
@@ -10234,7 +10234,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122449119570534680",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 530,
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-25"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 534,
@@ -10465,7 +10465,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-25"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 541,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-25"
+   "last_checked": "2026-12-26"
   },
   {
    "id": 560,
