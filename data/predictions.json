@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-26",
+ "retrieved": "2026-12-27",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 383,
@@ -222,7 +222,7 @@
    "goalpost_history": [],
    "primary_source": "https://twitter.com/elonmusk/status/1262530589506273280",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-27"
   },
   {
    "id": 12,
@@ -660,7 +660,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=YreDYmXTYi4",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-27"
   },
   {
    "id": 48,
@@ -726,7 +726,7 @@
    ],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2024/07/24/tesla-tsla-q2-2024-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-27"
   },
   {
    "id": 51,
@@ -1959,7 +1959,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-27"
   },
   {
    "id": 124,
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-26"
+   "last_checked": "2026-12-27"
   },
   {
    "id": 534,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-26"
+   "last_checked": "2026-12-27"
   },
   {
    "id": 560,
