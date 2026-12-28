@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 383,
@@ -8,6 +8,14 @@
  "count": 500,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2026-12-28",
+   "kind": "prediction",
+   "slug": "grok-4-8-release-next-week",
+   "claim_id": "c530",
+   "change": "Graded missed: Grok 4.8 did not ship by Dec 27; Musk now says a beta comes right after Christmas.",
+   "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-release-next-week"
+  },
   {
    "date": "2026-12-25",
    "kind": "prediction",
@@ -3999,14 +4007,6 @@
    "claim_id": "c195",
    "change": "New prediction: Musk said conversational Grok in Tesla FSD (natural-language driving commands) will arrive 'in about 3 months or so' (~Sept 2026).",
    "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#conversational-grok-in-fsd"
-  },
-  {
-   "date": "2026-06-18",
-   "kind": "prediction",
-   "slug": "recover-starship-ship-intact-2025",
-   "claim_id": "c193",
-   "change": "Corrected: stated on JRE #2281 (Feb 28 2025), not 2026. 'This year' meant 2025 — no ship was recovered intact in 2025, so this is now resolved MISSED.",
-   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#recover-starship-ship-intact-2025"
   }
  ]
 }

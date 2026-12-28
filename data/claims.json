@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-27",
+ "retrieved": "2026-12-28",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -12848,7 +12848,7 @@
    "title": "Grok 4.8 general release in a week or two (by Dec 1, 2026)",
    "company": "xAI",
    "topic": "AI",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2026-11-17",
    "first_deadline": "2026-12-01",
    "current_deadline": "2026-12-27",
@@ -12875,15 +12875,15 @@
      "date_made": "2026-12-17",
      "deadline": "2026-12-27",
      "change": "goalpost_moved",
-     "status": "pending",
+     "status": "missed",
      "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8.",
      "source": "https://x.com/elonmusk/status/2133743338071212488",
      "url": "https://twoweeks.lol/predictions/grok-4-8-general-release-week-or-two/#grok-4-8-release-next-week"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 27, 2026. In November Musk had said another week or two, which ended on December 1. As of December 23, 2026, Grok 4.7 was still the newest text model in xAI's docs.",
-    "url": "https://docs.grok.com/docs/models"
+    "summary": "The date passed without a release. On December 25, 2026 Musk said Grok 4.8 would instead be the 1.8T looped model (first planned as Grok 4.9), with a beta due right after Christmas and RL still running. As of December 28, 2026 xAI had published no Grok 4.8 release, benchmarks or API listing.",
+    "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
    }
   },
   {
