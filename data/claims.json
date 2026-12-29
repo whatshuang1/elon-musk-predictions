@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-29",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -13549,8 +13549,39 @@
     "summary": "Pending until December 24, 2027. Construction is underway at Tesla's planned 100GW/year solar factory site in Texas.",
     "url": "https://x.com/elonmusk/status/2136002606157955165"
    }
+  },
+  {
+   "claim_id": "c565",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-daily-payload-exceeds-earth-annual-2030",
+   "title": "Starship delivers more payload to orbit in a day than the rest of Earth does in a year, in 3 to 4 years",
+   "company": "SpaceX",
+   "topic": "Space",
+   "status": "pending",
+   "first_said": "2026-12-28",
+   "first_deadline": "2030-12-28",
+   "current_deadline": "2030-12-28",
+   "resolved_date": null,
+   "times_moved": 0,
+   "goalpost_history": [],
+   "statements": 1,
+   "timeline": [
+    {
+     "statement_id": 565,
+     "date_made": "2026-12-28",
+     "deadline": "2030-12-28",
+     "change": "first",
+     "status": "pending",
+     "quote": "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
+     "source": "https://x.com/elonmusk/status/2137586762100748749",
+     "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-daily-payload-exceeds-earth-annual-2030"
+    }
+   ],
+   "resolution": {
+    "summary": "Pending until December 28, 2030. Starship has flown 16 times in all, with about 130 tons of payload in total by outside estimates. The rest of Earth launches roughly 1,000 to 1,500 tons a year.",
+    "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches"
+   }
   }
  ],
- "statements": 511,
- "count": 383
+ "statements": 512,
+ "count": 384
 }

@@ -1,11 +1,11 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-28",
+ "retrieved": "2026-12-29",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
- "claims": 383,
- "statements": 511,
- "count": 511,
+ "claims": 384,
+ "statements": 512,
+ "count": 512,
  "note": "One row per statement (each time he said it). Group by claim_id for claims; see claims.json.",
  "predictions": [
   {
@@ -306,7 +306,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-26"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 18,
@@ -2133,7 +2133,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 134,
@@ -7704,7 +7704,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=rz7B8fgY06c&t=517s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 408,
@@ -10234,7 +10234,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122449119570534680",
    "source_type": "tweet",
-   "last_checked": "2026-12-26"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 530,
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-28"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 534,
@@ -10444,7 +10444,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 540,
@@ -10465,7 +10465,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-26"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 541,
@@ -10612,7 +10612,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2129507934644396418",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 548,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-28"
+   "last_checked": "2026-12-29"
   },
   {
    "id": 560,
@@ -10972,6 +10972,27 @@
    "primary_source": "https://x.com/elonmusk/status/2136330436267622853",
    "source_type": "tweet",
    "last_checked": "2026-12-25"
+  },
+  {
+   "id": 565,
+   "slug": "starship-daily-payload-exceeds-earth-annual-2030",
+   "claim_id": "c565",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-daily-payload-exceeds-earth-annual-2030",
+   "title": "Starship delivers more payload to orbit in a day than the rest of Earth does in a year, in 3 to 4 years",
+   "company": "SpaceX",
+   "topic": "Space",
+   "category": "Starship",
+   "quote": "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
+   "quote_is_paraphrase": false,
+   "date_made": "2026-12-28",
+   "deadline": "2030-12-28",
+   "resolved_date": null,
+   "status": "pending",
+   "times_moved": 0,
+   "goalpost_history": [],
+   "primary_source": "https://x.com/elonmusk/status/2137586762100748749",
+   "source_type": "tweet",
+   "last_checked": "2026-12-28"
   }
  ]
 }
