@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-29",
+ "retrieved": "2026-12-30",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 384,
@@ -518,7 +518,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1310486616075579393",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 34,
@@ -591,7 +591,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1900774290682683612",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 40,
@@ -726,7 +726,7 @@
    ],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2024/07/24/tesla-tsla-q2-2024-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-27"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 51,
@@ -789,7 +789,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1962618811141812475",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 55,
@@ -985,7 +985,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=YreDYmXTYi4",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 73,
@@ -1006,7 +1006,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=QGJysv_Qzkw&t=3624s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 74,
@@ -1111,7 +1111,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=H7Uyfqi_TE8",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 79,
@@ -1136,7 +1136,7 @@
    ],
    "primary_source": "https://www.youtube.com/watch?v=yGhFmPjAuFg",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 80,
@@ -1220,7 +1220,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=remZ1KMR_Z4&t=3388s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 84,
@@ -1959,7 +1959,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-27"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 124,
@@ -3691,7 +3691,7 @@
    ],
    "primary_source": "https://x.com/elonmusk/status/1996989600602996811",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 216,
@@ -7704,7 +7704,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=rz7B8fgY06c&t=517s",
    "source_type": "video",
-   "last_checked": "2026-12-29"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 408,
@@ -10255,7 +10255,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 531,
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-29"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 534,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-29"
+   "last_checked": "2026-12-30"
   },
   {
    "id": 560,
