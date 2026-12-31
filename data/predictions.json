@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-30",
+ "retrieved": "2026-12-31",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 384,
@@ -327,7 +327,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=464puoD09dM",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 19,
@@ -1763,7 +1763,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1963646030936932737",
    "source_type": "tweet",
-   "last_checked": "2026-12-24"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 114,
@@ -1959,7 +1959,7 @@
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-30"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 124,
@@ -3409,7 +3409,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2056399924246278366",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 203,
@@ -7662,7 +7662,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=qeZqZBRA-6Q&t=1283s",
    "source_type": "video",
-   "last_checked": "2026-12-26"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 406,
@@ -7704,7 +7704,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=rz7B8fgY06c&t=517s",
    "source_type": "video",
-   "last_checked": "2026-12-30"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 408,
@@ -10255,7 +10255,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2122758986483269956",
    "source_type": "tweet",
-   "last_checked": "2026-12-30"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 531,
@@ -10318,7 +10318,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2124042864891982292",
    "source_type": "tweet",
-   "last_checked": "2026-12-30"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 534,
@@ -10866,7 +10866,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/2133743338071212488",
    "source_type": "tweet",
-   "last_checked": "2026-12-30"
+   "last_checked": "2026-12-31"
   },
   {
    "id": 560,
