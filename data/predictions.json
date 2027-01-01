@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-31",
+ "retrieved": "2027-01-01",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 384,
@@ -301,12 +301,12 @@
    "date_made": "2025-07-23",
    "deadline": "2026-12-31",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-29"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 18,
@@ -352,7 +352,7 @@
    ],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2021/01/27/tesla-tsla-q4-2020-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 20,
@@ -373,7 +373,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2023/10/18/tesla-tsla-q3-2023-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 21,
@@ -398,7 +398,7 @@
    ],
    "primary_source": "https://www.youtube.com/watch?v=5RRmepp7i5g&t=1484s",
    "source_type": "video",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 22,
@@ -718,7 +718,7 @@
    "date_made": "2024-07-23",
    "deadline": "2026-12-31",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 1,
    "goalpost_history": [
     "2025 (said Apr 2024)",
@@ -726,7 +726,7 @@
    ],
    "primary_source": "https://www.fool.com/earnings/call-transcripts/2024/07/24/tesla-tsla-q2-2024-earnings-call-transcript/",
    "source_type": "transcript",
-   "last_checked": "2026-12-30"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 51,
@@ -1649,13 +1649,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2025-08-07",
    "deadline": "2025-12-31",
-   "resolved_date": null,
-   "status": "missed",
+   "resolved_date": "2026-12-31",
+   "status": "delivered-late",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1953515379688714697",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 108,
@@ -1676,7 +1676,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1975262861346951212",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 109,
@@ -1697,7 +1697,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1975064769729327545",
    "source_type": "tweet",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 110,
@@ -1954,12 +1954,12 @@
    "date_made": "2025-12-22",
    "deadline": "2026-12-31",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
    "source_type": null,
-   "last_checked": "2026-12-31"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 124,
@@ -2128,12 +2128,12 @@
    "date_made": "2026-04-22",
    "deadline": "2026-12-31",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-12-29"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 134,
@@ -3799,7 +3799,7 @@
    "goalpost_history": [],
    "primary_source": "https://x.com/elonmusk/status/1955645757899641294",
    "source_type": "tweet",
-   "last_checked": "2026-12-24"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 221,
@@ -5551,12 +5551,12 @@
    "date_made": "2025-04-22",
    "deadline": "2026-12-31",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://transcripts.platformaeronaut.com/transcripts/TSLA-1Q25-transcript",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 305,
@@ -5596,12 +5596,12 @@
    "date_made": "2025-05-20",
    "deadline": "2026-12-31",
    "resolved_date": null,
-   "status": "pending",
+   "status": "missed",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.cnbc.com/2025/05/20/cnbc-transcript-elon-musk-sits-down-with-cnbcs-david-faber-live-on-cnbc-today-.html",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 307,
@@ -5663,12 +5663,12 @@
    "date_made": "2018-08-01",
    "deadline": "2020-12-31",
    "resolved_date": "2020-12-31",
-   "status": "partial",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://transcripts.platformaeronaut.com/transcripts/TSLA-2Q18-transcript",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 310,
@@ -7662,7 +7662,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=qeZqZBRA-6Q&t=1283s",
    "source_type": "video",
-   "last_checked": "2026-12-31"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 406,
@@ -7698,13 +7698,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-08-04",
    "deadline": "2026-12-31",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-31",
+   "status": "delivered",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=rz7B8fgY06c&t=517s",
    "source_type": "video",
-   "last_checked": "2026-12-31"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 408,
@@ -9895,7 +9895,7 @@
    "goalpost_history": [],
    "primary_source": "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
    "source_type": "transcript",
-   "last_checked": "2026-12-23"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 514,
@@ -10438,13 +10438,13 @@
    "quote_is_paraphrase": false,
    "date_made": "2026-12-03",
    "deadline": "2026-12-31",
-   "resolved_date": null,
-   "status": "pending",
+   "resolved_date": "2026-12-04",
+   "status": "partial",
    "times_moved": 0,
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-29"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 540,
@@ -10465,7 +10465,7 @@
    "goalpost_history": [],
    "primary_source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
    "source_type": "video",
-   "last_checked": "2026-12-29"
+   "last_checked": "2027-01-01"
   },
   {
    "id": 541,

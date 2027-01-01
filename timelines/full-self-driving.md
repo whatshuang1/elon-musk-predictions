@@ -1,6 +1,6 @@
 # Every date Elon Musk has given for Tesla Full Self-Driving
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/), which scores each dated Musk claim against what happened. Generated 2026-12-31 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/), which scores each dated Musk claim against what happened. Generated 2027-01-01 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
 **Main claim:** Unsupervised FSD in Texas and California in 2025 (We, Robot). **Verdict:** missed. **First said:** 2014-10-10. **First deadline:** 2020-10-10. **Current deadline:** 2025-12-31. **Times moved:** 9.
 
@@ -88,7 +88,7 @@ Deadlines in order: Oct 2020 → 2018 → Oct 2018 → Jun 2018 → Apr 2019 →
 | [FSD v12 to customers in 'about 2 weeks' (Nov 2023)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v12-to-customers-in-two-weeks) | delivered-late | 2023-11-26 | 2023-11-26 | 0 |
 | [FSD supervised safer than human drivers](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-supervised-safer-than-human-drivers) | disputed |  |  | 0 |
 | [Half of all miles driven are autonomous in five years (by 2030)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#half-of-miles-driven-autonomous-by-2030) | pending | 2030-03-17 | 2030-03-17 | 0 |
-| [Hundreds of thousands of self-driving Teslas in the US by end of 2026](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#hundreds-of-thousands-self-driving-teslas-end-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
+| [Hundreds of thousands of self-driving Teslas in the US by end of 2026](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#hundreds-of-thousands-self-driving-teslas-end-2026) | missed | 2026-12-31 | 2026-12-31 | 0 |
 | [First autonomous factory-to-customer delivery](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#first-factory-to-customer-self-delivery-2025) | delivered | 2025-06-30 | 2025-06-30 | 0 |
 | [Cars deliver themselves from factory](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#cars-deliver-themselves-from-factory) | delivered | 2025-06-28 | 2025-06-28 | 0 |
 | [New FSD model with 10x parameters (2025)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-10x-better-with-new-model) | missed | 2025-09-30 | 2025-09-30 | 1 |
@@ -99,7 +99,7 @@ Deadlines in order: Oct 2020 → 2018 → Oct 2018 → Jun 2018 → Apr 2019 →
 | [EU-wide FSD approval this month (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-eu-wide-approval-by-q1-2027) | pending | 2027-03-31 | 2026-12-31 | 0 |
 | [Tap a spot on the screen and FSD drives there, in 1-2 weeks (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-point-to-go-reality-view-december-2026) | missed | 2026-12-11 | 2026-12-11 | 0 |
 | [Next FSD V15 update with better parking, hopefully this weekend (Dec 6 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#fsd-v15-parking-update-this-weekend-december-2026) | delivered | 2026-12-06 | 2026-12-06 | 0 |
-| [Tesla FSD approved in China this month (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
+| [Tesla FSD approved in China this month (Dec 2026)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026) | partial | 2026-12-31 | 2026-12-31 | 0 |
 | [Unsupervised FSD works everywhere on Earth next year (2027)](https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#unsupervised-fsd-everywhere-on-earth-2027) | pending | 2027-12-31 | 2027-12-31 | 0 |
 
 Full history, verdict method and sources: https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/

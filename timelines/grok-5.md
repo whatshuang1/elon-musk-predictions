@@ -1,8 +1,8 @@
 # Every date Elon Musk has given for Grok 5
 
-Source: [twoweeks.lol](https://twoweeks.lol/predictions/grok-5-release/), which scores each dated Musk claim against what happened. Generated 2026-12-31 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
+Source: [twoweeks.lol](https://twoweeks.lol/predictions/grok-5-release/), which scores each dated Musk claim against what happened. Generated 2027-01-01 from [`data/claims.json`](../data/claims.json). CC BY 4.0.
 
-**Main claim:** Grok 5 out before end of 2026. **Verdict:** pending. **First said:** 2025-08-07. **First deadline:** 2025-12-31. **Current deadline:** 2026-12-31. **Times moved:** 2.
+**Main claim:** Grok 5 released before end of 2025. **Verdict:** delivered-late. **First said:** 2025-08-07. **First deadline:** 2025-12-31. **Current deadline:** 2026-12-31. **Times moved:** 2.
 
 Deadlines in order: 2025 → Mar 2026 → 2026.
 
@@ -60,7 +60,7 @@ Deadlines in order: 2025 → Mar 2026 → 2026.
 | [Grok 2 comes out in August 2024](https://twoweeks.lol/predictions/grok-5-release/#grok-2-comes-out-august-2024) | delivered | 2024-08-31 | 2024-08-31 | 0 |
 | [Grok 3.5 early beta next week (May 2025)](https://twoweeks.lol/predictions/grok-5-release/#grok-3-5-early-beta-next-week) | missed | 2025-05-11 | 2025-05-11 | 1 |
 | [Grok discovers useful new technologies no later than 2026](https://twoweeks.lol/predictions/grok-5-release/#grok-discovers-new-technologies-by-2026) | pending | 2026-12-31 | 2026-12-31 | 0 |
-| [Grok 5 out before end of 2026](https://twoweeks.lol/predictions/grok-5-release/) | pending | 2025-12-31 | 2026-12-31 | 2 |
+| [Grok 5 released before end of 2025](https://twoweeks.lol/predictions/grok-5-release/) | delivered-late | 2025-12-31 | 2026-12-31 | 2 |
 | [Grok Imagine V2 video step-change by end of 2025](https://twoweeks.lol/predictions/grok-5-release/#grok-imagine-v2-step-change-2025) | partial | 2025-12-31 | 2025-12-31 | 0 |
 | [Grok 3 open-sourced in about 6 months](https://twoweeks.lol/predictions/grok-5-release/#grok-3-open-source-in-6-months) | missed | 2026-02-28 | 2026-02-28 | 0 |
 | [Grokipedia v0.1 published in two weeks (Oct 2025)](https://twoweeks.lol/predictions/grok-5-release/#grokipedia-v0-1-in-two-weeks-2025) | delivered-late | 2025-10-18 | 2025-10-18 | 2 |

@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-31",
+ "retrieved": "2027-01-01",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": 384,
@@ -8,6 +8,86 @@
  "count": 500,
  "note": "Newest first. Same entries as /feed.xml.",
  "changes": [
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "grok-5-before-end-of-2026",
+   "claim_id": "c107",
+   "change": "Regraded pending to delivered: xAI announced Grok 5 in beta on Dec 31, 2026.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-5-before-end-of-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "grok-5-release",
+   "claim_id": "c107",
+   "change": "Regraded missed to delivered-late: Grok 5 launched in beta on Dec 31, 2026, a year after the deadline.",
+   "url": "https://twoweeks.lol/predictions/grok-5-release/"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "robotaxi-dozen-states-end-2026",
+   "claim_id": "c133",
+   "change": "Graded missed: Robotaxi operated in two states at the Dec 31, 2026 deadline, not a dozen.",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-dozen-states-end-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "starship-orbital-refueling-end-2026",
+   "claim_id": "c123",
+   "change": "Graded missed: no Starship orbital refueling demo by Dec 31, 2026.",
+   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-orbital-refueling-end-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "tesla-fsd-china-approval-december-2026",
+   "claim_id": "c539",
+   "change": "Regraded pending to partial: Tesla got partial China approval and shipped a supervised package on Dec 4, 2026.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "millions-of-teslas-fully-autonomous-2h-2026",
+   "claim_id": "c8",
+   "change": "Verdict: Graded missed: about 3,450 registered robotaxis at the Dec 31, 2026 deadline, not millions.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#millions-of-teslas-fully-autonomous-2h-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "hundreds-of-thousands-self-driving-teslas-end-2026",
+   "claim_id": "c306",
+   "change": "Verdict: Graded missed: a few thousand registered robotaxis at the Dec 31, 2026 deadline, not hundreds of thousands.",
+   "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#hundreds-of-thousands-self-driving-teslas-end-2026"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "owner-cars-added-to-robotaxi-network",
+   "claim_id": "c16",
+   "change": "Verdict: Graded missed: no owner cars in the Robotaxi fleet by Dec 31, 2026; Tesla now says Q2 2027.",
+   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#owner-cars-added-to-robotaxi-network"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "optimus-high-volume-external-production-2026",
+   "claim_id": "c50",
+   "change": "Verdict: Graded missed: no Optimus to outside customers by Dec 31, 2026; target now around end of 2027.",
+   "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "prediction",
+   "slug": "half-million-to-million-cars-in-2020",
+   "claim_id": "c309",
+   "change": "Verdict: Graded delivered: 2020 production of 509,737 cars was inside the half-a-million-to-a-million range.",
+   "url": "https://twoweeks.lol/predictions/tesla-20-million-cars/#half-million-to-million-cars-in-2020"
+  },
   {
    "date": "2026-12-28",
    "kind": "prediction",
@@ -3927,86 +4007,6 @@
    "claim_id": "c226",
    "change": "Added: on June 29 2026 Musk predicted 'truly massive gains' in ~3 months once xAI rewrites its entire training/inference stack in C/C++ and exact-maps Grok to Nvidia GB300 hardware (deadline ~end Sept 2026).",
    "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-cpp-stack-massive-gains"
-  },
-  {
-   "date": "2026-06-29",
-   "kind": "prediction",
-   "slug": "new-from-scratch-model-every-month-2026",
-   "claim_id": "c199",
-   "change": "New prediction: on June 28 2026, announcing Grok 4.5's private beta, Musk said completely-from-scratch new models would be released every month for the rest of the year.",
-   "url": "https://twoweeks.lol/predictions/grok-5-release/#new-from-scratch-model-every-month-2026"
-  },
-  {
-   "date": "2026-06-27",
-   "kind": "prediction",
-   "slug": "x-money-launch",
-   "claim_id": "c110",
-   "change": "Verdict: Partial → Delivered Late. X Money launched publicly on June 25, 2026 to select U.S. Premium+ subscribers (first broad consumer launch — live P2P payments, Visa card, $10M FDIC) — ~7 months after the Nov 2025 'soon' promise. The earlier 'partial' waited for full general availability; a real tiered public launch satisfies 'X Money comes out'.",
-   "url": "https://twoweeks.lol/predictions/x-money-launch/"
-  },
-  {
-   "date": "2026-06-27",
-   "kind": "prediction",
-   "slug": "robotaxi-launch-austin",
-   "claim_id": "c6",
-   "change": "Verdict: Partial → Delivered Late. The Austin robotaxi launched on the predicted date (Jun 22 2025) but supervised; it went genuinely driverless (no in-car monitor) on Jan 22 2026 and metro-wide Jun 3 2026 — a real driverless service, just ~7 months late. The driverless milestone was confirmed by Tesla's AI lead + Musk; the old 'partial' had waited on the supervised-launch caveat.",
-   "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-launch-austin"
-  },
-  {
-   "date": "2026-06-27",
-   "kind": "prediction",
-   "slug": null,
-   "claim_id": null,
-   "change": "Audited every multi-deadline prediction's goalpost trail against Musk's own words (3 independent passes). Corrected: Roadster (dropped an interpolated 2021, added his 2028); Neuralink (2021->2022); Starship orbit (dropped unverified 2021); Starship reusability (added 2023); Semi volume (kept only his named volume years 2024/2026); FSD 'feature complete' (one-shot 2019, not 2020); X 'everything app' (cleared 2023-25 — those were exec/press, not Musk); Mars statements split accurately across the two cards.",
-   "url": null
-  },
-  {
-   "date": "2026-06-26",
-   "kind": "prediction",
-   "slug": "starlink-spectrum-phones-2-years",
-   "claim_id": "c198",
-   "change": "New prediction added. At the All-In Summit (Sep 2025), Musk said phones able to use the 2 GHz spectrum SpaceX is buying from EchoStar would 'probably start shipping in around 2 years' — direct-to-cell, with matching satellites built in parallel. Deadline ~Sep 2027.",
-   "url": "https://twoweeks.lol/predictions/starlink-spectrum-phones-2-years/"
-  },
-  {
-   "date": "2026-06-24",
-   "kind": "prediction",
-   "slug": "spacex-1-trillion-revenue-2030",
-   "claim_id": "c197",
-   "change": "New prediction: two days after SpaceX's June 12 IPO, Musk forecast on X that SpaceX 'might be able to reach approximately $1T revenue in 2030' (~53x its ~$18.7B in 2025), adding he'd be surprised if it weren't above $1T in 2031.",
-   "url": "https://twoweeks.lol/predictions/spacex-revenue-exceeds-nasa-budget-2026/#spacex-1-trillion-revenue-2030"
-  },
-  {
-   "date": "2026-06-21",
-   "kind": "prediction",
-   "slug": "economy-10x-bigger-in-10-years",
-   "claim_id": "c196",
-   "change": "New prediction: at the March 2026 Abundance Summit Musk forecast the global economy growing ~10x in 10 years ('a fairly comfortable prediction' barring WW3); he re-shared the clip June 21.",
-   "url": "https://twoweeks.lol/predictions/economy-10x-bigger-in-10-years/"
-  },
-  {
-   "date": "2026-06-18",
-   "kind": "prediction",
-   "slug": "starship-fully-reusable",
-   "claim_id": "c85",
-   "change": "Goalpost moved to 2027: on the June 16 Joe Rogan interview Musk said rapid reusability of the whole Starship stack would come 'next year,' slipping from the end-2026 target.",
-   "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-fully-reusable"
-  },
-  {
-   "date": "2026-06-18",
-   "kind": "prediction",
-   "slug": "recover-starship-ship-intact-2026",
-   "claim_id": null,
-   "change": "New prediction: Musk told Joe Rogan SpaceX will 'probably recover the ship sometime this year,' a 2026 milestone toward reusability.",
-   "url": null
-  },
-  {
-   "date": "2026-06-18",
-   "kind": "prediction",
-   "slug": "several-starships-to-mars-end-2027",
-   "claim_id": null,
-   "change": "New prediction: Musk told Joe Rogan the 'default plan' is to launch several uncrewed Starships to Mars in the late-2027 window.",
-   "url": null
   }
  ]
 }

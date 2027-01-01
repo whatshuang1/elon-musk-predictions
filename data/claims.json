@@ -1,6 +1,6 @@
 {
  "license": "CC BY 4.0 — attribution required: link to https://twoweeks.lol",
- "retrieved": "2026-12-31",
+ "retrieved": "2027-01-01",
  "schema_version": "2.0",
  "schema": "https://twoweeks.lol/data/schema.json",
  "claims": [
@@ -428,7 +428,7 @@
      "date_made": "2025-04-22",
      "deadline": "2026-12-31",
      "change": "goalpost_moved",
-     "status": "pending",
+     "status": "missed",
      "quote": "I predict that there will be millions of Teslas operating fully autonomously in the second half of next year.",
      "source": "https://transcripts.platformaeronaut.com/transcripts/TSLA-1Q25-transcript",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#millions-of-teslas-fully-autonomous-2h-2026"
@@ -621,7 +621,7 @@
      "date_made": "2025-07-23",
      "deadline": "2026-12-31",
      "change": "restated",
-     "status": "pending",
+     "status": "missed",
      "quote": "I'd say confidently next year. I'm not sure when next year, but confidently next year, people would be able to add or subtract their car to the Tesla fleet.",
      "source": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/",
      "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#owner-cars-added-to-robotaxi-network"
@@ -1389,7 +1389,7 @@
      "date_made": "2024-07-23",
      "deadline": "2026-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "missed",
      "quote": "In 2026, ramping up production quite a bit. And at that point, we'll be providing Optimus robots to outside customers. That will be a production Version 2 of Optimus.",
      "source": "https://www.fool.com/earnings/call-transcripts/2024/07/24/tesla-tsla-q2-2024-earnings-call-transcript/",
      "url": "https://twoweeks.lol/predictions/optimus-high-volume-external-production-2026/"
@@ -2782,14 +2782,14 @@
   {
    "claim_id": "c107",
    "url": "https://twoweeks.lol/predictions/grok-5-release/",
-   "title": "Grok 5 out before end of 2026",
+   "title": "Grok 5 released before end of 2025",
    "company": "xAI",
    "topic": "AI",
-   "status": "pending",
+   "status": "delivered-late",
    "first_said": "2025-08-07",
    "first_deadline": "2025-12-31",
    "current_deadline": "2026-12-31",
-   "resolved_date": null,
+   "resolved_date": "2026-12-31",
    "times_moved": 2,
    "goalpost_history": [
     "2025",
@@ -2803,7 +2803,7 @@
      "date_made": "2025-08-07",
      "deadline": "2025-12-31",
      "change": "first",
-     "status": "missed",
+     "status": "delivered-late",
      "quote": "Grok 5 will be out before the end of this year and it will be crushingly good.",
      "source": "https://x.com/elonmusk/status/1953515379688714697",
      "url": "https://twoweeks.lol/predictions/grok-5-release/"
@@ -2823,15 +2823,15 @@
      "date_made": "2026-08-04",
      "deadline": "2026-12-31",
      "change": "goalpost_moved",
-     "status": "pending",
+     "status": "delivered",
      "quote": "And then with GROK 5, which should be out before the end of this year, we will be incorporating the entire corpus of SpaceX data.",
      "source": "https://www.youtube.com/watch?v=rz7B8fgY06c&t=517s",
      "url": "https://twoweeks.lol/predictions/grok-5-release/#grok-5-before-end-of-2026"
     }
    ],
    "resolution": {
-    "summary": "Grok 5 is not out yet. On November 26, 2026 xAI's model list still showed Grok 4.7 as its most capable text model and had no Grok 5.",
-    "url": "https://docs.x.ai/docs/models"
+    "summary": "Grok 5 missed the end-of-2025 deadline. On December 31, 2026 the official Grok account announced \"Introducing Grok 5, now available in beta\", about a year late. It is a beta release.",
+    "url": "https://x.com/grok/status/2138742482674540769"
    }
   },
   {
@@ -3296,10 +3296,10 @@
   {
    "claim_id": "c123",
    "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-orbital-refilling-within-two-years-2022",
-   "title": "Starship orbital refueling demo by end of 2026",
+   "title": "Starship orbital refilling demonstrated within two years (by early 2024)",
    "company": "SpaceX",
    "topic": "Space",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2022-02-10",
    "first_deadline": "2024-02-10",
    "current_deadline": "2026-12-31",
@@ -3337,15 +3337,15 @@
      "date_made": "2025-12-22",
      "deadline": "2026-12-31",
      "change": "goalpost_moved",
-     "status": "pending",
+     "status": "missed",
      "quote": "I'd say towards the end of the year.",
      "source": "https://singjupost.com/moonshots-220-w-elon-musk-on-agi-abundance-and-the-future-of-humanity-transcript/",
      "url": "https://twoweeks.lol/predictions/starship-next-flight-v3-2026/#starship-orbital-refueling-end-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 31, 2026, but no attempt is planned before then. No Starship has yet moved propellant to another ship in orbit, and Flight 16 (December 21 to 22, 2026) was the last Starship flight of the year. On the October 20, 2026 earnings call SpaceX president Gwynne Shotwell said the company will attempt on-orbit refueling early next year. The ship-to-ship demo is now planned for the first quarter of 2027.",
-    "url": "https://starshipdesk.com/hls/propellant-transfer/"
+    "summary": "The December 31, 2026 deadline passed. No completed ship-to-ship propellant transfer was found as of January 1, 2027, and Flight 16 (Dec 21-22) did not include one. One unofficial newsletter claims a two-ship transfer on Flight 12, with no SpaceX or NASA confirmation.",
+    "url": "https://en.wikipedia.org/wiki/Starship_Propellant_Transfer_Demonstration"
    }
   },
   {
@@ -3553,7 +3553,7 @@
    "title": "Robotaxi operating in a dozen or so states by end of 2026",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2026-04-22",
    "first_deadline": "2026-12-31",
    "current_deadline": "2026-12-31",
@@ -3567,15 +3567,15 @@
      "date_made": "2026-04-22",
      "deadline": "2026-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "missed",
      "quote": "We certainly hope to have unsupervised FSD or Robotaxi operating in, I don't know, a dozen or so states by the end of this year.",
      "source": "https://stockanalysis.com/stocks/tsla/transcripts/547944-q1-2026/",
      "url": "https://twoweeks.lol/predictions/cybercab-production-before-2027/#robotaxi-dozen-states-end-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 31, 2026. As of December 11, 2026, driverless Robotaxi rides were open in two states, Texas and Florida, in 8 metro areas. The Bay Area service is supervised. Tesla's map listed Las Vegas, Phoenix and Jacksonville as coming soon. That is two states, not a dozen.",
-    "url": "https://avwhere.com/operators/tesla/"
+    "summary": "The December 31, 2026 deadline passed. As of December 2026 Tesla Robotaxi ran in eight cities, all in Texas and Florida, with Arizona and Nevada still listed as coming soon. That is two states, not a dozen.",
+    "url": "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities"
    }
   },
   {
@@ -7893,7 +7893,7 @@
    "title": "Hundreds of thousands of self-driving Teslas in the US by end of 2026",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "pending",
+   "status": "missed",
    "first_said": "2025-05-20",
    "first_deadline": "2026-12-31",
    "current_deadline": "2026-12-31",
@@ -7907,15 +7907,15 @@
      "date_made": "2025-05-20",
      "deadline": "2026-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "missed",
      "quote": "But my prediction is that probably by the end of next year we will have probably hundreds of thousands, if not— Over a million Teslas doing self-driving in the U.S.",
      "source": "https://www.cnbc.com/2025/05/20/cnbc-transcript-elon-musk-sits-down-with-cnbcs-david-faber-live-on-cnbc-today-.html",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#hundreds-of-thousands-self-driving-teslas-end-2026"
     }
    ],
    "resolution": {
-    "summary": "Not yet. On December 22, 2026 TickerBrief, which reads the Texas DMV registry, listed 2,446 Tesla vehicles registered for autonomous operation in Texas (1,712 Cybercabs and 734 Model Y). Tesla also runs some in Florida, which has no such public count. That is low thousands, not hundreds of thousands. Unsupervised FSD has not been released for customers' existing cars. Tesla's AI chief said the first ones could join the Robotaxi fleet around the second quarter of 2027, inside its Robotaxi zones. The deadline is December 31, 2026.",
-    "url": "https://ticker-brief.com/stocks/tsla/robotaxi"
+    "summary": "The deadline passed on December 31, 2026. Electrek's December 28 scorecard counts about 3,450 robotaxis registered in Texas and Florida, most of them not running at once, and customer cars still run Supervised FSD. That is a few thousand, not hundreds of thousands.",
+    "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/"
    }
   },
   {
@@ -7955,7 +7955,7 @@
    "title": "Tesla makes half a million to a million cars in 2020",
    "company": "Tesla",
    "topic": "Cars & Energy",
-   "status": "partial",
+   "status": "delivered",
    "first_said": "2018-08-01",
    "first_deadline": "2020-12-31",
    "current_deadline": "2020-12-31",
@@ -7969,15 +7969,15 @@
      "date_made": "2018-08-01",
      "deadline": "2020-12-31",
      "change": "first",
-     "status": "partial",
+     "status": "delivered",
      "quote": "We'll aim for a million in 2020, but somewhere between half a million and a million seems pretty likely.",
      "source": "https://transcripts.platformaeronaut.com/transcripts/TSLA-2Q18-transcript",
      "url": "https://twoweeks.lol/predictions/tesla-20-million-cars/#half-million-to-million-cars-in-2020"
     }
    ],
    "resolution": {
-    "summary": "Musk aimed for a million cars in 2020 and called half a million to a million pretty likely. In the same answer he also said at least 750,000, and then 700,000 to 800,000, which Tesla did not reach. Tesla built 509,737 cars and delivered 499,550 in 2020, at the very bottom of his range and about half of his aim.",
-    "url": "https://www.reuters.com/business/autos-transportation/tesla-2020-deliveries-beat-estimates-fall-just-short-musks-target-2021-01-02/"
+    "summary": "Tesla built 509,737 cars in 2020, inside the half a million to a million range Musk called pretty likely. Deliveries were 499,550, just under half a million, and he did not reach his aim of a million. The card says 'makes', so production is the measure. Musk also said at least 750,000 in the same answer, which Tesla did not reach.",
+    "url": "https://techcrunch.com/2021/01/02/tesla-delivers-nearly-500000-vehicles-in-2020/"
    }
   },
   {
@@ -13109,11 +13109,11 @@
    "title": "Tesla FSD approved in China this month (Dec 2026)",
    "company": "Tesla",
    "topic": "Self-Driving",
-   "status": "pending",
+   "status": "partial",
    "first_said": "2026-12-03",
    "first_deadline": "2026-12-31",
    "current_deadline": "2026-12-31",
-   "resolved_date": null,
+   "resolved_date": "2026-12-04",
    "times_moved": 0,
    "goalpost_history": [],
    "statements": 1,
@@ -13123,14 +13123,14 @@
      "date_made": "2026-12-03",
      "deadline": "2026-12-31",
      "change": "first",
-     "status": "pending",
+     "status": "partial",
      "quote": "Fingers crossed ... and approval in China this month, if, hopefully.",
      "source": "https://www.youtube.com/watch?v=HuN0vGI3xok&t=1873s",
      "url": "https://twoweeks.lol/predictions/unsupervised-fsd-texas-california-2025/#tesla-fsd-china-approval-december-2026"
     }
    ],
    "resolution": {
-    "summary": "Pending until December 31, 2026. On December 4, 2026, Tesla began sending Tesla Assisted Driving to owners of eligible HW4 cars in mainland China. It is a version of FSD v14 that the driver must supervise, and it handles city streets, including intersections. A Tesla representative told Bloomberg the company has \"partial approval.\" Tesla and the regulator have not said what is still missing. No report of full approval was found as of December 23, 2026.",
+    "summary": "Musk said China FSD approval would come in December 2026. On December 4, 2026 Tesla told Bloomberg it had \"partial approval\" and began pushing a supervised Tesla Assisted Driving package to AI4 owners in China. No regulator has published what was approved, and full FSD approval is not confirmed.",
     "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
    }
   },
